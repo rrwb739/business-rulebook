@@ -1,6 +1,14 @@
-Business rulebook version: v457 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-27
+Business rulebook version: v458 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
 
 # Changelog
+
+## v458 (28 November 2026)
+- M49 (new): matching, introduction or marketplace businesses: build around the side that stays, charge both sides where lawful, no introductions sold by the count, engagement plus success fee, vet both sides, fee before direct dealing, regulated success fees checked first.
+- X18: UK employment agencies must not charge work-seekers a fee for finding them work, outside entertainment and modelling (Employment Agencies Act 1973 s.6; Conduct Regulations 2003 reg. 26); trigger widened to businesses that find people work.
+- M9: ask for a backup payment method at sign-up (second card or bank debit) to cut failed-payment churn; never offered as a way round a card surcharge.
+- C15: price large organisations to the organisation, not one seat, so their contract review is worth doing; open at the top of the range.
+- M28: a published book that already brings clients as the front end, with a thank-you page call to pick the chapters that apply.
+- Source: daily feed check, sources 2900 to 2909 (MoreMozi channel).
 
 ## v457 (27 November 2026)
 - L15: check whether poor leads are a problem first (cost to win a client against its value); filter in order: targeting, wording, form questions, booking calendar shown only to qualified answers.
