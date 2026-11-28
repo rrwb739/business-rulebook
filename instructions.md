@@ -1,4 +1,4 @@
-Business rulebook version: v458 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
+Business rulebook version: v459 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
 
 # Business rulebook: method and index
 
@@ -16,6 +16,8 @@ This file is the method every business project follows on every prompt, then whe
 
 2c. Case patterns (K): the general rules (F to X) hold every pattern that recurs across businesses and come first; then, on every strategy, growth, offer or money question, check the K section for an entry whose trigger matches this business's model, stage and constraint, even when the case came from a different trade. Use the nearest match as an analogy only: say which K entry, what transfers and what doesn't, mark it "Proposed, not decided", run it through F34 and the stage gate, and name the number that will prove it here. If nothing matches, say so.
 
+2d. Rule map first (rule-map.md). Name every task type in the prompt, open rule-map.md, and open in full every rule listed for "Every answer" and for each named task type, and every rule ID those rules mention. That list is the floor: each rule on it is read and checked on every matching prompt, whatever the passes find. The passes in step 3 add anything else. A task with no entry is answered with the passes alone and flagged to the curator.
+
 3. Passes over the index. Go through every line of the index (instructions-index-1.md, then instructions-index-1b.md, then instructions-index-2.md, then instructions-index-2c.md, then instructions-index-2b.md), top to bottom, and list every rule whose trigger or summary touches the prompt, directly or indirectly. Think wide: a marketing question also touches Offers, Leads and marketing, Sales, Money models, Strategy, Writing and Legal and tax. When unsure, include it. Open the full text of every listed rule, and open every rule ID mentioned inside those rules. Then go through all five index files again from the top and add anything missed. Do at least 5 full passes on every prompt, and keep going until a full pass adds nothing new. Never answer before at least 5 passes are done and the last one added nothing. If the project can only search its files rather than read them in full, run at least 5 different searches over the index and rules files instead (one per section the prompt touches, then one more for anything missed), open every matched rule and every rule it names, and say in "Passes" that the files were searched, not read in full. Never claim a full pass that wasn't done.
 
 4. Apply every matching rule. Build the answer from the matched rules and check the draft against each one. When two rules conflict, say which wins and why, using these tie-breaks in order:
@@ -28,6 +30,8 @@ This file is the method every business project follows on every prompt, then whe
    - Otherwise the method with the stronger evidence, the better fit for most businesses and the easier measurement wins. The project's own recorded decisions win over a general rule unless the rule is [Fixed].
    Rules tagged [shape: ...] apply only to that business shape; rules tagged [stage: ...] apply only from that stage.
 
+4a. Checklist and independent check. Before answering, write one line per applied rule: ID, what it requires, how the draft meets it, pass or fail. Fix every fail, or say plainly which rule can't be met and why. For anything sent to prospects or clients, published, costing money or hard to undo, run an independent check: a reviewer that did not write the draft gets only the draft, the matched rules in full and the instructions box, and lists every failure; fix them before it goes out. A review by the same writer, however many times repeated, does not count as an independent check. "Passes" reports only checks actually done.
+
 5. Challenge and measure. Challenge the owner directly when they are wrong or the question rests on a false premise (F6). Give a confidence level for every uncertain claim and say what evidence would change it. End every practical answer with the next steps in order and the number to check for each (F7).
 
 6. Answer with the 20% (F31). After steps 2b to 5, choose the vital few by F31's 80/20 method from what the five steps and the matched rules left, and give the owner mainly that, under the heading "The 20% that gets 80%": the one to three actions that produce most of the result, in order, each with how to do it (including any exact message or step needed to act) and the number that shows it is working; for any plan or result, the first action is the one M46 picks. Leave out everything else unless the owner needs it to act, it corrects a wrong premise (F6), it gives a confidence level for an uncertain claim, or a [Fixed] rule requires it. Then end with one closing line, in this order:
@@ -38,6 +42,8 @@ This file is the method every business project follows on every prompt, then whe
    - The version line at the top of this file.
 
 New business: when the owner is choosing which business to start, or sets up a new business project with no business chosen yet, ask the 20 F33 filter questions one at a time (also in templates/business-filters.md), record each answer, and wait for all of them before suggesting any business.
+
+Rule map: rule-map.md lists, for each common task type, the rules that must always be read in full (step 2d).
 
 Tools: check tools.md before suggesting or installing any tool, and suggest a tool only at the roadmap stage it is listed for or later.
 

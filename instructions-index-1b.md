@@ -1,4 +1,4 @@
-Business rulebook version: v458 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
+Business rulebook version: v459 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
 
 # Rule index, part 2 of 5: Leads and marketing (L)
 
@@ -16,7 +16,7 @@ One line per rule: ID, [trigger], summary, (file). Read all five parts in full o
 - L9 [building a cold list] Build from directories, registers and websites; prefer public records proving ability to pay and need; test four or five data tools on equal samples; keep the best on replies and cost per sale.; ownership check first, size the list from a sample pass rate (rules-leads-1.md)
 - L10 [writing a cold email or first message] Found you with one detail plus a plain compliment on it (every time, L50), one benefit, ask for a reply; under 100 words, one named recipient, one cue, no pitch; listed tests. (rules-leads-1.md)
 - L11 [writing any outreach or copy, or explaining anything to clients or staff] Clear, not clever: below US grade 3 to 5, cut hard, reader's own analogies, plain words, more "you" than "I". (rules-leads-1.md)
-- L12 [running outreach] Track every conversation; front-loaded follow-ups each with something new; never contact after a no; avoid the avatar's busiest weeks. (rules-leads-1.md)
+- L12 [running outreach] Track every conversation; front-loaded follow-ups each with something new; never contact after a no; avoid the avatar's busiest weeks; follow-ups started by a scheduled daily run, overdue count a daily breach with target zero. (rules-leads-1.md)
 - L13 [a lead replies or books] Reply within the hour in outreach windows using ACA; answer quick questions first; handle hostile replies and redirects calmly. (rules-leads-1.md)
 - L14 [checking where leads come from] Tag every lead Seed, Net or Spear and keep their numbers separate; compare client quality by entry route; source and referrer on the check-in form for in-person services. (rules-leads-1.md)
 - L15 [leads are poor or too few] Add friction for poor leads, remove it for too few; low friction with poor leads means wrong targeting.; check the cost to win a client first, then filter by targeting, wording, form questions, calendar only for qualified answers (rules-leads-1.md)

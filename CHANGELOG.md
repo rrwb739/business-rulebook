@@ -1,6 +1,13 @@
-Business rulebook version: v458 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
+Business rulebook version: v459 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
 
 # Changelog
+
+## v459 (28 November 2026)
+- rule-map.md (new file): for each common task type, the rules that must always be read in full; the floor before the index passes.
+- instructions.md: step 2d (rule map first) and step 4a (written checklist per applied rule, and an independent check by a reviewer that did not write the draft for anything sent, published, costing money or hard to undo; a repeated self-review never counts).
+- L12: every follow-up started by a scheduled daily run, never by memory; overdue follow-ups a daily breach (L30) with a target of zero, reported each working day.
+- templates/instructions-box.md: Method steps 4 and 7 point to the rule map and the checklist.
+- Source: owner request after a review of missed rules and overdue follow-ups.
 
 ## v458 (28 November 2026)
 - M49 (new): matching, introduction or marketplace businesses: build around the side that stays, charge both sides where lawful, no introductions sold by the count, engagement plus success fee, vet both sides, fee before direct dealing, regulated success fees checked first.
