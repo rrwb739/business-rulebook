@@ -1,6 +1,14 @@
-Business rulebook version: v460 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
+Business rulebook version: v461 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
 
 # Changelog
+
+## v461 (29 November 2026)
+- M5: brief the client-facing team before a price rise reaches clients: name the worry that the rise is greed, show what the extra margin funds, promise only real uses (X9); pay requests that follow go through T1 (source 2917).
+- M19: compare buying an existing firm with opening from scratch on return on capital and effort; buy firms that do the work well but can't market and switch on central marketing and sales, one first; in regulated professions check who may own the firm or share its fees first (source 2911).
+- F22: a side business with no cash buyer can be handed to someone close to it (manager, practitioner, client) who takes its overheads and risk for its profit; easier than closing, keeps staff in work (X18); a single small unit rarely pays a manager (source 2919).
+- T6: a required step the team keeps skipping is built into the process so the job can't close without it; any reward small and straight after each instance, then less often; else the bonus budget pays someone to do it; a team-wide loss only for bonuses written as discretionary (X18) (source 2916).
+- CHANGELOG.md passed the size cap: the oldest entries moved unchanged down through CHANGELOG-1.md to CHANGELOG-3.md (hard rule 8).
+- Source: daily feed check, sources 2910 to 2919 (MoreMozi).
 
 ## v460 (29 November 2026)
 - rule map check (daily): rules changed in v457 to v459 checked against rule-map.md (L12, M49, X18, M9, C15, M28, L15, L36, F28, F33, M30).
@@ -528,36 +536,4 @@ Source 1006 (live stream, the original book launch event with Q&A and owner call
 - D11: a sales team on inbound demand is a one-time conversion lift; growth then comes from reaching more of the avatar.
 - M31: products bought once: extended warranty, maintenance and accessories, with the UK insurance-regulation check for warranties.
 - M40: the first programme set at the shortest believable time; test shorter, paid-up-front first programmes where monthly buyers cancel.
-
-## v365 (15 November 2026)
-Source 1005 (live stream replay of a book launch event with a 3-hour call-in segment, 6h41).
-- M40: sell renewals mid-term; offer the subscription at the moment of a one-off sale, with the one-off priced well above one period.
-- C14: handle a cheaper competing quote by line-by-line comparison and an ownership-cost walk-through; match only within margin, preferably first period only, and log the margin effect.
-- L79: speaking slots judged by avatar density, an end-of-talk form in place of a pitch, organiser attendee lists only with confirmed consent.
-- L57: tag readers by the topic they click and send one automated offer on that topic.
-
-## v364 (15 November 2026)
-Source 1004 (live stream, "We get 34.2M Views a Month. Here's how (just copy me)", 2h54).
-- L60: judge content by real responses from the avatar, not views; four elements of influence in each piece; long form and live over short clips; test new styles as extras, never replacements.
-- L47: rotate lead magnets on a daily channel, three-second calls, mostly light asks.
-
-## v363 (15 November 2026)
-Source 1003 (live stream, "How to actually achieve anything | Hormozi Hotline", 2h19).
-- D7: software trial churn measured from paid conversion, acquisition cost per paying customer, activation rewarded with stated terms.
-- C13: real-setting rehearsal and early activity recognition for field reps; trainer bonus with paid sign-off support.
-
-## v362 (15 November 2026)
-Source 1002 (live stream, "Brutally Honest Advice For Mental Toughness | Hormozi Hotline", 4h11).
-- New F35 (rules-strategy-2c.md): steadiness under setbacks as four practised skills judged by behaviour.
-- New X25 [Fixed] (rules-legal-b.md): never pay for patient or service-user referrals; US Anti-Kickback Statute and safe harbours, UK Bribery Act.
-- M40: running totals and budget question for usage-billed clients; subscription or one-off chosen by lifetime earnings per click.
-- D11: two coaching team models.
-- L69: regulated referral sources under X25, launch then integrate.
-- L2: avoid mid-priced labour-heavy services to small owners.
-- M19: keep a sale need-to-know within TUPE duties; keep growing during diligence.
-
-## v361 (15 November 2026)
-Source 1001 (live stream, "How to Build a Business That Runs Without You", 1h41).
-- M40: annual prepay offer sized against the average member lifetime.
-- L69: in project businesses, track retention and acquisition per referring partner.
 

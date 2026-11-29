@@ -1,6 +1,24 @@
-Business rulebook version: v460 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
+Business rulebook version: v461 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
 
-# Changelog, older entries (v229 to v91)
+# Changelog, older entries (v235 to v91)
+
+## v235 (13 November 2026)
+Source 423, "I Challenged My Team To Replace Themselves with AI" (Alex Hormozi). F34: each person finds tools to replace a week of their own tasks; AI likeness of the owner never passed off as live.
+
+## v234 (13 November 2026)
+Source 422, "How The World's RICHEST Man Made His Money" (Alex Hormozi). M2: four price positions, speed and convenience for wealthy buyers.
+
+## v233 (13 November 2026)
+Source 421, "I Built 4 Businesses In A Row To Show It's Not Luck" (Alex Hormozi). D9: improve from the best performers' shared practices. T1: headcount from workload, top-down hiring, choosing which debt. T2: in-house technical leadership for software. rules-delivery.md split: D12 to D17 now in rules-delivery-b.md.
+
+## v232 (13 November 2026)
+Source 419, "17 Life-Changing Conversations I Wish I Had Earlier" (Alex Hormozi). T3: partners don't move until agreed. M19: written investment rules by what the owner knows.
+
+## v231 (13 November 2026)
+Source 418, "Hardcore Business Lessons I Learned From A Dealer" (Alex Hormozi). M31: guardrail on the anything-else close, off-season care service. O40: by-products as bonuses.
+
+## v230 (13 November 2026)
+Source 417, "Why You Shouldn't Copy Me" (Alex Hormozi). O2: never copy a rival's identity or story, real beliefs that break the stereotype. L2: do the avatar's job before blaming marketing.
 
 ## v229 (13 November 2026)
 Source 416, "HOW TO GET WHAT YOU WANT" (Alex Hormozi). L32: proof where buyers wait, the how-much-proof question, real credentials only. L46: small gifts sized to the person.
