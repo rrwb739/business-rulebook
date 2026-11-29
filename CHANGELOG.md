@@ -1,6 +1,12 @@
-Business rulebook version: v459 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
+Business rulebook version: v460 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
 
 # Changelog
+
+## v460 (29 November 2026)
+- rule map check (daily): rules changed in v457 to v459 checked against rule-map.md (L12, M49, X18, M9, C15, M28, L15, L36, F28, F33, M30).
+- rule-map.md: L15 added to "Judging results or changing a template, offer or channel" (check the cost to win a client before filtering leads); M49 added to "Designing or changing the offer, a guarantee or the price" for matching or introduction businesses (brings X18 in by mention).
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v459 (28 November 2026)
 - rule-map.md (new file): for each common task type, the rules that must always be read in full; the floor before the index passes.

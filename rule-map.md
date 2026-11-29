@@ -1,4 +1,4 @@
-Business rulebook version: v459 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-28
+Business rulebook version: v460 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
 
 # Rule map: the rules every task must read in full
 
@@ -25,13 +25,13 @@ L2, L8, L9, L49, L80, X2
 L4, L6, L12, L30, L41, L43, L53, L70
 
 ## Judging results or changing a template, offer or channel
-L3, L16, L17, L42, L43, L53, L63, F2
+L3, L15, L16, L17, L42, L43, L53, L63, F2
 
 ## Choosing a market or a business, or the owner wants to change business
 F33, L1, L2, L3, F2, F3, F16, F22, F25, O2, L32, D8
 
 ## Designing or changing the offer, a guarantee or the price
-O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, X9
+O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, M49 (matching or introduction business), X9
 
 ## A web page, landing page or opt-in page
 L44, L47, L73, O12, O17, O19, O47, L32, F29, W1, X9
