@@ -1,6 +1,14 @@
-Business rulebook version: v462 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-30
+Business rulebook version: v463 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-30
 
 # Changelog
+
+## v463 (30 November 2026)
+- F13: when the owner is the constraint, free them before hiring: prioritise by inversion, eliminate from a 15-minute time log, delegate to spare team capacity (repeating the steps for them), then hire, sometimes a level below.
+- F22: check a believed gateway line's real share of new work before keeping it; when cutting a line, grow the kept line first, move the best staff across, then wind down (X18).
+- L62: a source that pays well per instance but runs rarely (an annual talk) is the first to raise in frequency; getting booked is its own outreach.
+- L66: list who actually sent referrals and invite the few repeat referrers into a named partner arrangement (L69), disclosed, never paid per referral in health care (X25).
+- L69: partner group presentations: same tested talk, nothing to sell today, ask members to invite the owner to their other groups, count invitations per talk.
+- Source: daily feed check, sources 2920 to 2931 (three video channels).
 
 ## v462 (30 November 2026)
 - rule map check (daily): rules changed in v461 checked against rule-map.md (M5, M19, F22, T6).
