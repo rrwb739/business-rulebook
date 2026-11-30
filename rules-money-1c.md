@@ -1,4 +1,4 @@
-Business rulebook version: v461 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
+Business rulebook version: v462 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-30
 
 ## Money models (M), continued (M9 to M18)
 

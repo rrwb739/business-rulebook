@@ -1,6 +1,13 @@
-Business rulebook version: v461 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-29
+Business rulebook version: v462 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-30
 
 # Changelog
+
+## v462 (30 November 2026)
+- rule map check (daily): rules changed in v461 checked against rule-map.md (M5, M19, F22, T6).
+- rule-map.md: M19 added to "Choosing a market or a business, or the owner wants to change business" for buying a business or opening in a new area (compare buying with opening on return on capital and effort; in regulated professions check who may own the firm or share its fees first).
+- M5 and F22 already listed on the tasks their new parts serve; T6 has no matching task type, so the passes find it.
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v461 (29 November 2026)
 - M5: brief the client-facing team before a price rise reaches clients: name the worry that the rise is greed, show what the extra margin funds, promise only real uses (X9); pay requests that follow go through T1 (source 2917).
