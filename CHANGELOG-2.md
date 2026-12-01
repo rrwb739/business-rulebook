@@ -1,6 +1,24 @@
-Business rulebook version: v463 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-30
+Business rulebook version: v464 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-01
 
-# Changelog, older entries (v235 to v91)
+# Changelog, older entries (v241 to v91)
+
+## v241 (13 November 2026)
+Source 432, "Why Looking Poor is actually Smart" (Alex Hormozi). F15: accept the first invite, prepare and bring value, judge circles by their units.
+
+## v240 (13 November 2026)
+Source 431, "The Best Student Side Hustle in 2026" (Alex Hormozi). M22: small-group pricing, selling the outcome around its driving input.
+
+## v239 (13 November 2026)
+Source 427, "Building a Frozen Yogurt Store in 11 Minutes" (Alex Hormozi). M32: self-serve pricing and ordering. F33: buying a franchise, liquidation equipment, low-ticket acquisition.
+
+## v238 (13 November 2026)
+Source 426, "7 Secrets Behind Chick-fil-A's $50B Empire" (Alex Hormozi). F22: new items often take sales from the core; don't change what works out of boredom.
+
+## v237 (13 November 2026)
+Source 425, "42 Recession Proof Money Hacks" (Alex Hormozi). M19: starter deals, the path back for money and repayment order, time to double, aligned personal and business money rules.
+
+## v236 (13 November 2026)
+Source 424, "Get RICH With These 24 Investing Rules" (Alex Hormozi). M19: written if-then deal rules. D7: deliver as if the client could leave next week.
 
 ## v235 (13 November 2026)
 Source 423, "I Challenged My Team To Replace Themselves with AI" (Alex Hormozi). F34: each person finds tools to replace a week of their own tasks; AI likeness of the owner never passed off as live.

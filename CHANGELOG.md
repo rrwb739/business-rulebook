@@ -1,6 +1,17 @@
-Business rulebook version: v463 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-11-30
+Business rulebook version: v464 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-01
 
 # Changelog
+
+## v464 (1 December 2026)
+Source: owner's request to transcribe and process the unseen videos of the last 10 days on the Alex Hormozi main channel and MoreMozi (sources 2932 to 2973: 10 MoreMozi videos, 32 main-channel Shorts; both main-channel long videos already logged).
+- M5: self-serve recurring price steps judged on lifetime earnings per click; step back to the best price and move higher payers down.
+- T3: a joint venture where the other side brings no operations is a new business; go ahead only with most skills and people already in place.
+- L69: when one partner sends most clients, recruit lookalike partners on revenue share, optional phantom pool by clients sent.
+- L59: a community for leads holds the avatar's buyers, entry controlled by the owner, judged on avatar members and sales.
+- C13: check the model clears M23 at a half to a third of the owner's close rate; once a seller is good, the owner's job is demand that outruns them.
+- L41: rule of 100 for 100 days applied afresh to each new channel or platform.
+- L59 moved unchanged from rules-leads-3b.md to rules-leads-3.md (size cap).
+- rule-map.md: no change (merges, triggers not widened).
 
 ## v463 (30 November 2026)
 - F13: when the owner is the constraint, free them before hiring: prioritise by inversion, eliminate from a 15-minute time log, delegate to spare team capacity (repeating the steps for them), then hire, sometimes a level below.
@@ -530,25 +541,3 @@ Sources 1013 to 1019 (Sharran Srivatsaa videos; 1013 to 1018 all covered or reje
 ## v370 (15 November 2026)
 Source 1012 (Sharran Srivatsaa, video on rolling up small service businesses, 14:11).
 - M19: roll-ups: the combined firm must run better than the parts; buyers price buy against build; walk every deal to the end (cost to buy against cost to run, who is paid first if it goes badly, assets inherited); seller shares plus guaranteed lending, proven on the first few purchases, with advice.
-
-## v369 (15 November 2026)
-Structural split, no rule text removed.
-- T1 (rules-team.md) now covers hiring, recruiting and pay; its management sentences moved word for word to new T6 (new file rules-team-c.md): standards, feedback, check-ins, culture, team structure and reporting. T1 had filled its file to the size limit as one rule.
-- T6: added the two lessons logged as parked under source 1006: weekly written reports for remote or less experienced staff, answered every time; a new finance lead's first 90 days (meet each leader, one dashboard, payment controls, D17).
-
-## v368 (15 November 2026)
-Source 1009 (live stream, an earlier book launch presentation, 1h27).
-- O35: launch promotion is added on top of the regular content at its usual volume, planned weeks ahead.
-
-## v367 (15 November 2026)
-Source 1007 (live stream, audience Q&A on goals, 1h29).
-- F25: with no business yet, a paid learner job inside a small business in the target trade, learning how it wins customers first.
-
-## v366 (15 November 2026)
-Source 1006 (live stream, the original book launch event with Q&A and owner calls, 7h01).
-- New T5: when the team is the wrong size or shape (keep near-term capacity; design roles before people; separate decision from communication; exits through X18).
-- D17: a second approver for payments out and for new payees or changed bank details; confirm requests on a number already on file.
-- D11: a sales team on inbound demand is a one-time conversion lift; growth then comes from reaching more of the avatar.
-- M31: products bought once: extended warranty, maintenance and accessories, with the UK insurance-regulation check for warranties.
-- M40: the first programme set at the shortest believable time; test shorter, paid-up-front first programmes where monthly buyers cancel.
-
