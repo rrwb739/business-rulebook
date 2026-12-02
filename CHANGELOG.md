@@ -1,6 +1,12 @@
-Business rulebook version: v466 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
 # Changelog
+
+## v467 (2 December 2026)
+Source: owner's request to organise the index into business domains so every business project can detect each domain a prompt touches and load the matching rules files.
+- instructions.md: new step 2e (domain scan) and a Domain map with six domains (Global, Offers and Pricing, Marketing and Content, Outbound and Lead Gen, Sales and Closing, Operations and Compliance), each with trigger topics, the rule IDs it serves and the rules files to load in full, plus cross-domain links for indirect touches; the "Passes" closing line now names the domains loaded. All 305 live rule IDs are mapped to at least one domain. No rule text, ID or file changed; the rule map (step 2d) and the passes (step 3) stay as they were.
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 v376 to v256, CHANGELOG-2 v255 to v96, CHANGELOG-3 v95 to v60).
+- templates/instructions-box.md: method step 4 starts with the domain scan.
 
 ## v466 (2 December 2026)
 Source: owner's request to transcribe and save the lessons of an Instagram reel by Alex Hormozi on sales call structure, with 7 screenshots (source 2984).
@@ -524,17 +530,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 - M26: after the first target, arrange an unused business overdraft or credit line while the accounts are strong.
 - T3: the owners' agreement covers first refusal on a leaving owner's shares, how they are valued, and when a sale is forced or blocked.
 - Source: Sharran Srivatsaa, "How Wealth Actually Survives Generations" (source 1043).
-
-## v376 (15 November 2026)
-- F2: a four-question review after any setback that must end in a concrete written change; "if we did not already have this, would we choose it today?"
-- T1: one neutral first-conversation question on practical barriers to taking the role, never about family or caring duties.
-- Source: Sharran Srivatsaa, "The Psychology of Failure" (source 1042).
-- CHANGELOG.md passed the size cap: entries v300 to v251 moved unchanged to CHANGELOG-1.md (hard rule 8).
-
-## v375 (15 November 2026)
-- W2: insight, story, lesson for memorable points; situation, complication, resolution for results and recommendations; give the way of thinking with the answer when advising; keep a phrase notebook.
-- Source: Sharran Srivatsaa, "Give Me 16 Minutes, and You'll Speak like the 1% Elite" (source 1041).
-
-## v374 (15 November 2026)
-- X20: a limited company's liability shield holds only if it is run as separate in practice; directors' remaining personal liability; moving assets out of reach of a likely claim can be undone and can be an offence.
-- Source: Sharran Srivatsaa, "This is Exactly How You Can Become Financially Free" (source 1038).

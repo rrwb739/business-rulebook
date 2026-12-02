@@ -1,6 +1,28 @@
-Business rulebook version: v466 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
-# Changelog, oldest entries (v91 to v60)
+# Changelog, oldest entries (v95 to v60)
+
+## v95, 2026-11-12
+Source 220 (Alex Hormozi YouTube: how the top 1% think about money).
+- F25: check a programme's prerequisites before buying.
+
+## v94, 2026-11-12
+Source 218 (Alex Hormozi YouTube: Scale or Fail, travel education business).
+- L61: creative as the scaling limit; variations of winners; no AI fake customers.
+- L72: lead scoring at opt-in; diallers only within consent and calling rules.
+- O11: open calls with the trade-offs for too-good-to-be-true offers.
+- K32: new case pattern.
+
+## v93, 2026-11-12
+Source 217 (Alex Hormozi YouTube: growing an audience, compilation).
+- T2: learn-and-bring-in-house agency terms.
+- L65: influence from status, power, credibility and likeness.
+- L60: long and live formats build trust; view expectations by market size.
+- L69: creator partnership terms.
+
+## v92, 2026-11-12
+Source 216 (Alex Hormozi YouTube: how to get customers to stay).
+- M9: joins against cancels, churn milestones, cancel-reason reviews, tiers only for ideal members, keep-one survey, busy and deep paths, daily presence, regulars.
 
 ## v91, 2026-11-12
 Source 215 (Alex Hormozi YouTube: helping four educational business owners).

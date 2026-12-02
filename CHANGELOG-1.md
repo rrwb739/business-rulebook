@@ -1,6 +1,20 @@
-Business rulebook version: v466 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
-# Changelog, continued (v373 to v250)
+# Changelog, continued (v376 to v256)
+
+## v376 (15 November 2026)
+- F2: a four-question review after any setback that must end in a concrete written change; "if we did not already have this, would we choose it today?"
+- T1: one neutral first-conversation question on practical barriers to taking the role, never about family or caring duties.
+- Source: Sharran Srivatsaa, "The Psychology of Failure" (source 1042).
+- CHANGELOG.md passed the size cap: entries v300 to v251 moved unchanged to CHANGELOG-1.md (hard rule 8).
+
+## v375 (15 November 2026)
+- W2: insight, story, lesson for memorable points; situation, complication, resolution for results and recommendations; give the way of thinking with the answer when advising; keep a phrase notebook.
+- Source: Sharran Srivatsaa, "Give Me 16 Minutes, and You'll Speak like the 1% Elite" (source 1041).
+
+## v374 (15 November 2026)
+- X20: a limited company's liability shield holds only if it is run as separate in practice; directors' remaining personal liability; moving assets out of reach of a likely claim can be undone and can be an offence.
+- Source: Sharran Srivatsaa, "This is Exactly How You Can Become Financially Free" (source 1038).
 
 ## v373 (15 November 2026)
 - T2: ask every candidate adviser or agent the same three questions (process, common avoidable mistakes, how everyone is paid); no clear process or no straight answer on pay rules them out.
@@ -455,23 +469,3 @@ Source 465, "Biggest mistake that stopped me from getting past $30M" (Alex Hormo
 
 ## v256 (13 November 2026)
 Source 464, "The SIMPLE Managerial Framework that changed my business" (Alex Hormozi). T1: don't default to moving an underperformer into another role.
-
-## v255 (13 November 2026)
-Source 463, "Applying $100M Offers to E-Commerce" (Alex Hormozi). O8: e-commerce demonstration videos, try-before-you-buy, search-word naming.
-
-## v254 (13 November 2026)
-Source 462, "10 KEYS to a TERRIBLE Business Partnership" (Alex Hormozi). T3: what a partner must bring, alignment checks, the same-data test, a fair share from the start.
-
-## v253 (13 November 2026)
-Source 460, "1.2M Followers in 6 Months: My Content Marketing Strategy REVEALED" (Alex Hormozi). L59: content as nurture before the first target; staged growth after it.
-
-## v252 (13 November 2026)
-Source 457, "Launch A Physical Product Brand The Right Way" (Alex Hormozi). F33: choosing a consumer product tied to existing daily acts, with personalisation as a moat.
-
-## v251 (13 November 2026)
-Source 453, "How to Grow an Audience if You Have 0 Followers" (Alex Hormozi). L41: keep the outreach minimum through busy weeks; judge days on actions.
-
-Older entries (v250 and earlier) are in CHANGELOG-1.md and CHANGELOG-2.md.
-
-## v250 (13 November 2026)
-Source 448, "My Best Sales Tactic" (Alex Hormozi). M32: habit-anchored prescriptions, budget ordering, no listed-to-cross-out items.

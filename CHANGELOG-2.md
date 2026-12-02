@@ -1,6 +1,26 @@
-Business rulebook version: v466 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
-# Changelog, older entries (v249 to v92)
+# Changelog, older entries (v255 to v96)
+
+## v255 (13 November 2026)
+Source 463, "Applying $100M Offers to E-Commerce" (Alex Hormozi). O8: e-commerce demonstration videos, try-before-you-buy, search-word naming.
+
+## v254 (13 November 2026)
+Source 462, "10 KEYS to a TERRIBLE Business Partnership" (Alex Hormozi). T3: what a partner must bring, alignment checks, the same-data test, a fair share from the start.
+
+## v253 (13 November 2026)
+Source 460, "1.2M Followers in 6 Months: My Content Marketing Strategy REVEALED" (Alex Hormozi). L59: content as nurture before the first target; staged growth after it.
+
+## v252 (13 November 2026)
+Source 457, "Launch A Physical Product Brand The Right Way" (Alex Hormozi). F33: choosing a consumer product tied to existing daily acts, with personalisation as a moat.
+
+## v251 (13 November 2026)
+Source 453, "How to Grow an Audience if You Have 0 Followers" (Alex Hormozi). L41: keep the outreach minimum through busy weeks; judge days on actions.
+
+Older entries (v250 and earlier) are in CHANGELOG-1.md and CHANGELOG-2.md.
+
+## v250 (13 November 2026)
+Source 448, "My Best Sales Tactic" (Alex Hormozi). M32: habit-anchored prescriptions, budget ordering, no listed-to-cross-out items.
 
 ## v249 (13 November 2026)
 Source 447, "This ONE Thing Will Make You A Better Entrepreneur" (Alex Hormozi). F25: matching paid learning to tactical or strategic problems, free routes first.
@@ -605,25 +625,3 @@ Source 222 (Alex Hormozi YouTube: scaling a service business, coaching case).
 ## v96, 2026-11-12
 Source 221 (Alex Hormozi YouTube: why ambitious people stay mediocre).
 - F34: industry averages are not standards.
-
-## v95, 2026-11-12
-Source 220 (Alex Hormozi YouTube: how the top 1% think about money).
-- F25: check a programme's prerequisites before buying.
-
-## v94, 2026-11-12
-Source 218 (Alex Hormozi YouTube: Scale or Fail, travel education business).
-- L61: creative as the scaling limit; variations of winners; no AI fake customers.
-- L72: lead scoring at opt-in; diallers only within consent and calling rules.
-- O11: open calls with the trade-offs for too-good-to-be-true offers.
-- K32: new case pattern.
-
-## v93, 2026-11-12
-Source 217 (Alex Hormozi YouTube: growing an audience, compilation).
-- T2: learn-and-bring-in-house agency terms.
-- L65: influence from status, power, credibility and likeness.
-- L60: long and live formats build trust; view expectations by market size.
-- L69: creator partnership terms.
-
-## v92, 2026-11-12
-Source 216 (Alex Hormozi YouTube: how to get customers to stay).
-- M9: joins against cancels, churn milestones, cancel-reason reviews, tiers only for ideal members, keep-one survey, busy and deep paths, daily presence, regulars.
