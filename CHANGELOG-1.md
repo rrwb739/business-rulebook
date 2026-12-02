@@ -1,6 +1,10 @@
-Business rulebook version: v465 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v466 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
-# Changelog, continued (v372 to v249)
+# Changelog, continued (v373 to v250)
+
+## v373 (15 November 2026)
+- T2: ask every candidate adviser or agent the same three questions (process, common avoidable mistakes, how everyone is paid); no clear process or no straight answer on pay rules them out.
+- Source: Sharran Srivatsaa, "Everything You Need To Know About Buying a House" (source 1034).
 
 ## v372 (15 November 2026)
 - T1: two structured interview questions (teach me something; how did you prepare), scored on the anchored scale, and never marking a candidate down for negotiating pay.
@@ -471,6 +475,3 @@ Older entries (v250 and earlier) are in CHANGELOG-1.md and CHANGELOG-2.md.
 
 ## v250 (13 November 2026)
 Source 448, "My Best Sales Tactic" (Alex Hormozi). M32: habit-anchored prescriptions, budget ordering, no listed-to-cross-out items.
-
-## v249 (13 November 2026)
-Source 447, "This ONE Thing Will Make You A Better Entrepreneur" (Alex Hormozi). F25: matching paid learning to tactical or strategic problems, free routes first.

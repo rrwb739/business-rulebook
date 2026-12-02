@@ -1,6 +1,12 @@
-Business rulebook version: v465 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v466 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
 # Changelog
+
+## v466 (2 December 2026)
+Source: owner's request to transcribe and save the lessons of an Instagram reel by Alex Hormozi on sales call structure, with 7 screenshots (source 2984).
+- C11: when a prospect won't book the next step: two specific times, three true reasons to book now, a shorter slot, then book the moment they planned to reply; a clear no ends it.
+- rule-map.md: no change (merge, trigger not widened).
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v373 to v250, CHANGELOG-2 v249 to v92).
 
 ## v465 (2 December 2026)
 Source: daily feed check (sources 2974 to 2983: 10 videos, read from native captions).
@@ -532,7 +538,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 ## v374 (15 November 2026)
 - X20: a limited company's liability shield holds only if it is run as separate in practice; directors' remaining personal liability; moving assets out of reach of a likely claim can be undone and can be an offence.
 - Source: Sharran Srivatsaa, "This is Exactly How You Can Become Financially Free" (source 1038).
-
-## v373 (15 November 2026)
-- T2: ask every candidate adviser or agent the same three questions (process, common avoidable mistakes, how everyone is paid); no clear process or no straight answer on pay rules them out.
-- Source: Sharran Srivatsaa, "Everything You Need To Know About Buying a House" (source 1034).
