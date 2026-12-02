@@ -1,6 +1,14 @@
-Business rulebook version: v464 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-01
+Business rulebook version: v465 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
 # Changelog
+
+## v465 (2 December 2026)
+Source: daily feed check (sources 2974 to 2983: 10 videos, read from native captions).
+- F30: while one constraint is open, other departments don't run separate priorities; each judges its work by whether it helps clear the constraint, normal selling and delivery continue, other problems are logged, not worked.
+- M1: an industry's average margin is never the bar; margin follows the value of the output over its inputs, so compare with the best of the model.
+- M19: run a chosen raise as a sale: ask what each investor must believe, prove a costly belief with a smaller raise first, justify a step-up by the risky assumption since proven, voting share classes only with an adviser (X20).
+- T3: an agreed wind-down as a fourth clean exit for partners: plan with the numbers, no growth spend, cut costs, keep every client commitment (X3), split the cash.
+- T1: judge a threat to leave by what the person did after past changes, not the words.
 
 ## v464 (1 December 2026)
 Source: owner's request to transcribe and process the unseen videos of the last 10 days on the Alex Hormozi main channel and MoreMozi (sources 2932 to 2973: 10 MoreMozi videos, 32 main-channel Shorts; both main-channel long videos already logged).
@@ -528,16 +536,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 ## v373 (15 November 2026)
 - T2: ask every candidate adviser or agent the same three questions (process, common avoidable mistakes, how everyone is paid); no clear process or no straight answer on pay rules them out.
 - Source: Sharran Srivatsaa, "Everything You Need To Know About Buying a House" (source 1034).
-
-## v372 (15 November 2026)
-- T1: two structured interview questions (teach me something; how did you prepare), scored on the anchored scale, and never marking a candidate down for negotiating pay.
-- T6: when work misses a standard that was never shown, the leader owns the gap and gives two or three finished examples of good work.
-- Source: Sharran Srivatsaa, "If You Only Watch One Business Video, Make It This" (source 1025).
-
-## v371 (15 November 2026)
-Sources 1013 to 1019 (Sharran Srivatsaa videos; 1013 to 1018 all covered or rejected as personal finance).
-- New W2 (rules-writing.md): presenting or explaining an idea: at most three main ideas, ordered why, what, how, now; a simple shape where it helps; draft out loud, then restructure. Source 1019.
-
-## v370 (15 November 2026)
-Source 1012 (Sharran Srivatsaa, video on rolling up small service businesses, 14:11).
-- M19: roll-ups: the combined firm must run better than the parts; buyers price buy against build; walk every deal to the end (cost to buy against cost to run, who is paid first if it goes badly, assets inherited); seller shares plus guaranteed lending, proven on the first few purchases, with advice.

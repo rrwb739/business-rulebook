@@ -1,6 +1,19 @@
-Business rulebook version: v464 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-01
+Business rulebook version: v465 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
-# Changelog, continued (v369 to v242)
+# Changelog, continued (v372 to v249)
+
+## v372 (15 November 2026)
+- T1: two structured interview questions (teach me something; how did you prepare), scored on the anchored scale, and never marking a candidate down for negotiating pay.
+- T6: when work misses a standard that was never shown, the leader owns the gap and gives two or three finished examples of good work.
+- Source: Sharran Srivatsaa, "If You Only Watch One Business Video, Make It This" (source 1025).
+
+## v371 (15 November 2026)
+Sources 1013 to 1019 (Sharran Srivatsaa videos; 1013 to 1018 all covered or rejected as personal finance).
+- New W2 (rules-writing.md): presenting or explaining an idea: at most three main ideas, ordered why, what, how, now; a simple shape where it helps; draft out loud, then restructure. Source 1019.
+
+## v370 (15 November 2026)
+Source 1012 (Sharran Srivatsaa, video on rolling up small service businesses, 14:11).
+- M19: roll-ups: the combined firm must run better than the parts; buyers price buy against build; walk every deal to the end (cost to buy against cost to run, who is paid first if it goes badly, assets inherited); seller shares plus guaranteed lending, proven on the first few purchases, with advice.
 
 ## v369 (15 November 2026)
 Structural split, no rule text removed.
@@ -461,24 +474,3 @@ Source 448, "My Best Sales Tactic" (Alex Hormozi). M32: habit-anchored prescript
 
 ## v249 (13 November 2026)
 Source 447, "This ONE Thing Will Make You A Better Entrepreneur" (Alex Hormozi). F25: matching paid learning to tactical or strategic problems, free routes first.
-
-## v248 (13 November 2026)
-Source 446, "How I Wrote A #1 Bestseller with $0 and No Publisher" (Alex Hormozi). W1: show not tell, stakes, stories in long pieces, testing frameworks, honest avatar readers.
-
-## v247 (13 November 2026)
-Source 445, "How To Build Large Sales Teams" (Alex Hormozi). C13: weekly coaching per seller, two-week standard, testimonials at huddle, one named decision per call.
-
-## v246 (13 November 2026)
-Source 440, "14 Life Lessons I Wish I Knew Earlier" (Alex Hormozi). C12: four-point terms. L66: a repeatable one-sentence description.
-
-## v245 (13 November 2026)
-Source 439, "10 Different Ways To Break Down Making $1 Million" (Alex Hormozi). F30: buying small businesses with deferred payments, combining them.
-
-## v244 (13 November 2026)
-Source 436, "This ONE Equation Will Make You RICH" (Alex Hormozi). O8: no guarantee condition chosen because almost no one will meet it.
-
-## v243 (13 November 2026)
-Source 435, "How to get customers to pay forever" (Alex Hormozi). L65: the no-marketing test; repeat business counts like recurring.
-
-## v242 (13 November 2026)
-Source 433, "A YouTuber Asked Me How To Business" (Alex Hormozi). L69: sell sponsorship actively, co-hosts. F33: size options by buyers times gross profit, discounted by copyability.

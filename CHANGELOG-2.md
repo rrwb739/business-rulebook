@@ -1,6 +1,27 @@
-Business rulebook version: v464 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-01
+Business rulebook version: v465 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
 
-# Changelog, older entries (v241 to v91)
+# Changelog, older entries (v248 to v92)
+
+## v248 (13 November 2026)
+Source 446, "How I Wrote A #1 Bestseller with $0 and No Publisher" (Alex Hormozi). W1: show not tell, stakes, stories in long pieces, testing frameworks, honest avatar readers.
+
+## v247 (13 November 2026)
+Source 445, "How To Build Large Sales Teams" (Alex Hormozi). C13: weekly coaching per seller, two-week standard, testimonials at huddle, one named decision per call.
+
+## v246 (13 November 2026)
+Source 440, "14 Life Lessons I Wish I Knew Earlier" (Alex Hormozi). C12: four-point terms. L66: a repeatable one-sentence description.
+
+## v245 (13 November 2026)
+Source 439, "10 Different Ways To Break Down Making $1 Million" (Alex Hormozi). F30: buying small businesses with deferred payments, combining them.
+
+## v244 (13 November 2026)
+Source 436, "This ONE Equation Will Make You RICH" (Alex Hormozi). O8: no guarantee condition chosen because almost no one will meet it.
+
+## v243 (13 November 2026)
+Source 435, "How to get customers to pay forever" (Alex Hormozi). L65: the no-marketing test; repeat business counts like recurring.
+
+## v242 (13 November 2026)
+Source 433, "A YouTuber Asked Me How To Business" (Alex Hormozi). L69: sell sponsorship actively, co-hosts. F33: size options by buyers times gross profit, discounted by copyability.
 
 ## v241 (13 November 2026)
 Source 432, "Why Looking Poor is actually Smart" (Alex Hormozi). F15: accept the first invite, prepare and bring value, judge circles by their units.
@@ -603,12 +624,3 @@ Source 217 (Alex Hormozi YouTube: growing an audience, compilation).
 ## v92, 2026-11-12
 Source 216 (Alex Hormozi YouTube: how to get customers to stay).
 - M9: joins against cancels, churn milestones, cancel-reason reviews, tiers only for ideal members, keep-one survey, busy and deep paths, daily presence, regulars.
-
-## v91, 2026-11-12
-Source 215 (Alex Hormozi YouTube: helping four educational business owners).
-- M40: teaching businesses charge the skill up front, small continuity.
-- M9: when many never start, sell only the profile that sticks.
-- L61: cold traffic converts worse than warm; launch the sales route with the ads.
-- T1: recruit key specialists from admired businesses; core functions in house.
-- K31: new case pattern.
-
