@@ -1,6 +1,39 @@
-Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v468 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-03
 
-# Changelog, oldest entries (v95 to v60)
+# Changelog, oldest entries (v101 to v60)
+
+## v101, 2026-11-12
+Source 226 (Alex Hormozi YouTube: how to win at anything).
+- F30: changes cost a dip; one or two material changes a year for small teams.
+- L62: judge more on absolute profit above the ratio floor.
+- Split (hard rule 8): instructions-index-1.md reached 39.6KB, so the L section moved unchanged to instructions-index-1b.md; instructions.md and README name all three index files.
+
+## v100, 2026-11-12
+Source 225 (Alex Hormozi YouTube: a business that runs itself).
+- D5: green, yellow, red hand-off; decision rules with spending limits; scorecards.
+- T1: learning rate; group interviews.
+- L32: proof capture built into operations.
+
+## v99, 2026-11-12
+Source 224 (Alex Hormozi YouTube: 15 brutal truths).
+- F20: name the avoided trade, play the fear out in specifics.
+
+## v98, 2026-11-12
+Source 223 (Alex Hormozi YouTube: watch this to get ahead, compilation).
+- O19: teach how it works to sell, sell the doing.
+- C13: blackout memorisation and stop-and-correct role-play.
+
+## v97, 2026-11-12
+Source 222 (Alex Hormozi YouTube: scaling a service business, coaching case).
+- D11: four supply fixes and the business each builds; groups presented as better; set calls and lifelines.
+- M37: partial up-front share before delivery.
+- M28: test one long session against multi-day challenges.
+- L79: renewals at client events.
+- K33: new case pattern.
+
+## v96, 2026-11-12
+Source 221 (Alex Hormozi YouTube: why ambitious people stay mediocre).
+- F34: industry averages are not standards.
 
 ## v95, 2026-11-12
 Source 220 (Alex Hormozi YouTube: how the top 1% think about money).

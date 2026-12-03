@@ -1,6 +1,21 @@
-Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v468 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-03
 
-# Changelog, older entries (v255 to v96)
+# Changelog, older entries (v260 to v102)
+
+## v260 (13 November 2026)
+Source 473, "Top 10 Fast Business Lessons From My Last 10 Years" (Alex Hormozi). F2: a steady, believable quarterly growth target checked against the last four quarters. F22: ask existing clients to choose between more of the current offer and a new line before building it.
+
+## v259 (13 November 2026)
+Source 471, "How to CLOSE THE SALE when the prospect says, 'I left my wallet at home..'" (Alex Hormozi). C10: the "wrong card" stall after a yes (reconfirm, pay in the provider's own page) and a first charge set for payday only for a buyer who can afford it, with no unwanted card or invented policy.
+
+## v258 (13 November 2026)
+Source 466, "2 Types of Business Risk and the One I Choose EVERY TIME" (Alex Hormozi). F33: idea risk against execution risk, compounding likely wins over long shots.
+
+## v257 (13 November 2026)
+Source 465, "Biggest mistake that stopped me from getting past $30M" (Alex Hormozi). F30: the three margin squeezes of scaling one paid channel and how to offset them.
+
+## v256 (13 November 2026)
+Source 464, "The SIMPLE Managerial Framework that changed my business" (Alex Hormozi). T1: don't default to moving an underperformer into another role.
 
 ## v255 (13 November 2026)
 Source 463, "Applying $100M Offers to E-Commerce" (Alex Hormozi). O8: e-commerce demonstration videos, try-before-you-buy, search-word naming.
@@ -592,36 +607,3 @@ Source 228 (Alex Hormozi YouTube: Scale or Fail, waste collection).
 - M20: design the first transaction so blended first cash beats costs.
 - T1: commission sales hiring.
 - K34: new case pattern.
-
-## v101, 2026-11-12
-Source 226 (Alex Hormozi YouTube: how to win at anything).
-- F30: changes cost a dip; one or two material changes a year for small teams.
-- L62: judge more on absolute profit above the ratio floor.
-- Split (hard rule 8): instructions-index-1.md reached 39.6KB, so the L section moved unchanged to instructions-index-1b.md; instructions.md and README name all three index files.
-
-## v100, 2026-11-12
-Source 225 (Alex Hormozi YouTube: a business that runs itself).
-- D5: green, yellow, red hand-off; decision rules with spending limits; scorecards.
-- T1: learning rate; group interviews.
-- L32: proof capture built into operations.
-
-## v99, 2026-11-12
-Source 224 (Alex Hormozi YouTube: 15 brutal truths).
-- F20: name the avoided trade, play the fear out in specifics.
-
-## v98, 2026-11-12
-Source 223 (Alex Hormozi YouTube: watch this to get ahead, compilation).
-- O19: teach how it works to sell, sell the doing.
-- C13: blackout memorisation and stop-and-correct role-play.
-
-## v97, 2026-11-12
-Source 222 (Alex Hormozi YouTube: scaling a service business, coaching case).
-- D11: four supply fixes and the business each builds; groups presented as better; set calls and lifelines.
-- M37: partial up-front share before delivery.
-- M28: test one long session against multi-day challenges.
-- L79: renewals at client events.
-- K33: new case pattern.
-
-## v96, 2026-11-12
-Source 221 (Alex Hormozi YouTube: why ambitious people stay mediocre).
-- F34: industry averages are not standards.

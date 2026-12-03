@@ -1,6 +1,15 @@
-Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v468 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-03
 
 # Changelog
+
+## v468 (3 December 2026)
+Source: daily feed check, MoreMozi long videos (sources 2985 to 2994), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
+- L2: for a small, nameable avatar, check what the business would earn if every buyer bought at today's price and delivery; fix price or model first if that ceiling is not clearly very profitable (source 2987).
+- L59: for a small, nameable avatar, a large audience's inbound brings mostly non-buyers; list every target by name and contact them directly, with content and audience as the reason they take the call (source 2987).
+- M8: education that feeds a repeat-product business is judged on the share of its buyers who become ongoing product buyers and priced to maximise that; test a starter product purchase with the education included (source 2988).
+- T3: equity given to employees too early: shares and salary kept apart, salary judged as any employee's and changed only lawfully; new units in a separate entity, a buyout or a candid conversation; hire the leaders needed either way (source 2990).
+- rule-map.md and Domain map: no change (merges, no trigger widened).
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 v380 to v261, CHANGELOG-2 v260 to v102, CHANGELOG-3 v101 to v60).
 
 ## v467 (2 December 2026)
 Source: owner's request to organise the index into business domains so every business project can detect each domain a prompt touches and load the matching rules files.
@@ -513,20 +522,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 ## v381 (15 November 2026)
 - M19: before buying a business, ask and independently check why the owner is selling; tie part of the price to a handover and results where it depends on one person.
 - Source: Sharran Srivatsaa, live "The Biggest Wealth Building Opportunity In America" (source 1053).
-
-## v380 (15 November 2026)
-- T6: state the vision as one concrete line the team can test opportunities against, with its anti-vision; ask each person starting a role what tools and support they need and provide them before judging results.
-- Source: Sharran Srivatsaa, live "The REAL Job of A CEO" (source 1052).
-
-## v379 (15 November 2026)
-- F3: when results stall, separate a model problem from an execution problem: if others make the same model work, fix execution first.
-- Source: Sharran Srivatsaa, live "Answering Your Money Questions" (source 1047).
-
-## v378 (15 November 2026)
-- D14: when the business has been paid more than agreed or gained from an error the client never noticed, tell the client and return it unasked.
-- Source: Sharran Srivatsaa, "Everything I Learned at Goldman Sachs in 17 Minutes" (source 1045).
-
-## v377 (15 November 2026)
-- M26: after the first target, arrange an unused business overdraft or credit line while the accounts are strong.
-- T3: the owners' agreement covers first refusal on a leaving owner's shares, how they are valued, and when a sale is forced or blocked.
-- Source: Sharran Srivatsaa, "How Wealth Actually Survives Generations" (source 1043).

@@ -1,6 +1,23 @@
-Business rulebook version: v467 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-02
+Business rulebook version: v468 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-03
 
-# Changelog, continued (v376 to v256)
+# Changelog, continued (v380 to v261)
+
+## v380 (15 November 2026)
+- T6: state the vision as one concrete line the team can test opportunities against, with its anti-vision; ask each person starting a role what tools and support they need and provide them before judging results.
+- Source: Sharran Srivatsaa, live "The REAL Job of A CEO" (source 1052).
+
+## v379 (15 November 2026)
+- F3: when results stall, separate a model problem from an execution problem: if others make the same model work, fix execution first.
+- Source: Sharran Srivatsaa, live "Answering Your Money Questions" (source 1047).
+
+## v378 (15 November 2026)
+- D14: when the business has been paid more than agreed or gained from an error the client never noticed, tell the client and return it unasked.
+- Source: Sharran Srivatsaa, "Everything I Learned at Goldman Sachs in 17 Minutes" (source 1045).
+
+## v377 (15 November 2026)
+- M26: after the first target, arrange an unused business overdraft or credit line while the accounts are strong.
+- T3: the owners' agreement covers first refusal on a leaving owner's shares, how they are valued, and when a sale is forced or blocked.
+- Source: Sharran Srivatsaa, "How Wealth Actually Survives Generations" (source 1043).
 
 ## v376 (15 November 2026)
 - F2: a four-question review after any setback that must end in a concrete written change; "if we did not already have this, would we choose it today?"
@@ -454,18 +471,3 @@ Source 477, "KEYNOTE: Small To BIG. The Big 4 Customer Acquisition Models." (Ale
 
 ## v261 (13 November 2026)
 Source 475, "How I built a 1.2M follower audience in 6 months" (Alex Hormozi). L47: short calls to action at the start, middle and end of long content, rotated from a bank of wordings and judged on the action counted.
-
-## v260 (13 November 2026)
-Source 473, "Top 10 Fast Business Lessons From My Last 10 Years" (Alex Hormozi). F2: a steady, believable quarterly growth target checked against the last four quarters. F22: ask existing clients to choose between more of the current offer and a new line before building it.
-
-## v259 (13 November 2026)
-Source 471, "How to CLOSE THE SALE when the prospect says, 'I left my wallet at home..'" (Alex Hormozi). C10: the "wrong card" stall after a yes (reconfirm, pay in the provider's own page) and a first charge set for payday only for a buyer who can afford it, with no unwanted card or invented policy.
-
-## v258 (13 November 2026)
-Source 466, "2 Types of Business Risk and the One I Choose EVERY TIME" (Alex Hormozi). F33: idea risk against execution risk, compounding likely wins over long shots.
-
-## v257 (13 November 2026)
-Source 465, "Biggest mistake that stopped me from getting past $30M" (Alex Hormozi). F30: the three margin squeezes of scaling one paid channel and how to offset them.
-
-## v256 (13 November 2026)
-Source 464, "The SIMPLE Managerial Framework that changed my business" (Alex Hormozi). T1: don't default to moving an underperformer into another role.
