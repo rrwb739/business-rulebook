@@ -1,7 +1,17 @@
-Business rulebook version: v469 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
 
-# Changelog, oldest entries (v101 to v60)
+# Changelog, oldest entries (v103 to v60)
 
+## v103, 2026-11-12
+Source 233 (Alex Hormozi YouTube: being unknown is an advantage).
+- O2: a small seller's true edge over the leader, stated only where checkable.
+- O31: no cost judgement while listing solutions; modest-cost, high-value ideas in trim.
+
+## v102, 2026-11-12
+Source 228 (Alex Hormozi YouTube: Scale or Fail, waste collection).
+- M20: design the first transaction so blended first cash beats costs.
+- T1: commission sales hiring.
+- K34: new case pattern.
 ## v101, 2026-11-12
 Source 226 (Alex Hormozi YouTube: how to win at anything).
 - F30: changes cost a dip; one or two material changes a year for small teams.

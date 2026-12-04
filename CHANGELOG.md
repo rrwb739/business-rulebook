@@ -1,6 +1,14 @@
-Business rulebook version: v469 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
 
 # Changelog
+
+## v470 (4 December 2026)
+Source: daily feed check, MoreMozi long videos (sources 2995 to 3004), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
+- F28: a product pitched to a shop is sold as a reason for shoppers to come in, shown with the business's own or consented stockist data on visits and what else they buy; with no data, a trial placement judged on those numbers; no stockist's figures quoted to another without permission (source 2995).
+- M15: build each opening from the unit that works: item list, saved basket and supplier list, orders scheduled backwards from the opening date by lead time, marketing run on the same timeline as its own checklist (source 2997).
+- M9: two member questions (which one part to keep; which part they would miss least), tallied at about 100 answers on a regular cycle, to cut towards the three or four parts most chosen (source 3002).
+- rule-map.md and Domain map: no change (merges; F28's new part has no task type and F28 sits in the Global domain).
+- Changelog cascade: oldest entries moved unchanged.
 
 ## v469 (4 December 2026)
 - rule map check (daily): rules changed in v463 to v468 checked against rule-map.md (F13, F22, L62, L66, L69, M5, T3, L59, C13, L41, F30, M1, M19, T1, C11, L2, M8).
@@ -510,22 +518,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 - M19: revenue-based finance for marketing only once acquisition cost and lifetime gross profit are proven over several cohorts; compare full cost with other options and take advice.
 - Source: Sharran Srivatsaa, Short on revenue-based marketing finance (source 1135).
 
-## v385 (15 November 2026)
-- T1: write the first hire's role from the owner's list of recurring tasks that block growth, not a copied job description.
-- Source: Sharran Srivatsaa, Short "Before You Hire, Solve the Pain of Today" (source 1070).
-
-## v384 (15 November 2026)
-- M48: once a year, under confidentiality, ask a few likely buyers what they would pay and what would make it worth meaningfully more; use the answers as an input to next year's plan.
-- Source: Sharran Srivatsaa, live "This Formula Has Made More Millionaires Than a Harvard MBA" (source 1061).
-
-## v383 (15 November 2026)
-- T6: credit named people for exactly what they did, never only "the team".
-- Source: Sharran Srivatsaa, live "Every Rule That Helped Me Build 2x Billion Dollar Businesses" (source 1058).
-
-## v382 (15 November 2026)
-- T6: a five-step coaching conversation that leaves the work with the person; no memo, no meeting; three-year picture, one-year target and 90-day actions with two or three priorities each.
-- Source: Sharran Srivatsaa, live "How the Top 1% CEOs Create Businesses That Run Without Them" (source 1057).
-
-## v381 (15 November 2026)
-- M19: before buying a business, ask and independently check why the owner is selling; tie part of the price to a handover and results where it depends on one person.
-- Source: Sharran Srivatsaa, live "The Biggest Wealth Building Opportunity In America" (source 1053).

@@ -1,4 +1,4 @@
-Business rulebook version: v469 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
 
 # Rule index, part 2 of 5: Leads and marketing (L)
 

@@ -1,7 +1,26 @@
-Business rulebook version: v469 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
 
-# Changelog, continued (v380 to v261)
+# Changelog, continued (v385 to v265)
 
+## v385 (15 November 2026)
+- T1: write the first hire's role from the owner's list of recurring tasks that block growth, not a copied job description.
+- Source: Sharran Srivatsaa, Short "Before You Hire, Solve the Pain of Today" (source 1070).
+
+## v384 (15 November 2026)
+- M48: once a year, under confidentiality, ask a few likely buyers what they would pay and what would make it worth meaningfully more; use the answers as an input to next year's plan.
+- Source: Sharran Srivatsaa, live "This Formula Has Made More Millionaires Than a Harvard MBA" (source 1061).
+
+## v383 (15 November 2026)
+- T6: credit named people for exactly what they did, never only "the team".
+- Source: Sharran Srivatsaa, live "Every Rule That Helped Me Build 2x Billion Dollar Businesses" (source 1058).
+
+## v382 (15 November 2026)
+- T6: a five-step coaching conversation that leaves the work with the person; no memo, no meeting; three-year picture, one-year target and 90-day actions with two or three priorities each.
+- Source: Sharran Srivatsaa, live "How the Top 1% CEOs Create Businesses That Run Without Them" (source 1057).
+
+## v381 (15 November 2026)
+- M19: before buying a business, ask and independently check why the owner is selling; tie part of the price to a handover and results where it depends on one person.
+- Source: Sharran Srivatsaa, live "The Biggest Wealth Building Opportunity In America" (source 1053).
 ## v380 (15 November 2026)
 - T6: state the vision as one concrete line the team can test opportunities against, with its anti-vision; ask each person starting a role what tools and support they need and provide them before judging results.
 - Source: Sharran Srivatsaa, live "The REAL Job of A CEO" (source 1052).
@@ -460,14 +479,3 @@ Source 488, "Starting a software company is a TERRIBLE F@#$ING IDEA... [TRIGGER 
 ## v265 (13 November 2026)
 Source 485, "How the best entrepreneurs REDEFINE reality.." (Alex Hormozi). C14: linking the decision to a value the buyer stated in their own words, only where the offer truly serves it, never a label they didn't claim or a guilt trap.
 
-## v264 (13 November 2026)
-Source 480, "I emailed myself all of my failures for the last 5 years...this is what I learned.." (Alex Hormozi). M10: when results jump, check for a market wave before crediting the method; push hard while it lasts and plan for the fade.
-
-## v263 (13 November 2026)
-Source 479, "I sold 8 businesses by age 32 [here's how]" (Alex Hormozi). New M48: the process of selling all or part of the business (deal killers first, written priorities, adviser choice and fees, judging offers on cash kept, diligence, purchase agreement points, walk-away).
-
-## v262 (13 November 2026)
-Source 477, "KEYNOTE: Small To BIG. The Big 4 Customer Acquisition Models." (Alex Hormozi). L69: full integration into a partner's onboarding by solving its biggest problem, the reseller-training route, and gifts to partners kept within X18 and X19.
-
-## v261 (13 November 2026)
-Source 475, "How I built a 1.2M follower audience in 6 months" (Alex Hormozi). L47: short calls to action at the start, middle and end of long content, rotated from a bank of wordings and judged on the action counted.

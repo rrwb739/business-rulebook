@@ -1,7 +1,18 @@
-Business rulebook version: v469 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
 
-# Changelog, older entries (v260 to v102)
+# Changelog, older entries (v264 to v104)
 
+## v264 (13 November 2026)
+Source 480, "I emailed myself all of my failures for the last 5 years...this is what I learned.." (Alex Hormozi). M10: when results jump, check for a market wave before crediting the method; push hard while it lasts and plan for the fade.
+
+## v263 (13 November 2026)
+Source 479, "I sold 8 businesses by age 32 [here's how]" (Alex Hormozi). New M48: the process of selling all or part of the business (deal killers first, written priorities, adviser choice and fees, judging offers on cash kept, diligence, purchase agreement points, walk-away).
+
+## v262 (13 November 2026)
+Source 477, "KEYNOTE: Small To BIG. The Big 4 Customer Acquisition Models." (Alex Hormozi). L69: full integration into a partner's onboarding by solving its biggest problem, the reseller-training route, and gifts to partners kept within X18 and X19.
+
+## v261 (13 November 2026)
+Source 475, "How I built a 1.2M follower audience in 6 months" (Alex Hormozi). L47: short calls to action at the start, middle and end of long content, rotated from a bank of wordings and judged on the action counted.
 ## v260 (13 November 2026)
 Source 473, "Top 10 Fast Business Lessons From My Last 10 Years" (Alex Hormozi). F2: a steady, believable quarterly growth target checked against the last four quarters. F22: ask existing clients to choose between more of the current offer and a new line before building it.
 
@@ -597,13 +608,3 @@ Owner's instruction, council run: the five-step algorithm applied to the buyer's
 - O21: buyer-side five-step pass, then likelihood, a real guarantee, and price against the next best option's total cost.
 - F34: index pointer to O21.
 
-## v103, 2026-11-12
-Source 233 (Alex Hormozi YouTube: being unknown is an advantage).
-- O2: a small seller's true edge over the leader, stated only where checkable.
-- O31: no cost judgement while listing solutions; modest-cost, high-value ideas in trim.
-
-## v102, 2026-11-12
-Source 228 (Alex Hormozi YouTube: Scale or Fail, waste collection).
-- M20: design the first transaction so blended first cash beats costs.
-- T1: commission sales hiring.
-- K34: new case pattern.
