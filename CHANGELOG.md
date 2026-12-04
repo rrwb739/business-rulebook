@@ -1,6 +1,13 @@
-Business rulebook version: v468 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-03
+Business rulebook version: v469 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
 
 # Changelog
+
+## v469 (4 December 2026)
+- rule map check (daily): rules changed in v463 to v468 checked against rule-map.md (F13, F22, L62, L66, L69, M5, T3, L59, C13, L41, F30, M1, M19, T1, C11, L2, M8).
+- rule-map.md: M8 added to "Designing or changing the offer, a guarantee or the price" for an entry offer, a fixed-term programme or education that leads into continuity or repeat sales (design continuity in from the start; price education that feeds repeat sales on the share who become ongoing buyers).
+- Already on a list or read through a listed rule: F22, L41, M1, M5, M19, L2 listed; F30 through F31 and F34 on every answer; L62 through L43, L4 and F22. Left to the passes (no matching task type): F13, T1, T3, C13, C11, L66, L69, L59.
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v468 (3 December 2026)
 Source: daily feed check, MoreMozi long videos (sources 2985 to 2994), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
