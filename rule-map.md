@@ -1,4 +1,4 @@
-Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
 # Rule map: the rules every task must read in full
 
@@ -10,7 +10,7 @@ Rules marked [Fixed] always win. Legal rules follow the block for the project's 
 F1, F6, F7, F31, F32, F34, X1
 
 ## Writing a first cold message (email, contact form, social message, letter)
-L4, L6 (email), L7, L10, L11, L47, L48, L50, L73, L76, L80 (social), O3, O5, O6, O8 (if a guarantee is stated), O11, O12, O17, O47, L32, W1, X2, X9
+L4, L6 (email), L7, L10, L11, L47, L48, L50, L73, L76, L80 (social), O3, O5, O6, O8 (if a guarantee is stated), O11, O12, O17, O47, L32, W1, X2, X9, F28 (pitching a product to a shop or stockist)
 
 ## Writing a follow-up message
 L12, L35, L41, L47, L50, L52, L76, L11, O17, O47, W1, L6 (email), X2, X9
@@ -28,7 +28,7 @@ L4, L6, L12, L30, L41, L43, L53, L70
 L3, L15, L16, L17, L42, L43, L53, L63, F2
 
 ## Choosing a market or a business, or the owner wants to change business
-F33, L1, L2, L3, F2, F3, F16, F22, F25, O2, L32, D8, M19 (buying a business or opening in a new area)
+F33, L1, L2, L3, F2, F3, F16, F22, F25, O2, L32, D8, M19 (buying a business or opening in a new area), M15 (opening a new location or unit)
 
 ## Designing or changing the offer, a guarantee or the price
 O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, M8 (an entry offer, a fixed-term programme or education that leads into continuity or repeat sales), M49 (matching or introduction business), X9

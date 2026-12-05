@@ -1,6 +1,13 @@
-Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
 # Changelog
+
+## v471 (5 December 2026)
+- rule map check (daily): rules changed in v470 checked against rule-map.md (F28, M15, M9).
+- rule-map.md: F28 added to "Writing a first cold message" for pitching a product to a shop or stockist (sell it as a reason shoppers come in, shown with own or consented stockist data, a trial placement with no data, no stockist's figures shared without permission); M15 added to "Choosing a market or a business" for opening a new location or unit (cost, payback, staffing and waiting-list test before a lease; opening checklist from the working unit, orders scheduled back from the opening date by lead time).
+- Already read through a listed rule: M9 (through M8). Domain map: no change.
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v470 (4 December 2026)
 Source: daily feed check, MoreMozi long videos (sources 2995 to 3004), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.

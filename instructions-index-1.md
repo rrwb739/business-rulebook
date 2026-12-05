@@ -1,4 +1,4 @@
-Business rulebook version: v470 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-04
+Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
 # Rule index, part 1 of 5: Strategy (F), Scaling roadmap (S), Offers (O)
 
