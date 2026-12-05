@@ -4,7 +4,7 @@ Business rulebook version: v472 | index: instructions.md | rule text: the rules 
 
 ## v472 (5 December 2026)
 Source: daily feed check, MoreMozi long videos (sources 3005 to 3014), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
-- F2: trigger widened to a possible change in the law or a platform's rules that threatens the main market: keep growing lawfully under the rules in force, track the change's stage, write the switch trigger and the fallback now, size hard-to-reverse commitments to the time the current rules can be relied on, with an adviser (source 3011).
+- F2: trigger widened to a possible change in the law or a platform's rules that threatens the main market: keep growing lawfully under the rules in force, track the change's stage, write the switch trigger and the fallback now, size hard-to-reverse commitments to the time the current rules can be relied on, with an adviser (source 3012).
 - T3: equity for a hire compared with the share an investor would take to fund a full cash salary; the smaller wins, profit share first, raises under X4 (source 3007).
 - C12: read the other side's priorities from which equal option they pick; ask them for two or three versions of the deal (source 3013).
 - L58: go one layer past the obvious: the usual advice, then why people who already know it still struggle (source 3014).
