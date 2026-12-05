@@ -1,6 +1,56 @@
-Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
-# Changelog, oldest entries (v103 to v60)
+# Changelog, oldest entries (v112 to v60)
+
+## v112, 2026-11-12
+Source 248 (Alex Hormozi YouTube: the magic of a simple business).
+- F30: once a slow, proven fix is chosen, give it its time rather than starting parallel fixes.
+- Split: rules-strategy-2.md reached the cap, so F28 to F30 moved unchanged to rules-strategy-2b.md; index references updated.
+
+## v111, 2026-11-12
+Source 247 (Alex Hormozi YouTube: Scale or Fail, multi-location appointment service).
+- M8: rebook, membership and prepay sequence for repeat-visit services.
+- T1: career path with title and pay steps and a profit-share route.
+- T3: profit share over equity; working partners paid market rate first; exit options.
+- L14: source and referrer on the check-in form.
+- K36: new case pattern.
+- Splits: rules-cases.md passed the cap, so K26 to K36 moved unchanged to rules-cases-b.md; instructions-index-2.md passed the cap, so the K section moved unchanged to instructions-index-2b.md; instructions.md, README and the index headings updated.
+
+## v110, 2026-11-12
+Source 246 (Alex Hormozi YouTube: supply or demand constrained). Source 245 logged with no rule change.
+- D11: supply or demand triage by the double-the-spend test, fixes for each, quarterly re-check.
+- C4: when the payer and the day-to-day decider differ, pitch to the decider.
+
+## v109, 2026-11-12
+Source 244 (Alex Hormozi YouTube: why doing more makes less money). Source 243 logged with no rule change.
+- F30: require a risk-adjusted gain well above the dip before any change; changes per function are scarce.
+
+## v108, 2026-11-12
+Source 242 (Alex Hormozi YouTube: bringing in a partner). Source 241 logged with no rule change.
+- T1: senior leader onboarding and say-do ratio.
+- T3: when to partner rather than hire; terms as a test of alignment.
+
+## v107, 2026-11-12
+Source 240 (Alex Hormozi YouTube: fixing a high-end stylist's business).
+- C2: count calls to close and move decision information into the pre-call video; video offered as a choice; played on the call if unwatched.
+- L42: intent-based and interruption-based leads tracked as separate funnels.
+- M7: an anchor tier kept close to the core offer when few will buy it, still a real offer.
+- K35: new case pattern.
+- Split: rules-sales.md passed the cap with this merge, so C8 to C14 moved unchanged to rules-sales-b.md; index references updated.
+
+## v106, 2026-11-12
+Source 239 (Alex Hormozi YouTube: generational wealth). Sources 237 and 238 logged with no rule change.
+- M19: fund unplanned purchases from new extra work taken on for them, not reserves or consumer debt.
+
+## v105, 2026-11-12
+Source 236 (Alex Hormozi YouTube: the affiliate structure for a book launch). Source 235 (an Instagram summary reel) logged with no rule change.
+- L69: launch promoter programme (rewards that help the promoter's audience, two tiers, effort-based threshold, sales page, tracking link, leaderboard, ready collateral).
+- Split: rules-leads-4.md passed the cap with this merge, so L70 to L80 moved unchanged to rules-leads-4b.md; index references updated.
+
+## v104, 2026-11-12
+Owner's instruction, council run: the five-step algorithm applied to the buyer's journey to raise value. Source 234 (Alex Hormozi YouTube: setting goals wrong) logged, no rule change.
+- O21: buyer-side five-step pass, then likelihood, a real guarantee, and price against the next best option's total cost.
+- F34: index pointer to O21.
 
 ## v103, 2026-11-12
 Source 233 (Alex Hormozi YouTube: being unknown is an advantage).

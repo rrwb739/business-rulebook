@@ -1,6 +1,36 @@
-Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
-# Changelog, older entries (v264 to v104)
+# Changelog, older entries (v274 to v113)
+
+## v274 (14 November 2026)
+Source 508, "I paid 0% tax on 56% of my income...here's how.." (Alex Hormozi). X19: checks before any promoted tax-saving scheme (plain-words explanation by an independent adviser, full cost including unwinding, users of over a decade, promoter and entity checks, HMRC named lists; use reliefs as intended; deferral is not removal). M19: never buy something just because it is deductible.
+
+## v273 (14 November 2026)
+Source 506, "I Sold My Company at 31: My Detailed Breakdown of the Decision" (Alex Hormozi). M48: decide whether to sell before preparing (reasons, after-tax cash against the kept stake, whether a role change gives the same); keep deciding for clients, not for how a buyer would see it.
+
+## v272 (14 November 2026)
+Source 505, "$100M CEO: How I know who to trust..." (Alex Hormozi). T1: values must exclude someone, use the team's words, all three required, applied to clients and partners; interview for character, honesty and taking feedback.
+
+## v271 (14 November 2026)
+Source 503, "The first 5 hires EVERY entrepreneur should make...or go broke..." (Alex Hormozi). F13: hiring order by the gap between the owner's hourly value and replacement cost; freed hours go to higher-value work; early shortcuts chosen deliberately as debts.
+
+## v270 (14 November 2026)
+Source 495, "$100M Salesman Reveals #1 Persuasion Hack" (Alex Hormozi). C13: a weekly meeting of sales and delivery sharing consented client wins and misunderstandings; a seller's slump treated as lost belief before lost skill.
+
+## v269 (14 November 2026)
+Source 494, "What Millionaires Know That You Don't" (Alex Hormozi). T1: learn what excellent looks like in a role from someone who has built it several times; don't promote the best individual performer to manager by default; the cost of a mis-hire.
+
+## v268 (14 November 2026)
+Source 492, "6 Ways Small Businesses Beat Big(ger) Competitors..." (Alex Hormozi). M39: a separate low-touch product only for leads who don't qualify for the core; track the core close rate before and after adding any downsell.
+
+## v267 (13 November 2026)
+Source 489, "The day when everything changed for me..." (Alex Hormozi). C13: judge new sellers over at least one full sales cycle, recruit from the same kind of sale when pay allows, hire only the clear yes, respect other firms' covenants.
+
+## v266 (13 November 2026)
+Source 488, "Starting a software company is a TERRIBLE F@#$ING IDEA... [TRIGGER WARNING]" (Alex Hormozi). M19: owner-built software must pass buy, use and tell on its own before a service business funds it; otherwise improve retention and refer clients to an existing tool.
+
+## v265 (13 November 2026)
+Source 485, "How the best entrepreneurs REDEFINE reality.." (Alex Hormozi). C14: linking the decision to a value the buyer stated in their own words, only where the offer truly serves it, never a label they didn't claim or a guilt trap.
 
 ## v264 (13 November 2026)
 Source 480, "I emailed myself all of my failures for the last 5 years...this is what I learned.." (Alex Hormozi). M10: when results jump, check for a market wave before crediting the method; push hard while it lasts and plan for the fade.
@@ -557,54 +587,3 @@ Source 250 (Alex Hormozi YouTube: how to progress faster).
 Source 249 (Alex Hormozi YouTube: the four-step acquisition process).
 - L73: four persuasion angles, specific moments, call to action shown and matched by the page.
 - C2: FAQ section in the prospect's own phrasings; when to show the price in the video.
-
-## v112, 2026-11-12
-Source 248 (Alex Hormozi YouTube: the magic of a simple business).
-- F30: once a slow, proven fix is chosen, give it its time rather than starting parallel fixes.
-- Split: rules-strategy-2.md reached the cap, so F28 to F30 moved unchanged to rules-strategy-2b.md; index references updated.
-
-## v111, 2026-11-12
-Source 247 (Alex Hormozi YouTube: Scale or Fail, multi-location appointment service).
-- M8: rebook, membership and prepay sequence for repeat-visit services.
-- T1: career path with title and pay steps and a profit-share route.
-- T3: profit share over equity; working partners paid market rate first; exit options.
-- L14: source and referrer on the check-in form.
-- K36: new case pattern.
-- Splits: rules-cases.md passed the cap, so K26 to K36 moved unchanged to rules-cases-b.md; instructions-index-2.md passed the cap, so the K section moved unchanged to instructions-index-2b.md; instructions.md, README and the index headings updated.
-
-## v110, 2026-11-12
-Source 246 (Alex Hormozi YouTube: supply or demand constrained). Source 245 logged with no rule change.
-- D11: supply or demand triage by the double-the-spend test, fixes for each, quarterly re-check.
-- C4: when the payer and the day-to-day decider differ, pitch to the decider.
-
-## v109, 2026-11-12
-Source 244 (Alex Hormozi YouTube: why doing more makes less money). Source 243 logged with no rule change.
-- F30: require a risk-adjusted gain well above the dip before any change; changes per function are scarce.
-
-## v108, 2026-11-12
-Source 242 (Alex Hormozi YouTube: bringing in a partner). Source 241 logged with no rule change.
-- T1: senior leader onboarding and say-do ratio.
-- T3: when to partner rather than hire; terms as a test of alignment.
-
-## v107, 2026-11-12
-Source 240 (Alex Hormozi YouTube: fixing a high-end stylist's business).
-- C2: count calls to close and move decision information into the pre-call video; video offered as a choice; played on the call if unwatched.
-- L42: intent-based and interruption-based leads tracked as separate funnels.
-- M7: an anchor tier kept close to the core offer when few will buy it, still a real offer.
-- K35: new case pattern.
-- Split: rules-sales.md passed the cap with this merge, so C8 to C14 moved unchanged to rules-sales-b.md; index references updated.
-
-## v106, 2026-11-12
-Source 239 (Alex Hormozi YouTube: generational wealth). Sources 237 and 238 logged with no rule change.
-- M19: fund unplanned purchases from new extra work taken on for them, not reserves or consumer debt.
-
-## v105, 2026-11-12
-Source 236 (Alex Hormozi YouTube: the affiliate structure for a book launch). Source 235 (an Instagram summary reel) logged with no rule change.
-- L69: launch promoter programme (rewards that help the promoter's audience, two tiers, effort-based threshold, sales page, tracking link, leaderboard, ready collateral).
-- Split: rules-leads-4.md passed the cap with this merge, so L70 to L80 moved unchanged to rules-leads-4b.md; index references updated.
-
-## v104, 2026-11-12
-Owner's instruction, council run: the five-step algorithm applied to the buyer's journey to raise value. Source 234 (Alex Hormozi YouTube: setting goals wrong) logged, no rule change.
-- O21: buyer-side five-step pass, then likelihood, a real guarantee, and price against the next best option's total cost.
-- F34: index pointer to O21.
-

@@ -1,6 +1,41 @@
-Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
-# Changelog, continued (v385 to v265)
+# Changelog, continued (v393 to v275)
+
+## v393 (15 November 2026)
+- T6: ten-minute group huddle for people who sell or book: yesterday's count and today's committed count, written up for all to see.
+- Source: Sharran Srivatsaa, Short "The fastest way to improve performance isn't more motivation. It's accountability." (source 1320).
+
+## v392 (15 November 2026)
+- F28: test a named constraint by asking whether doubling it alone would raise cash collected; advice that moved nothing usually means the constraint was misnamed.
+- F23: weekly review and preview: follow-ups from last week's calendar, preparation for the next two weeks.
+- Sources: Sharran Srivatsaa Shorts (sources 1304, 1309).
+
+## v391 (15 November 2026)
+- M19: when buying a business or online asset, verify revenue independently (read-only access, statements, a test purchase), pay through escrow or a solicitor against a signed contract listing every login and asset, and test a new payment route with a small amount.
+- S2: draft and wait before replying to an angry or insulting message; client complaints still get a reply within a working day.
+- Sources: Sharran Srivatsaa Shorts (sources 1257, 1266).
+
+## v390 (15 November 2026)
+- D17: keep reserves in a separate account whose details are never shared; run payments through an operating account and move surplus on a set day.
+- Source: Sharran Srivatsaa, Short "Separate the account number you share from the accounts where you hold money" (source 1231).
+
+## v389 (15 November 2026)
+- X20: sign contracts in the company's name with your role; agree in writing who owns brand assets (name, channels, list, methods) and license them if the owner keeps them.
+- Sources: Sharran Srivatsaa Shorts (sources 1197, 1200).
+
+## v388 (15 November 2026)
+- M26: agree 30-day terms with regular suppliers so cash comes in before it goes out, then pay every supplier on the agreed date.
+- Source: Sharran Srivatsaa, Short "Set payment terms before the work starts to protect your cash flow" (source 1174).
+
+## v387 (15 November 2026)
+- M5: closing nearly every qualified buyer signals the price is too low; keep stepping up, judged on gross profit per call.
+- T2: give candidate advisers a one-page written brief and bring specific written questions; keep client and personal data out of any AI drafting.
+- Sources: Sharran Srivatsaa Shorts (sources 1152, 1168, 1171).
+
+## v386 (15 November 2026)
+- M19: revenue-based finance for marketing only once acquisition cost and lifetime gross profit are proven over several cohorts; compare full cost with other options and take advice.
+- Source: Sharran Srivatsaa, Short on revenue-based marketing finance (source 1135).
 
 ## v385 (15 November 2026)
 - T1: write the first hire's role from the owner's list of recurring tasks that block growth, not a copied job description.
@@ -448,34 +483,3 @@ Source 510, "How I Scaled My Sales Team [Compensation, Recruiting & Training]" (
 
 ## v275 (14 November 2026)
 Source 509, "30 Minutes of sales training that will explode your business in 2022" (Alex Hormozi). T1: sales contests on a fixed cycle of about six weeks in small mixed teams; small pay steps at closed-sale milestones.
-
-## v274 (14 November 2026)
-Source 508, "I paid 0% tax on 56% of my income...here's how.." (Alex Hormozi). X19: checks before any promoted tax-saving scheme (plain-words explanation by an independent adviser, full cost including unwinding, users of over a decade, promoter and entity checks, HMRC named lists; use reliefs as intended; deferral is not removal). M19: never buy something just because it is deductible.
-
-## v273 (14 November 2026)
-Source 506, "I Sold My Company at 31: My Detailed Breakdown of the Decision" (Alex Hormozi). M48: decide whether to sell before preparing (reasons, after-tax cash against the kept stake, whether a role change gives the same); keep deciding for clients, not for how a buyer would see it.
-
-## v272 (14 November 2026)
-Source 505, "$100M CEO: How I know who to trust..." (Alex Hormozi). T1: values must exclude someone, use the team's words, all three required, applied to clients and partners; interview for character, honesty and taking feedback.
-
-## v271 (14 November 2026)
-Source 503, "The first 5 hires EVERY entrepreneur should make...or go broke..." (Alex Hormozi). F13: hiring order by the gap between the owner's hourly value and replacement cost; freed hours go to higher-value work; early shortcuts chosen deliberately as debts.
-
-## v270 (14 November 2026)
-Source 495, "$100M Salesman Reveals #1 Persuasion Hack" (Alex Hormozi). C13: a weekly meeting of sales and delivery sharing consented client wins and misunderstandings; a seller's slump treated as lost belief before lost skill.
-
-## v269 (14 November 2026)
-Source 494, "What Millionaires Know That You Don't" (Alex Hormozi). T1: learn what excellent looks like in a role from someone who has built it several times; don't promote the best individual performer to manager by default; the cost of a mis-hire.
-
-## v268 (14 November 2026)
-Source 492, "6 Ways Small Businesses Beat Big(ger) Competitors..." (Alex Hormozi). M39: a separate low-touch product only for leads who don't qualify for the core; track the core close rate before and after adding any downsell.
-
-## v267 (13 November 2026)
-Source 489, "The day when everything changed for me..." (Alex Hormozi). C13: judge new sellers over at least one full sales cycle, recruit from the same kind of sale when pay allows, hire only the clear yes, respect other firms' covenants.
-
-## v266 (13 November 2026)
-Source 488, "Starting a software company is a TERRIBLE F@#$ING IDEA... [TRIGGER WARNING]" (Alex Hormozi). M19: owner-built software must pass buy, use and tell on its own before a service business funds it; otherwise improve retention and refer clients to an existing tool.
-
-## v265 (13 November 2026)
-Source 485, "How the best entrepreneurs REDEFINE reality.." (Alex Hormozi). C14: linking the decision to a value the buyer stated in their own words, only where the offer truly serves it, never a label they didn't claim or a guilt trap.
-

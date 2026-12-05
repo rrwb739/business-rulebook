@@ -1,6 +1,15 @@
-Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
 # Changelog
+
+## v472 (5 December 2026)
+Source: daily feed check, MoreMozi long videos (sources 3005 to 3014), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
+- F2: trigger widened to a possible change in the law or a platform's rules that threatens the main market: keep growing lawfully under the rules in force, track the change's stage, write the switch trigger and the fallback now, size hard-to-reverse commitments to the time the current rules can be relied on, with an adviser (source 3011).
+- T3: equity for a hire compared with the share an investor would take to fund a full cash salary; the smaller wins, profit share first, raises under X4 (source 3007).
+- C12: read the other side's priorities from which equal option they pick; ask them for two or three versions of the deal (source 3013).
+- L58: go one layer past the obvious: the usual advice, then why people who already know it still struggle (source 3014).
+- rule-map.md and Domain map: no change (merges; F2 already in the Global domain and on two task lists; a threatened change in the law is not a task type yet).
+- Changelog cascade: oldest entries moved unchanged.
 
 ## v471 (5 December 2026)
 - rule map check (daily): rules changed in v470 checked against rule-map.md (F28, M15, M9).
@@ -489,39 +498,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 ## v394 (15 November 2026)
 - T6: weigh a proven top performer's small ask (a modest rise, remote working) against the full cost of replacing them; decide on results and role, never personal circumstances, and offer the same to others meeting the bar.
 - Source: Sharran Srivatsaa, Short "Don't risk the empire for a pot of gold" (source 1334).
-
-## v393 (15 November 2026)
-- T6: ten-minute group huddle for people who sell or book: yesterday's count and today's committed count, written up for all to see.
-- Source: Sharran Srivatsaa, Short "The fastest way to improve performance isn't more motivation. It's accountability." (source 1320).
-
-## v392 (15 November 2026)
-- F28: test a named constraint by asking whether doubling it alone would raise cash collected; advice that moved nothing usually means the constraint was misnamed.
-- F23: weekly review and preview: follow-ups from last week's calendar, preparation for the next two weeks.
-- Sources: Sharran Srivatsaa Shorts (sources 1304, 1309).
-
-## v391 (15 November 2026)
-- M19: when buying a business or online asset, verify revenue independently (read-only access, statements, a test purchase), pay through escrow or a solicitor against a signed contract listing every login and asset, and test a new payment route with a small amount.
-- S2: draft and wait before replying to an angry or insulting message; client complaints still get a reply within a working day.
-- Sources: Sharran Srivatsaa Shorts (sources 1257, 1266).
-
-## v390 (15 November 2026)
-- D17: keep reserves in a separate account whose details are never shared; run payments through an operating account and move surplus on a set day.
-- Source: Sharran Srivatsaa, Short "Separate the account number you share from the accounts where you hold money" (source 1231).
-
-## v389 (15 November 2026)
-- X20: sign contracts in the company's name with your role; agree in writing who owns brand assets (name, channels, list, methods) and license them if the owner keeps them.
-- Sources: Sharran Srivatsaa Shorts (sources 1197, 1200).
-
-## v388 (15 November 2026)
-- M26: agree 30-day terms with regular suppliers so cash comes in before it goes out, then pay every supplier on the agreed date.
-- Source: Sharran Srivatsaa, Short "Set payment terms before the work starts to protect your cash flow" (source 1174).
-
-## v387 (15 November 2026)
-- M5: closing nearly every qualified buyer signals the price is too low; keep stepping up, judged on gross profit per call.
-- T2: give candidate advisers a one-page written brief and bring specific written questions; keep client and personal data out of any AI drafting.
-- Sources: Sharran Srivatsaa Shorts (sources 1152, 1168, 1171).
-
-## v386 (15 November 2026)
-- M19: revenue-based finance for marketing only once acquisition cost and lifetime gross profit are proven over several cohorts; compare full cost with other options and take advice.
-- Source: Sharran Srivatsaa, Short on revenue-based marketing finance (source 1135).
-

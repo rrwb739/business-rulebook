@@ -1,4 +1,4 @@
-Business rulebook version: v471 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
 
 ## Writing (W)
 
