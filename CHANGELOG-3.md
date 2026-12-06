@@ -1,6 +1,24 @@
-Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
 
-# Changelog, oldest entries (v112 to v60)
+# Changelog, oldest entries (v116 to v60)
+
+## v116 (12 November 2026)
+- T1: the five reasons a task isn't done expanded into a five-question check (wanted, what in behaviours or outcomes, how, by when, blocked), asked in that order before motivation; written requests; end-of-day default; prerequisites over training basics; the capability framing; no keeping someone on because no one else would hire them; the same check on the owner's own stalled work. Source 253.
+
+Older entries (v115 and earlier) are in CHANGELOG-1.md.
+
+## v115, 2026-11-12
+Housekeeping (no source).
+- instructions.md: step 3 and the index note now say "all four" index files, matching the v111 split.
+
+## v114, 2026-11-12
+Source 250 (Alex Hormozi YouTube: how to progress faster).
+- T1: hire near the top decile; the spare-time interview question; start, stop, keep feedback.
+
+## v113, 2026-11-12
+Source 249 (Alex Hormozi YouTube: the four-step acquisition process).
+- L73: four persuasion angles, specific moments, call to action shown and matched by the page.
+- C2: FAQ section in the prospect's own phrasings; when to show the price in the video.
 
 ## v112, 2026-11-12
 Source 248 (Alex Hormozi YouTube: the magic of a simple business).

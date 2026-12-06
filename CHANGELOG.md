@@ -1,6 +1,12 @@
-Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
 
 # Changelog
+
+## v473 (6 December 2026)
+Source: daily feed check, MoreMozi long videos (sources 3015 to 3024), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
+- F12: new red flag for a service whose result depends on the client serving the customers it brings (marketing, lead generation, filling capacity): a client with no staff, systems or capacity to serve them, since refunds, complaints and payment disputes come back on the business that sold them; check the client's delivery first, or offer the method for the client to run (K2) (source 3024).
+- L60: capture content in one sitting in the format that keeps the owner's energy up; as volume grows, one person per platform clips and adapts pieces from the recorded pool to a weekly quota, since platforms differ (source 3017).
+- rule-map.md and Domain map: no change (merges; triggers unchanged).
 
 ## v472 (5 December 2026)
 Source: daily feed check, MoreMozi long videos (sources 3005 to 3014), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
@@ -487,14 +493,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 - T3: agree how partners raise problems with each other: specific action, effect and the change wanted, never character labels; agree channels for hard conversations.
 - Source: Sharran Srivatsaa, Short "Relationships are 100/0" (source 1427).
 
-## v396 (15 November 2026)
-- X19 [Fixed]: a deductible cost saves only the tax rate on it, so never buy something just because it is deductible; a tax credit cuts the tax itself.
-- Source: Sharran Srivatsaa, Short on tax credits against tax deductions (source 1375).
-
-## v395 (15 November 2026)
-- F23: start any task or project on the day it is set, even if only the first small piece.
-- Source: Sharran Srivatsaa, Short "Act now." (source 1368).
-
-## v394 (15 November 2026)
-- T6: weigh a proven top performer's small ask (a modest rise, remote working) against the full cost of replacing them; decide on results and role, never personal circumstances, and offer the same to others meeting the bar.
-- Source: Sharran Srivatsaa, Short "Don't risk the empire for a pot of gold" (source 1334).

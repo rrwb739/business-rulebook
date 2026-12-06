@@ -1,6 +1,18 @@
-Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
 
-# Changelog, continued (v393 to v275)
+# Changelog, continued (v396 to v278)
+
+## v396 (15 November 2026)
+- X19 [Fixed]: a deductible cost saves only the tax rate on it, so never buy something just because it is deductible; a tax credit cuts the tax itself.
+- Source: Sharran Srivatsaa, Short on tax credits against tax deductions (source 1375).
+
+## v395 (15 November 2026)
+- F23: start any task or project on the day it is set, even if only the first small piece.
+- Source: Sharran Srivatsaa, Short "Act now." (source 1368).
+
+## v394 (15 November 2026)
+- T6: weigh a proven top performer's small ask (a modest rise, remote working) against the full cost of replacing them; decide on results and role, never personal circumstances, and offer the same to others meeting the bar.
+- Source: Sharran Srivatsaa, Short "Don't risk the empire for a pot of gold" (source 1334).
 
 ## v393 (15 November 2026)
 - T6: ten-minute group huddle for people who sell or book: yesterday's count and today's committed count, written up for all to see.
@@ -475,11 +487,3 @@ Source 513, "How I Put Out So Much Content Despite Being Part-Time" (Alex and Le
 ## v278 (14 November 2026)
 Source 512, "7 figure CONFIDENTIAL meeting LEAKED - business growth STRATEGY exposed..." (Alex Hormozi). M15: merge weak units and get one unit to strong profit before more units, a licence or a franchise; small-town markets. M48: staff or client buyers funded by a loan and part seller finance.
 
-## v277 (14 November 2026)
-Source 511, "Watch these 55 minutes if you want to be a millionaire in 2022.." (Alex Hormozi). O31: the base units anything sold is made of, and the referral-only prompt. T1: hiring run as a funnel, interviews sized to turnover plus growth.
-
-## v276 (14 November 2026)
-Source 510, "How I Scaled My Sales Team [Compensation, Recruiting & Training]" (Alex Hormozi). T1: sales role ladders (about four levels, each about eight weeks of output, visible, drop-backs, the top level earns a promotion trial), light screening for first-touch callers, half-day call blocks. D9: clients vote on problems; the shared practices tested on the weakest clients for 30 days and results shared, failures included.
-
-## v275 (14 November 2026)
-Source 509, "30 Minutes of sales training that will explode your business in 2022" (Alex Hormozi). T1: sales contests on a fixed cycle of about six weeks in small mixed teams; small pay steps at closed-sale milestones.

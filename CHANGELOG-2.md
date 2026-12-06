@@ -1,6 +1,15 @@
-Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
 
-# Changelog, older entries (v274 to v113)
+# Changelog, older entries (v277 to v117)
+
+## v277 (14 November 2026)
+Source 511, "Watch these 55 minutes if you want to be a millionaire in 2022.." (Alex Hormozi). O31: the base units anything sold is made of, and the referral-only prompt. T1: hiring run as a funnel, interviews sized to turnover plus growth.
+
+## v276 (14 November 2026)
+Source 510, "How I Scaled My Sales Team [Compensation, Recruiting & Training]" (Alex Hormozi). T1: sales role ladders (about four levels, each about eight weeks of output, visible, drop-backs, the top level earns a promotion trial), light screening for first-touch callers, half-day call blocks. D9: clients vote on problems; the shared practices tested on the weakest clients for 30 days and results shared, failures included.
+
+## v275 (14 November 2026)
+Source 509, "30 Minutes of sales training that will explode your business in 2022" (Alex Hormozi). T1: sales contests on a fixed cycle of about six weeks in small mixed teams; small pay steps at closed-sale milestones.
 
 ## v274 (14 November 2026)
 Source 508, "I paid 0% tax on 56% of my income...here's how.." (Alex Hormozi). X19: checks before any promoted tax-saving scheme (plain-words explanation by an independent adviser, full cost including unwinding, users of over a decade, promoter and entity checks, HMRC named lists; use reliefs as intended; deferral is not removal). M19: never buy something just because it is deductible.
@@ -570,20 +579,3 @@ Source 293 (audience Q&A). Merged into F30 (buying businesses by parts, key pers
 - M9: churn judged against the avatar's volatility; a retention milestone after which clients stay; each continuity feature must justify the price alone. Source 254.
 - F30: value comes from retention and margin, not software; a strong cash-flow business that can't be sold is a legitimate choice; set when delayed reward is taken. Source 254.
 
-## v116 (12 November 2026)
-- T1: the five reasons a task isn't done expanded into a five-question check (wanted, what in behaviours or outcomes, how, by when, blocked), asked in that order before motivation; written requests; end-of-day default; prerequisites over training basics; the capability framing; no keeping someone on because no one else would hire them; the same check on the owner's own stalled work. Source 253.
-
-Older entries (v115 and earlier) are in CHANGELOG-1.md.
-
-## v115, 2026-11-12
-Housekeeping (no source).
-- instructions.md: step 3 and the index note now say "all four" index files, matching the v111 split.
-
-## v114, 2026-11-12
-Source 250 (Alex Hormozi YouTube: how to progress faster).
-- T1: hire near the top decile; the spare-time interview question; start, stop, keep feedback.
-
-## v113, 2026-11-12
-Source 249 (Alex Hormozi YouTube: the four-step acquisition process).
-- L73: four persuasion angles, specific moments, call to action shown and matched by the page.
-- C2: FAQ section in the prospect's own phrasings; when to show the price in the video.

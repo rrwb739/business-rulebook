@@ -1,4 +1,4 @@
-Business rulebook version: v472 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-05
+Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
 
 # Business rulebook
 
