@@ -1,6 +1,14 @@
-Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
+Business rulebook version: v474 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-07
 
-# Changelog, continued (v396 to v278)
+# Changelog, continued (v398 to v278)
+
+## v398 (15 November 2026)
+- F34: when using AI on the business's numbers, give it the specific business questions first and check its figures against the source; also fixed a missing space in F34.
+- Source: Sharran Srivatsaa, Short "How I use claude for business" (source 1438).
+
+## v397 (15 November 2026)
+- T3: agree how partners raise problems with each other: specific action, effect and the change wanted, never character labels; agree channels for hard conversations.
+- Source: Sharran Srivatsaa, Short "Relationships are 100/0" (source 1427).
 
 ## v396 (15 November 2026)
 - X19 [Fixed]: a deductible cost saves only the tax rate on it, so never buy something just because it is deductible; a tax credit cuts the tax itself.

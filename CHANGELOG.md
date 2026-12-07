@@ -1,6 +1,13 @@
-Business rulebook version: v473 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-06
+Business rulebook version: v474 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-07
 
 # Changelog
+
+## v474 (7 December 2026)
+Source: daily feed check, Alex Hormozi long video (source 3025) and MoreMozi long videos (sources 3026 to 3035), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
+- T1: how fast a candidate's skill gap closes depends on their speed of learning, their hours of practice and how well the business trains the role; a fast learner with little experience can beat an experienced hire who must unlearn, so ask why a past method fits this business (source 3025).
+- T6: when a whole team underperforms, look at its leader first (would the work carry on much the same without them?), review a departed weak leader's hires and standards, and tolerate an unusual manner or a weakness outside the core of the role when core output is high, never conduct that breaks the values, the law or dignity at work (X18) (source 3025).
+- M15: open the next unit when the first has more proven people than it needs, someone ready to run the new one, not to fix thin earnings; with several thin units, ask whether one could earn what two do now (source 3025).
+- rule-map.md and Domain map: no change (merges; triggers unchanged).
 
 ## v473 (6 December 2026)
 Source: daily feed check, MoreMozi long videos (sources 3015 to 3024), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
@@ -484,12 +491,4 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 ## v399 (15 November 2026)
 - D7: set the working rules at kickoff (input, rounds of changes, response times, who has final say on what) and get a yes before work starts.
 - Source: Sharran Srivatsaa, Short "How To Set The Rules With Clients" (source 1508).
-
-## v398 (15 November 2026)
-- F34: when using AI on the business's numbers, give it the specific business questions first and check its figures against the source; also fixed a missing space in F34.
-- Source: Sharran Srivatsaa, Short "How I use claude for business" (source 1438).
-
-## v397 (15 November 2026)
-- T3: agree how partners raise problems with each other: specific action, effect and the change wanted, never character labels; agree channels for hard conversations.
-- Source: Sharran Srivatsaa, Short "Relationships are 100/0" (source 1427).
 
