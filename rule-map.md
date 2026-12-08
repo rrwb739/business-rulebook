@@ -1,4 +1,4 @@
-Business rulebook version: v474 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-07
+Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
 
 # Rule map: the rules every task must read in full
 
@@ -16,7 +16,7 @@ L4, L6 (email), L7, L10, L11, L47, L48, L50, L73, L76, L80 (social), O3, O5, O6,
 L12, L35, L41, L47, L50, L52, L76, L11, O17, O47, W1, L6 (email), X2, X9
 
 ## Replying to a lead who answered or booked
-L13, L72, L12, L50, W1, X2, then the Sales section (C) by the passes
+L13, L72, L12, L50, W1, X2, F12 (qualifying the prospect before the call: red flags, including a client unable to serve the customers a service would bring them), then the Sales section (C) by the passes
 
 ## Building or checking a lead list
 L2, L8, L9, L49, L80, X2

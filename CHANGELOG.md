@@ -1,6 +1,13 @@
-Business rulebook version: v474 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-07
+Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
 
 # Changelog
+
+## v475 (8 December 2026)
+- rule map check (daily): rules changed in v472 to v474 checked against rule-map.md (F2, T3, C12, L58, F12, L60, T1, T6, M15).
+- rule-map.md: F12 added to "Replying to a lead who answered or booked" for qualifying the prospect before the call (red flags, now including a client unable to serve the customers a service would bring them; two or more flags, do not sell).
+- Already on a list or read through a listed rule: F2 listed on three task lists; M15 listed for opening a new location or unit; F12 already read through L8 and L3 on the lead list and market tasks. Left to the passes (no matching task type): T1, T3, T6, C12, L58, L60. Domain map: no change.
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v474 (7 December 2026)
 Source: daily feed check, Alex Hormozi long video (source 3025) and MoreMozi long videos (sources 3026 to 3035), via Supadata native captions; Sharran Srivatsaa's live stream still running, not read.
