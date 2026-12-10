@@ -1,6 +1,13 @@
-Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
+Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
 
 # Changelog
+
+## v476 (10 December 2026)
+
+Source 3036: FTC, "CAN-SPAM Act: A Compliance Guide for Business" (ftc.gov, page dated August 2023, edited January 2024).
+
+- X26 new (US block, rules-legal-b.md): US commercial email under CAN-SPAM. Covers B2B, opt-out model, true headers, honest subject lines, ad disclosure, valid postal address, working opt-out for 30 days, opt-outs honoured within 10 business days, no fee or extra data, no selling opted-out addresses, liability of the sender and the promoted business, transactional messages, per-email penalties (figure left to the FTC's current page).
+- Index (instructions-index-2c.md), US block lines in rules-legal.md and rules-legal-b.md, Domain map (Operations and Compliance) and rule-map.md (first cold message, follow-up, reply tasks) updated for X26.
 
 ## v475 (8 December 2026)
 - rule map check (daily): rules changed in v472 to v474 checked against rule-map.md (F2, T3, C12, L58, F12, L60, T1, T6, M15).
@@ -494,8 +501,4 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 - L66: thank the best clients on a fixed schedule (no pitch, within X16 limits) and log referrals after each.
 - T3: fund the death and exit plan (insurance on each owner's life or a reserve, with regulated advice) so a death doesn't force a sale.
 - Sources: Sharran Srivatsaa Shorts (sources 1524, 1531).
-
-## v399 (15 November 2026)
-- D7: set the working rules at kickoff (input, rounds of changes, response times, who has final say on what) and get a yes before work starts.
-- Source: Sharran Srivatsaa, Short "How To Set The Rules With Clients" (source 1508).
 

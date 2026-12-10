@@ -1,4 +1,4 @@
-Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
+Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
 
 # Rule map: the rules every task must read in full
 
@@ -10,13 +10,13 @@ Rules marked [Fixed] always win. Legal rules follow the block for the project's 
 F1, F6, F7, F31, F32, F34, X1
 
 ## Writing a first cold message (email, contact form, social message, letter)
-L4, L6 (email), L7, L10, L11, L47, L48, L50, L73, L76, L80 (social), O3, O5, O6, O8 (if a guarantee is stated), O11, O12, O17, O47, L32, W1, X2, X9, F28 (pitching a product to a shop or stockist)
+L4, L6 (email), L7, L10, L11, L47, L48, L50, L73, L76, L80 (social), O3, O5, O6, O8 (if a guarantee is stated), O11, O12, O17, O47, L32, W1, X2, X26 (email to US recipients), X9, F28 (pitching a product to a shop or stockist)
 
 ## Writing a follow-up message
-L12, L35, L41, L47, L50, L52, L76, L11, O17, O47, W1, L6 (email), X2, X9
+L12, L35, L41, L47, L50, L52, L76, L11, O17, O47, W1, L6 (email), X2, X26 (email to US recipients), X9
 
 ## Replying to a lead who answered or booked
-L13, L72, L12, L50, W1, X2, F12 (qualifying the prospect before the call: red flags, including a client unable to serve the customers a service would bring them), then the Sales section (C) by the passes
+L13, L72, L12, L50, W1, X2, X26 (email to US recipients), F12 (qualifying the prospect before the call: red flags, including a client unable to serve the customers a service would bring them), then the Sales section (C) by the passes
 
 ## Building or checking a lead list
 L2, L8, L9, L49, L80, X2

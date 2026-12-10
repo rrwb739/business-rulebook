@@ -1,4 +1,4 @@
-Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
+Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
 
 ## Legal and tax (X)
 
@@ -46,4 +46,4 @@ Business rulebook version: v475 | index: instructions.md | rule text: the rules 
 
 - X22 [selling to consumers at their home or door to door, or agreeing any consumer contract away from the business's premises] [Fixed] UK doorstep and off-premises selling. Before the contract, give the consumer the required pre-contract information (including the price, the trader's identity and address, and the 14-day right to cancel with a cancellation form) on paper or another durable medium, and a copy or confirmation of the signed contract (Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013, regulations 10, 12 and Schedules 2 and 3). Failing to give the cancellation information is a criminal offence (regulation 19) and extends the cancellation period by up to 12 months. Start work inside the 14 days only at the consumer's express request, made on a durable medium, telling them they will pay a proportionate amount if they then cancel (regulation 36). Leave when asked and never return when asked not to, which is a banned practice (DMCC Act 2024, Schedule 20); treat a no-cold-callers sign or a local no-cold-calling zone as a request not to call; no pressure, no long visits, extra care with anyone who may be vulnerable (X9 aggressive practices); every claim made at the door is evidenced (X9). Confirm with a qualified adviser.
 
-US block: X21 and X23 are in rules-legal-b.md.
+US block: X21, X23 and X26 are in rules-legal-b.md.

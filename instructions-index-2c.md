@@ -1,4 +1,4 @@
-Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
+Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
 
 # Rule index, part 4 of 5: Delivery (D), Team (T), Writing (W), Legal and tax (X)
 
@@ -61,4 +61,5 @@ One line per rule: ID, [trigger], summary, (file). Read all five parts in full o
 - X23 [choosing who to serve, saying who an offer is not for, refusing a buyer, different terms for different buyers, or a public political side] [Fixed] Business-criteria targeting is lawful; no refusal or worse terms for protected characteristics (UK Equality Act services, belief can include political philosophy; US federal, state and city laws, some protect political affiliation). (rules-legal-b.md)
 - X24 [the business may not be able to pay its debts, or is closing with paid-for work still owed] [Fixed] Stop new prepayments and credit, take insolvency advice early, tell clients the facts, deliver what can be done without new debt; UK wrongful trading s214 (rules-legal-b.md)
 - X25 [paying, renting from, gifting or otherwise rewarding anyone who refers patients or service users, in health care or any publicly funded service] [Fixed] Never pay for referrals or tie any payment to referral volume; US Anti-Kickback Statute and safe harbours, UK Bribery Act (rules-legal-b.md)
-- US block: X21, X23 (US part); the rest to fill from sources (see rules-legal.md).
+- X26 [sending or planning any commercial email to recipients in the United States, including business-to-business cold email and follow-ups] [Fixed] US CAN-SPAM: applies to B2B, opt-out model; true headers, honest subject, clear ad disclosure, valid postal address, working opt-out (30 days), honour within 10 business days, no fee or extra data, never sell opted-out addresses; senders and the promoted business both liable; transactional messages mostly exempt; per-email penalties. (rules-legal-b.md)
+- US block: X21, X23 (US part), X26; the rest to fill from sources (see rules-legal.md).

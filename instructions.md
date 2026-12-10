@@ -1,4 +1,4 @@
-Business rulebook version: v475 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-08
+Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
 
 # Business rulebook: method and index
 
@@ -84,7 +84,7 @@ Six business domains route each prompt to the rules files it needs. A rule's hom
 
 ### Operations and Compliance
 - Trigger topics: onboarding, delivery, client results and retention work, processes, checklists, systems, AI in delivery, client sessions, feedback, security, accounts and data, hiring, pay, managing and firing, culture, contractors, agencies and suppliers, partners and equity, and anything the law could touch: marketing and calling rules, personal data, claims, reviews and testimonials, guarantees and consumer terms, employment, tax, legal form, gifts, competition.
-- Rules: D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, T1, T2, T3, T4, T5, T6, X1, X2, X3, X4, X5, X6, X7, X8, X9, X10, X11, X12, X13, X14, X15, X16, X17, X18, X19, X20, X21, X22, X23, X24, X25.
+- Rules: D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15, D16, D17, T1, T2, T3, T4, T5, T6, X1, X2, X3, X4, X5, X6, X7, X8, X9, X10, X11, X12, X13, X14, X15, X16, X17, X18, X19, X20, X21, X22, X23, X24, X25, X26.
 - Load these rules files in full: rules-delivery-b.md, rules-delivery.md, rules-legal-b.md, rules-legal.md, rules-team-b.md, rules-team-c.md, rules-team.md.
 
 ### Cross-domain links (indirect touches)
