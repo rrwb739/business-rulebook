@@ -1,6 +1,14 @@
-Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
+Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
 
 # Changelog
+
+## v477 (12 December 2026)
+- rule map check (daily): rules changed in v476 checked against rule-map.md (X26).
+- rule-map.md: X26 added to "Building or checking a lead list" for email addresses of US recipients (opted-out addresses kept off the list and never sold or passed on, except to a firm hired to help comply; hiring a sender, agency or tool does not remove the duty), alongside X2 already on that list.
+- Already on a list: X26 listed for the first cold message, follow-up and reply tasks (v476). Left to the passes: planning daily outreach (X26 bites when messages are written and sent, already covered). Domain map: no change (X26 already in Operations and Compliance).
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v407 to v286, CHANGELOG-2 v285 to v121, CHANGELOG-3 v120 to v60).
+- Source: daily rule map check.
 
 ## v476 (10 December 2026)
 
@@ -467,38 +475,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 ## v408 (15 November 2026)
 - L39: mark each engaged lead's step from what they said or did (replies, friendly, says what, says when, asks for help); calls first to steps 4 and 5.
 - Source: Sharran Srivatsaa, Short "The Secret to Better Leads in Your CRM" (source 1777).
-
-## v407 (15 November 2026)
-- L69: two give-first routes to partners: a guest interview show named for the area or niche, and a recommendation swap where each emails its own list (no data shared, rewards disclosed).
-- C8: when the buyer has a real deadline, work back from it in front of them to the start date; urgency only from their own date.
-- Sources: Sharran Srivatsaa Shorts (sources 1754, 1760, 1768).
-
-## v406 (15 November 2026)
-- T3: before partnering, watch how they treat people with no power over them, how they handle problems and whether they follow through unprompted.
-- M19: in the first year after buying a business, keep the staff and clients that made it valuable and change little until the numbers are understood.
-- Sources: Sharran Srivatsaa Shorts (sources 1725, 1729).
-
-## v405 (15 November 2026)
-- F24 and F25: moved unchanged from rules-strategy-2.md (at the size cap) to rules-strategy-2c.md, pointers left in the old place; index updated.
-
-## v404 (15 November 2026)
-- F23: end each day asking what there is to show in results and what one thing would make tomorrow better; plan projects in two-week blocks and slot new requests into the next block with a date.
-- Sources: Sharran Srivatsaa Shorts (sources 1694, 1696, 1703).
-
-## v403 (15 November 2026)
-- F23: get a rough first version of any new piece of work out fast and improve it from real reactions.
-- Source: Sharran Srivatsaa, Short "The fastest way to make something great is to make a lot of something imperfect." (source 1650).
-
-## v402 (15 November 2026)
-- F22: script the no once (current priority and when the door reopens) and give the team the same wording.
-- Source: Sharran Srivatsaa, Short "If you want to focus on what really matters, you have to say no to a lot of other things." (source 1581).
-
-## v401 (15 November 2026)
-- D7: agree at kickoff the measurable trigger for any likely hard conversation, then point back to it when it fires.
-- Source: Sharran Srivatsaa, Short "Set clear expectations early so tough conversations later feel logical, not emotional." (source 1543).
-
-## v400 (15 November 2026)
-- L66: thank the best clients on a fixed schedule (no pitch, within X16 limits) and log referrals after each.
-- T3: fund the death and exit plan (insurance on each owner's life or a reserve, with regulated advice) so a death doesn't force a sale.
-- Sources: Sharran Srivatsaa Shorts (sources 1524, 1531).
-

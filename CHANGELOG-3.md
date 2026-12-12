@@ -1,6 +1,27 @@
-Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
+Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
 
-# Changelog, oldest entries (v116 to v60)
+# Changelog, oldest entries (v120 to v60)
+
+## v120 (12 November 2026)
+- Tabs regrouped at the owner's request: Strategy, Daily numbers, Offer and money models, Marketing, Sales, leads and delivery, Weekly review. prompts/offer.md and money-models.md merged into offer-and-money-models.md; marketing-and-leads.md became marketing.md (marketing only); sales.md, delivery.md and the leads part merged into sales-leads-and-delivery.md; README step 4 updated. No rule changed.
+
+## v119 (12 November 2026)
+- M23: the human-step ratios are floors; a fully manual model aims far higher before scaling because hiring growth is lumpy. Source 258.
+- T1: raise profit first so an expensive senior hire can be attempted two or three times. Source 258.
+- L66: word of mouth needs no reason to keep quiet and frequent contact with possible buyers; otherwise focus on retention. Source 258.
+
+## v118 (12 November 2026)
+- M32: menu layout for businesses with menus (price and margin order, first-visit pick, pairings, one rotating special, free-item threshold), short add-on questions. Source 256.
+- M8: walk-in businesses: first-time visitors marked, surprise ending, personal comeback card; running-start loyalty card with a scarce perk. Source 256.
+- M15: write a new location's cost, time to profit, payback, launch and staffing first; soft open. Source 256.
+- M5: price endings and small per-item rises on high-volume businesses, tested. Source 256.
+- L69: pre-opening promoter night with a traceable offer. Source 256.
+- K37 (new): busy restaurant fixing the first unit before a second location. Source 256.
+
+## v117 (12 November 2026)
+- M40: one-time against consumable deliverables, consumables priced as if sold alone, instalments are a payment plan not continuity, continued education as sticky education, higher levels with fewer buyers. Source 254.
+- M9: churn judged against the avatar's volatility; a retention milestone after which clients stay; each continuity feature must justify the price alone. Source 254.
+- F30: value comes from retention and margin, not software; a strong cash-flow business that can't be sold is a legitimate choice; set when delayed reward is taken. Source 254.
 
 ## v116 (12 November 2026)
 - T1: the five reasons a task isn't done expanded into a five-question check (wanted, what in behaviours or outcomes, how, by when, blocked), asked in that order before motivation; written requests; end-of-day default; prerequisites over training basics; the capability framing; no keeping someone on because no one else would hire them; the same check on the owner's own stalled work. Source 253.

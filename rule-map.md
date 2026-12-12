@@ -1,4 +1,4 @@
-Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
+Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
 
 # Rule map: the rules every task must read in full
 
@@ -19,7 +19,7 @@ L12, L35, L41, L47, L50, L52, L76, L11, O17, O47, W1, L6 (email), X2, X26 (email
 L13, L72, L12, L50, W1, X2, X26 (email to US recipients), F12 (qualifying the prospect before the call: red flags, including a client unable to serve the customers a service would bring them), then the Sales section (C) by the passes
 
 ## Building or checking a lead list
-L2, L8, L9, L49, L80, X2
+L2, L8, L9, L49, L80, X2, X26 (email addresses of US recipients: opted-out addresses kept off and never sold or passed on; a hired sender or tool does not remove the duty)
 
 ## Planning daily outreach or the week's lead work
 L4, L6, L12, L30, L41, L43, L53, L70

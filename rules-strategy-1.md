@@ -1,4 +1,4 @@
-Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
+Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
 
 ## Strategy and thinking (F)
 

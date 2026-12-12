@@ -1,6 +1,40 @@
-Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
+Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
 
-# Changelog, continued (v398 to v278)
+# Changelog, continued (v407 to v286)
+
+## v407 (15 November 2026)
+- L69: two give-first routes to partners: a guest interview show named for the area or niche, and a recommendation swap where each emails its own list (no data shared, rewards disclosed).
+- C8: when the buyer has a real deadline, work back from it in front of them to the start date; urgency only from their own date.
+- Sources: Sharran Srivatsaa Shorts (sources 1754, 1760, 1768).
+
+## v406 (15 November 2026)
+- T3: before partnering, watch how they treat people with no power over them, how they handle problems and whether they follow through unprompted.
+- M19: in the first year after buying a business, keep the staff and clients that made it valuable and change little until the numbers are understood.
+- Sources: Sharran Srivatsaa Shorts (sources 1725, 1729).
+
+## v405 (15 November 2026)
+- F24 and F25: moved unchanged from rules-strategy-2.md (at the size cap) to rules-strategy-2c.md, pointers left in the old place; index updated.
+
+## v404 (15 November 2026)
+- F23: end each day asking what there is to show in results and what one thing would make tomorrow better; plan projects in two-week blocks and slot new requests into the next block with a date.
+- Sources: Sharran Srivatsaa Shorts (sources 1694, 1696, 1703).
+
+## v403 (15 November 2026)
+- F23: get a rough first version of any new piece of work out fast and improve it from real reactions.
+- Source: Sharran Srivatsaa, Short "The fastest way to make something great is to make a lot of something imperfect." (source 1650).
+
+## v402 (15 November 2026)
+- F22: script the no once (current priority and when the door reopens) and give the team the same wording.
+- Source: Sharran Srivatsaa, Short "If you want to focus on what really matters, you have to say no to a lot of other things." (source 1581).
+
+## v401 (15 November 2026)
+- D7: agree at kickoff the measurable trigger for any likely hard conversation, then point back to it when it fires.
+- Source: Sharran Srivatsaa, Short "Set clear expectations early so tough conversations later feel logical, not emotional." (source 1543).
+
+## v400 (15 November 2026)
+- L66: thank the best clients on a fixed schedule (no pitch, within X16 limits) and log referrals after each.
+- T3: fund the death and exit plan (insurance on each owner's life or a reserve, with regulated advice) so a death doesn't force a sale.
+- Sources: Sharran Srivatsaa Shorts (sources 1524, 1531).
 
 ## v399 (15 November 2026)
 - D7: set the working rules at kickoff (input, rounds of changes, response times, who has final say on what) and get a yes before work starts.
@@ -474,28 +508,3 @@ Source 537, "Explaining How Anyone Can Make $100M Offers" (Alex Hormozi intervie
 
 ## v286 (14 November 2026)
 Source 535, "How I CRUSH copycats, thieves and competition." (Alex Hormozi). F27: when a former client or employee copies the business or courts its clients, no model change and no naming; give clients more; contracts and IP protection for material actually taken.
-
-## v285 (14 November 2026)
-Source 532, "How I make friends with BILLIONAIRES [5 Steps]" (Alex Hormozi). F15: new contacts (names, an immediate message with both names, useful help unasked, yes to the first invitation within F1 hours and the outreach minimum, ask more than once when inviting, describe problems instead of asking).
-
-## v284 (14 November 2026)
-Source 529, "The first product you must sell in a new business..." (Alex Hormozi). M7: settled by scope with a single core offer for small businesses (tiers as anchor and downsell only, budgets met with payment options). M37: to test, a larger upfront payment with a lower recurring fee.
-
-## v283 (14 November 2026)
-Source 528, "How I recruit the best employees in the world..." (Alex Hormozi). T1: contact applicants within a day, a written interview script, and a business whose name marks a strong CV.
-
-## v282 (14 November 2026)
-Source 522, "How I find MILLION DOLLAR opportunities..." (Alex Hormozi). F33: size an opportunity by units at scale, profit per unit and whether demand outpaces supply; reconsider the vehicle after years without progress, under L1. rules-strategy-2b.md split: F33 and F34 moved unchanged to rules-strategy-2c.md (hard rule 8).
-
-## v281 (14 November 2026)
-Source 517, "$100M CEO: "How to make the HARD decisions that change your life"" (Alex Hormozi). F2: conditions for large, hard-to-reverse decisions (a swinging answer on unchanged facts is state, not data; rested, fed, away, needing neither outcome; list what would prove each option wrong).
-
-## v280 (14 November 2026)
-Source 515, "*REVEALED* Compensation plans that ACTUALLY WORK..." (Alex Hormozi). T1: variable pay for roles not paid on sales (leaders split company and own objectives; self-set monthly goals for front-line roles as an option to test), within X18.
-
-## v279 (14 November 2026)
-Source 513, "How I Put Out So Much Content Despite Being Part-Time" (Alex and Leila Hormozi). L58: record ideas while fresh, frame advice as what the owner has seen work, no pieces sourced only from others' content, skip filler (settled with L60's volume target by scope). CHANGELOG.md passed the size cap: entries v157 and earlier moved unchanged to CHANGELOG-1.md (hard rule 8).
-
-## v278 (14 November 2026)
-Source 512, "7 figure CONFIDENTIAL meeting LEAKED - business growth STRATEGY exposed..." (Alex Hormozi). M15: merge weak units and get one unit to strong profit before more units, a licence or a franchise; small-town markets. M48: staff or client buyers funded by a loan and part seller finance.
-

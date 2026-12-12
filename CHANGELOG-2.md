@@ -1,6 +1,30 @@
-Business rulebook version: v476 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-10
+Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
 
-# Changelog, older entries (v277 to v117)
+# Changelog, older entries (v285 to v121)
+
+## v285 (14 November 2026)
+Source 532, "How I make friends with BILLIONAIRES [5 Steps]" (Alex Hormozi). F15: new contacts (names, an immediate message with both names, useful help unasked, yes to the first invitation within F1 hours and the outreach minimum, ask more than once when inviting, describe problems instead of asking).
+
+## v284 (14 November 2026)
+Source 529, "The first product you must sell in a new business..." (Alex Hormozi). M7: settled by scope with a single core offer for small businesses (tiers as anchor and downsell only, budgets met with payment options). M37: to test, a larger upfront payment with a lower recurring fee.
+
+## v283 (14 November 2026)
+Source 528, "How I recruit the best employees in the world..." (Alex Hormozi). T1: contact applicants within a day, a written interview script, and a business whose name marks a strong CV.
+
+## v282 (14 November 2026)
+Source 522, "How I find MILLION DOLLAR opportunities..." (Alex Hormozi). F33: size an opportunity by units at scale, profit per unit and whether demand outpaces supply; reconsider the vehicle after years without progress, under L1. rules-strategy-2b.md split: F33 and F34 moved unchanged to rules-strategy-2c.md (hard rule 8).
+
+## v281 (14 November 2026)
+Source 517, "$100M CEO: "How to make the HARD decisions that change your life"" (Alex Hormozi). F2: conditions for large, hard-to-reverse decisions (a swinging answer on unchanged facts is state, not data; rested, fed, away, needing neither outcome; list what would prove each option wrong).
+
+## v280 (14 November 2026)
+Source 515, "*REVEALED* Compensation plans that ACTUALLY WORK..." (Alex Hormozi). T1: variable pay for roles not paid on sales (leaders split company and own objectives; self-set monthly goals for front-line roles as an option to test), within X18.
+
+## v279 (14 November 2026)
+Source 513, "How I Put Out So Much Content Despite Being Part-Time" (Alex and Leila Hormozi). L58: record ideas while fresh, frame advice as what the owner has seen work, no pieces sourced only from others' content, skip filler (settled with L60's volume target by scope). CHANGELOG.md passed the size cap: entries v157 and earlier moved unchanged to CHANGELOG-1.md (hard rule 8).
+
+## v278 (14 November 2026)
+Source 512, "7 figure CONFIDENTIAL meeting LEAKED - business growth STRATEGY exposed..." (Alex Hormozi). M15: merge weak units and get one unit to strong profit before more units, a licence or a franchise; small-town markets. M48: staff or client buyers funded by a loan and part seller finance.
 
 ## v277 (14 November 2026)
 Source 511, "Watch these 55 minutes if you want to be a millionaire in 2022.." (Alex Hormozi). O31: the base units anything sold is made of, and the referral-only prompt. T1: hiring run as a funnel, interviews sized to turnover plus growth.
@@ -557,25 +581,3 @@ Source 293 (audience Q&A). Merged into F30 (buying businesses by parts, key pers
 
 ## v121 (12 November 2026)
 - O6: levers for speed, risk and ease; cheapest as a fourth way to win only as a whole-business design; lead marketing with one. Source 259.
-
-## v120 (12 November 2026)
-- Tabs regrouped at the owner's request: Strategy, Daily numbers, Offer and money models, Marketing, Sales, leads and delivery, Weekly review. prompts/offer.md and money-models.md merged into offer-and-money-models.md; marketing-and-leads.md became marketing.md (marketing only); sales.md, delivery.md and the leads part merged into sales-leads-and-delivery.md; README step 4 updated. No rule changed.
-
-## v119 (12 November 2026)
-- M23: the human-step ratios are floors; a fully manual model aims far higher before scaling because hiring growth is lumpy. Source 258.
-- T1: raise profit first so an expensive senior hire can be attempted two or three times. Source 258.
-- L66: word of mouth needs no reason to keep quiet and frequent contact with possible buyers; otherwise focus on retention. Source 258.
-
-## v118 (12 November 2026)
-- M32: menu layout for businesses with menus (price and margin order, first-visit pick, pairings, one rotating special, free-item threshold), short add-on questions. Source 256.
-- M8: walk-in businesses: first-time visitors marked, surprise ending, personal comeback card; running-start loyalty card with a scarce perk. Source 256.
-- M15: write a new location's cost, time to profit, payback, launch and staffing first; soft open. Source 256.
-- M5: price endings and small per-item rises on high-volume businesses, tested. Source 256.
-- L69: pre-opening promoter night with a traceable offer. Source 256.
-- K37 (new): busy restaurant fixing the first unit before a second location. Source 256.
-
-## v117 (12 November 2026)
-- M40: one-time against consumable deliverables, consumables priced as if sold alone, instalments are a payment plan not continuity, continued education as sticky education, higher levels with fewer buyers. Source 254.
-- M9: churn judged against the avatar's volatility; a retention milestone after which clients stay; each continuity feature must justify the price alone. Source 254.
-- F30: value comes from retention and margin, not software; a strong cash-flow business that can't be sold is a legitimate choice; set when delayed reward is taken. Source 254.
-
