@@ -1,6 +1,45 @@
-Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
+Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
 
-# Changelog, older entries (v285 to v121)
+# Changelog, older entries (v298 to v145)
+
+## v298 (2026-11-14)
+Source 566, "I Built a Business That Runs Without Me" (Alex Hormozi). T1: when handing off the owner's role, hire for the owner's next role too; an interview round that teaches the owner nothing means hire none.
+
+## v297 (2026-11-14)
+Source 562, "How to Pick the Right Mentor" (Alex Hormozi). T2: tier a supplier's fee so it rewards what the owner wants; judge professional advisers on intent and skill separately, and read up before choosing.
+
+## v296 (2026-11-14)
+Source 561, "We're giving away all our money." (Alex Hormozi). D17: once there is a public audience, state how the business contacts people and that it never asks for money in comments or messages; report impersonators.
+
+## v295 (2026-11-14)
+Source 557, "A BILLIONAIRE taught me how to think like a BILLIONAIRE.." (Alex Hormozi). F28: name the problem first, sort it as a survival threat, a normal cost or a tension to manage, and replace yes-or-no verdicts with how far and where.
+
+## v294 (2026-11-14)
+Source 553, "I STARTED AND SOLD 6 BUSINESSES BY AGE 32...my boring formula.." (Alex Hormozi). M48: list and hand over every role the owner still plays (two-month-away test), and judge profit with those roles paid at market rate.
+
+## v293 (2026-11-14)
+Source 552, "My 7 year journey to making my first million." (Alex Hormozi). L36: tell payment providers in writing before a planned refund spike or model change. T1: commission only on cash received. M18: when a partner delivers, control delivery or agree refunds and no-solicit in writing. M15: closing a unit cleanly.
+
+## v292 (14 November 2026)
+Source 551, "How to sell a product - The most PURSUASIVE tactic you can use..." (Alex Hormozi). O32: make the full offer or none; no shortened, rushed pitch; give value only when the slot doesn't suit an offer.
+
+## v291 (14 November 2026)
+Source 549, "How To Make BUCKETS of Money In SERVICE Businesses" (Alex Hormozi). O36: as a rough guide, sell about a fifth of the places known demand could fill, so the next round sells out too; the cap stays real.
+
+## v290 (14 November 2026)
+Source 543, "How to get unlimited funding to build your business in 30 days..." (Alex Hormozi). M20: 30-day cash at 1x cost is the floor and 2x the target; never fund acquisition on borrowed money such as a credit card's interest-free period.
+
+## v289 (14 November 2026)
+Source 540, "The Only 4 Ways To Scale A Service Business (PICK ONE)" (Alex Hormozi). F30: four vehicles for scaling a proven service (owned units, franchising, licensing, software), with when each fits.
+
+## v288 (14 November 2026)
+Source 538, "Every business is limited by the constraint. Here's how to find it." (Alex Hormozi). T1: group interviews when interview time limits hiring for high-volume front-line roles; four communication calendars (prospects, clients, staff, candidates).
+
+## v287 (14 November 2026)
+Source 537, "Explaining How Anyone Can Make $100M Offers" (Alex Hormozi interviewed). O39: one or two bonuses that solve problems that only arise once the client succeeds.
+
+## v286 (14 November 2026)
+Source 535, "How I CRUSH copycats, thieves and competition." (Alex Hormozi). F27: when a former client or employee copies the business or courts its clients, no model change and no naming; give clients more; contracts and IP protection for material actually taken.
 
 ## v285 (14 November 2026)
 Source 532, "How I make friends with BILLIONAIRES [5 Steps]" (Alex Hormozi). F15: new contacts (names, an immediate message with both names, useful help unasked, yes to the first invitation within F1 hours and the outreach minimum, ask more than once when inviting, describe problems instead of asking).
@@ -503,81 +542,3 @@ Source 293 (audience Q&A). Merged into F30 (buying businesses by parts, key pers
 
 ## v145 (13 November 2026)
 - M19 three ways to add value and multiple levers. Source 288.
-
-## v144 (13 November 2026)
-- D7 onboarding, D15 expectations and support logging, M9 save team with cancellation limit, M23 CAC against ad costs. Source 287.
-
-## v143 (13 November 2026)
-- F25 give your best skill in paid rooms; F11 ten-year frame. Source 286.
-
-## v142 (13 November 2026)
-- F18 claim test; T1 incomplete checklists, feedback for slow roles, individual reinforcers. Source 285.
-
-## v141 (13 November 2026)
-- F22 ideas wait and time for the future; M19 bet sizing. Source 284.
-
-## v140 (13 November 2026)
-- F30 top item only and finish before starting; T1 priority push and shared numbers. Source 283.
-
-## v139 (13 November 2026)
-- F23 match work to energy. Source 282 (source 281 an advert, no change).
-
-## v138 (13 November 2026)
-- O13 peak days, L44 quiz offers, L60 native buying, O29 limited release tests, L69 big-firm partners, X1 selling abroad. Source 280.
-
-## v137 (12 November 2026)
-- T1 hire maths, job post as offer, no staff revenue shares, new pay on new hires first; M46 measurement and two pipelines; M5 existing-client price rise order; M9 goals, renewal occasions, client success handover. Source 279.
-
-## v136 (12 November 2026)
-- M46 track only action-changing numbers, T1 three questions, F13 owner activities as verbs, L66 uneven referrals and reinvestment. Source 278.
-
-## v135 (12 November 2026)
-- O29 product strategy and removal test, M40 billing-period value and structural churners, M19 value follows economics, C11 paid feedback after a no. rules-offers-1.md split (O21 to O29 to rules-offers-1b.md). Source 276.
-
-## v134 (12 November 2026)
-- F23 task-hour deadlines and greyscale test, F24 real reps, F9 written reasons. Source 275.
-
-## v133 (12 November 2026)
-- New M47 key-client risk. F30 key-person check, D5 checklist depth, L65 owner-free product improvement, L62 single-channel risk, L36 payment provider backups, T2 key supplier risk. Source 274.
-
-## v132 (12 November 2026)
-- M45 standing review system; L65 branded items; X12 US FTC review rule and platform incentive ban. Source 273.
-
-## v131 (12 November 2026)
-- L62, L69, F30, F12, L44 merged. Source 272.
-
-## v130 (12 November 2026)
-- M19: when outside capital fits; return on capital for new units. F30: franchising. Source 271.
-
-## v129 (12 November 2026)
-- M40, M41, L69, M20 merged. Source 270.
-
-## v128 (12 November 2026)
-- L61, M7, L44, L57 merged. Source 268.
-
-## v127 (12 November 2026)
-- M5, M19, M31, L57 merged; K42 (new). Source 267.
-
-## v126 (12 November 2026)
-- M31, C3, L69, L2 merged; K41 (new). Source 266.
-
-## v125 (12 November 2026)
-- F2, F22, M19, T2, T1, T3, M41, L69, M1, L66, M9 merged; K40 (new). Source 265.
-
-## v124 (12 November 2026)
-- M20: a small first step for cold buyers; the main offer at the first result. M40: set-up fee waived for a year or paid with short-term continuity. M9: show the value by pulling the client's numbers. L61: ad test budget per campaign. L44: walk the funnel monthly; cold-traffic page layout. K39 (new). Source 264.
-
-## v123 (12 November 2026)
-- L60: asks point where sales already come from; mid-piece mention; old pieces updated; one question to each new follower. Source 261.
-- M2: sell a fixed outcome and say why hourly misaligns. Source 261.
-- M7: lower fee plus a share of the win against a higher flat fee. Source 261.
-- L79: speaking only when demand can be served, or charge the sales lost. Source 261.
-- K38 (new): niche professional service consolidating onto the line that makes money. Source 261.
-
-## v122 (12 November 2026)
-- T1: product-line units with their own profit and loss and unit profit share; written cases for new lines, an incubator group, champions to lead them; in person or remote decided by role. Source 260.
-- M19: stop a project that reveals an uncapped downside, whatever has been spent; list regulated exposures first. Source 260.
-- X20: large assets held in separate entities outside the operating business, with an adviser. Source 260.
-
-## v121 (12 November 2026)
-- O6: levers for speed, risk and ease; cheapest as a fourth way to win only as a whole-business design; lead marketing with one. Source 259.

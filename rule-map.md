@@ -1,4 +1,4 @@
-Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
+Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
 
 # Rule map: the rules every task must read in full
 

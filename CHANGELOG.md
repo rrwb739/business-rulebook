@@ -1,6 +1,15 @@
-Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
+Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
 
 # Changelog
+
+## v478 (24 December 2026)
+- F30: trace a symptom back to the constraint two or three steps removed (for example, staff shortage traced through pay, margin and price to a commodity sales process); when results drop, list every recent change to that team or funnel first; stagger material changes, never stacked. Source 3037, "Making Money Isn't Hard. It's Misunderstood." (Alex Hormozi).
+- F30: if franchising, a high bar for the first 10 to 20 franchisees (proven operators, treated as partners, most applicants turned down, wary of converts from struggling businesses), a simple franchised model, disclosure law under X17. Source 3041 (MoreMozi).
+- M4: record each respondent's buyer type and read the four price questions by type, not as one average. Source 3046 (MoreMozi).
+- M15: open a new unit in premises already fitted out for the same use where available, after checking the lease, permit transfer and equipment. Source 3051 (MoreMozi).
+- M13: each package's scope in four parts plus a written not-included list shown before signing (X3). Source 3054 (Sharran Srivatsaa).
+- Rule map: no change (merges within existing triggers; F30, M4, M13 and M15 are reached through the passes and the Domain map). Domain map: no change (no new IDs).
+- Source: daily feed check, sources 3037 to 3055 (19 videos read with Supadata native captions).
 
 ## v477 (12 December 2026)
 - rule map check (daily): rules changed in v476 checked against rule-map.md (X26).
@@ -438,40 +447,3 @@ Source 2403 (Sharran Srivatsaa Short, bonus structures).
 - C5 [Fixed]: word the why-ladder as "what" questions where a bare "why" would sound like a demand to justify.
 - C13: a new seller role-plays about an hour a day for their first week before live calls.
 - Sources: Sharran Srivatsaa Shorts (sources 2042, 2057).
-
-## v416 (15 November 2026)
-- D7: agree a fixed weekly client update day and raise anything significant first, so the client never chases.
-- Sources: Sharran Srivatsaa Shorts (sources 1862, 2000).
-
-## v415 (15 November 2026)
-- C5 [Fixed]: ask what range feels comfortable, or whether total or monthly matters more, never "what's your budget?".
-- Source: Sharran Srivatsaa, Short "Stop Triggering Sales Resistance" (source 1982).
-
-## v414 (15 November 2026)
-- T2: for a coach or consultant, ask who they got this exact result for and speak to two of them.
-- Source: Sharran Srivatsaa, Short "How to Find the Right Coach for Your Goals!" (source 1922).
-
-## v413 (15 November 2026)
-- L66 [Fixed]: give clients a when-then trigger to pass on a free resource when someone mentions the problem.
-- Source: Sharran Srivatsaa, Short "Turn Clients into a Referral Machine" (source 1898).
-
-## v412 (15 November 2026)
-- L36: deliver lead magnets as plain emails from the owner's normal inbox, asking for a reply to confirm arrival.
-- Source: Sharran Srivatsaa, Short "This Email Hack Will 3X Your Response Rate Instantly!" (source 1871).
-
-## v411 (15 November 2026)
-- L35: never a bare "just checking in"; every contact carries something useful or one specific question.
-- D17: the weekly backup includes the email list.
-- Sources: Sharran Srivatsaa Shorts (sources 1854, 1858).
-
-## v410 (15 November 2026)
-- F23: at the weekly review, move tasks untouched for weeks to a named later quarter and delete them if nobody asks by then.
-- Source: Sharran Srivatsaa, Short "Stop Doing Irrelevant Tasks" (source 1821).
-
-## v409 (15 November 2026)
-- L32 [Fixed]: record the benchmark the client would rely on and the result for every job, and show the gap across all recent jobs; show the steps involved before saying the business handles everything.
-- Sources: Sharran Srivatsaa Shorts (sources 1804, 1812).
-
-## v408 (15 November 2026)
-- L39: mark each engaged lead's step from what they said or did (replies, friendly, says what, says when, asks for help); calls first to steps 4 and 5.
-- Source: Sharran Srivatsaa, Short "The Secret to Better Leads in Your CRM" (source 1777).

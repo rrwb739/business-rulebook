@@ -1,6 +1,43 @@
-Business rulebook version: v477 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-12
+Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
 
-# Changelog, continued (v407 to v286)
+# Changelog, continued (v416 to v299)
+
+## v416 (15 November 2026)
+- D7: agree a fixed weekly client update day and raise anything significant first, so the client never chases.
+- Sources: Sharran Srivatsaa Shorts (sources 1862, 2000).
+
+## v415 (15 November 2026)
+- C5 [Fixed]: ask what range feels comfortable, or whether total or monthly matters more, never "what's your budget?".
+- Source: Sharran Srivatsaa, Short "Stop Triggering Sales Resistance" (source 1982).
+
+## v414 (15 November 2026)
+- T2: for a coach or consultant, ask who they got this exact result for and speak to two of them.
+- Source: Sharran Srivatsaa, Short "How to Find the Right Coach for Your Goals!" (source 1922).
+
+## v413 (15 November 2026)
+- L66 [Fixed]: give clients a when-then trigger to pass on a free resource when someone mentions the problem.
+- Source: Sharran Srivatsaa, Short "Turn Clients into a Referral Machine" (source 1898).
+
+## v412 (15 November 2026)
+- L36: deliver lead magnets as plain emails from the owner's normal inbox, asking for a reply to confirm arrival.
+- Source: Sharran Srivatsaa, Short "This Email Hack Will 3X Your Response Rate Instantly!" (source 1871).
+
+## v411 (15 November 2026)
+- L35: never a bare "just checking in"; every contact carries something useful or one specific question.
+- D17: the weekly backup includes the email list.
+- Sources: Sharran Srivatsaa Shorts (sources 1854, 1858).
+
+## v410 (15 November 2026)
+- F23: at the weekly review, move tasks untouched for weeks to a named later quarter and delete them if nobody asks by then.
+- Source: Sharran Srivatsaa, Short "Stop Doing Irrelevant Tasks" (source 1821).
+
+## v409 (15 November 2026)
+- L32 [Fixed]: record the benchmark the client would rely on and the result for every job, and show the gap across all recent jobs; show the steps involved before saying the business handles everything.
+- Sources: Sharran Srivatsaa Shorts (sources 1804, 1812).
+
+## v408 (15 November 2026)
+- L39: mark each engaged lead's step from what they said or did (replies, friendly, says what, says when, asks for help); calls first to steps 4 and 5.
+- Source: Sharran Srivatsaa, Short "The Secret to Better Leads in Your CRM" (source 1777).
 
 ## v407 (15 November 2026)
 - L69: two give-first routes to partners: a guest interview show named for the area or niche, and a recommendation swap where each emails its own list (no data shared, rewards disclosed).
@@ -469,42 +506,3 @@ Source 573, "How I'm building a BILLION DOLLAR empire working 2-3 days per week.
 
 ## v299 (2026-11-14)
 Source 567, "The Biggest Mistake Everyone is Making" (Alex Hormozi). F22: the owner test (six months of growth on under about five hours a week from the owner) before any second business.
-
-## v298 (2026-11-14)
-Source 566, "I Built a Business That Runs Without Me" (Alex Hormozi). T1: when handing off the owner's role, hire for the owner's next role too; an interview round that teaches the owner nothing means hire none.
-
-## v297 (2026-11-14)
-Source 562, "How to Pick the Right Mentor" (Alex Hormozi). T2: tier a supplier's fee so it rewards what the owner wants; judge professional advisers on intent and skill separately, and read up before choosing.
-
-## v296 (2026-11-14)
-Source 561, "We're giving away all our money." (Alex Hormozi). D17: once there is a public audience, state how the business contacts people and that it never asks for money in comments or messages; report impersonators.
-
-## v295 (2026-11-14)
-Source 557, "A BILLIONAIRE taught me how to think like a BILLIONAIRE.." (Alex Hormozi). F28: name the problem first, sort it as a survival threat, a normal cost or a tension to manage, and replace yes-or-no verdicts with how far and where.
-
-## v294 (2026-11-14)
-Source 553, "I STARTED AND SOLD 6 BUSINESSES BY AGE 32...my boring formula.." (Alex Hormozi). M48: list and hand over every role the owner still plays (two-month-away test), and judge profit with those roles paid at market rate.
-
-## v293 (2026-11-14)
-Source 552, "My 7 year journey to making my first million." (Alex Hormozi). L36: tell payment providers in writing before a planned refund spike or model change. T1: commission only on cash received. M18: when a partner delivers, control delivery or agree refunds and no-solicit in writing. M15: closing a unit cleanly.
-
-## v292 (14 November 2026)
-Source 551, "How to sell a product - The most PURSUASIVE tactic you can use..." (Alex Hormozi). O32: make the full offer or none; no shortened, rushed pitch; give value only when the slot doesn't suit an offer.
-
-## v291 (14 November 2026)
-Source 549, "How To Make BUCKETS of Money In SERVICE Businesses" (Alex Hormozi). O36: as a rough guide, sell about a fifth of the places known demand could fill, so the next round sells out too; the cap stays real.
-
-## v290 (14 November 2026)
-Source 543, "How to get unlimited funding to build your business in 30 days..." (Alex Hormozi). M20: 30-day cash at 1x cost is the floor and 2x the target; never fund acquisition on borrowed money such as a credit card's interest-free period.
-
-## v289 (14 November 2026)
-Source 540, "The Only 4 Ways To Scale A Service Business (PICK ONE)" (Alex Hormozi). F30: four vehicles for scaling a proven service (owned units, franchising, licensing, software), with when each fits.
-
-## v288 (14 November 2026)
-Source 538, "Every business is limited by the constraint. Here's how to find it." (Alex Hormozi). T1: group interviews when interview time limits hiring for high-volume front-line roles; four communication calendars (prospects, clients, staff, candidates).
-
-## v287 (14 November 2026)
-Source 537, "Explaining How Anyone Can Make $100M Offers" (Alex Hormozi interviewed). O39: one or two bonuses that solve problems that only arise once the client succeeds.
-
-## v286 (14 November 2026)
-Source 535, "How I CRUSH copycats, thieves and competition." (Alex Hormozi). F27: when a former client or employee copies the business or courts its clients, no model change and no naming; give clients more; contracts and IP protection for material actually taken.
