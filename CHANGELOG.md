@@ -1,6 +1,13 @@
-Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
+Business rulebook version: v479 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
 # Changelog
+
+## v479 (25 December 2026)
+- rule map check (daily): rules changed in v478 checked against rule-map.md (F30, M4, M13, M15).
+- rule-map.md: F30 added to "Judging results or changing a template, offer or channel" for a drop in results (list every recent change to that team or funnel first, then trace the symptom back to the constraint two or three steps removed); F2, already on that list, holds the one-change-at-a-time part. M13 added to "Designing or changing the offer, a guarantee or the price" for writing a package's scope in four parts with a not-included list shown before signing (X3).
+- Already on a list: M4 (offer and price task; answers read by buyer type), M15 (opening a new location or unit; premises already fitted out). Left to the passes: F30's franchising part (no franchising task type). Domain map: no change (no new IDs).
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v478 (24 December 2026)
 - F30: trace a symptom back to the constraint two or three steps removed (for example, staff shortage traced through pay, margin and price to a commodity sales process); when results drop, list every recent change to that team or funnel first; stagger material changes, never stacked. Source 3037, "Making Money Isn't Hard. It's Misunderstood." (Alex Hormozi).

@@ -1,4 +1,4 @@
-Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
+Business rulebook version: v479 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
 # Rule map: the rules every task must read in full
 
@@ -25,13 +25,13 @@ L2, L8, L9, L49, L80, X2, X26 (email addresses of US recipients: opted-out addre
 L4, L6, L12, L30, L41, L43, L53, L70
 
 ## Judging results or changing a template, offer or channel
-L3, L15, L16, L17, L42, L43, L53, L63, F2
+L3, L15, L16, L17, L42, L43, L53, L63, F2, F30 (results dropped: list every recent change to that team or funnel first, then trace the symptom back to the constraint two or three steps removed)
 
 ## Choosing a market or a business, or the owner wants to change business
 F33, L1, L2, L3, F2, F3, F16, F22, F25, O2, L32, D8, M19 (buying a business or opening in a new area), M15 (opening a new location or unit)
 
 ## Designing or changing the offer, a guarantee or the price
-O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, M8 (an entry offer, a fixed-term programme or education that leads into continuity or repeat sales), M49 (matching or introduction business), X9
+O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, M8 (an entry offer, a fixed-term programme or education that leads into continuity or repeat sales), M49 (matching or introduction business), M13 (writing a package's scope: what is delivered, price, timeline and process, plus a not-included list shown before signing), X9
 
 ## A web page, landing page or opt-in page
 L44, L47, L73, O12, O17, O19, O47, L32, F29, W1, X9
