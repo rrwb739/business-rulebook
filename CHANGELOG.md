@@ -1,6 +1,13 @@
-Business rulebook version: v479 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
+Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
 # Changelog
+
+## v480 (25 December 2026)
+- M31: the core offer gives what buyers expect, the higher tier what they hope for (more access, training or personalisation); when a higher tier sells to very few, change its content not its wording, deliver it by hand to the first buyers, then make it repeatable, and price it far enough above the core to move the average sale (gap tested, no multiple assumed). Source 3064 (MoreMozi).
+- L60: the examples choose the audience; one method taught to two related avatars is one channel with two example sets, each avatar with its own pieces and call to action, ranked by tracked revenue. Source 3058 (MoreMozi).
+- F30: a franchisor moving to owned units takes over struggling franchisees first (worst performer up, liabilities taken over instead of cash, only units weak through management rather than market), makes the change of authority plain to staff, and checks the franchise agreement, lease consent and staff transfer rights first (X17, X18, X20). Source 3060 (MoreMozi).
+- Rule map: no change (all three merges sit inside their rules' existing triggers; left to the passes and the daily rule map check). Domain map: no change (no new IDs).
+- Source: daily feed check, sources 3056 to 3065 (10 MoreMozi videos read with Supadata native captions).
 
 ## v479 (25 December 2026)
 - rule map check (daily): rules changed in v478 checked against rule-map.md (F30, M4, M13, M15).
@@ -422,35 +429,3 @@ Source 2534 (Sharran Srivatsaa Short, meeting structure).
 Source 2490 (Sharran Srivatsaa Short, signature presentation).
 
 - L79: one core talk of about 25 to 30 minutes, cut to about 10 or expanded to an hour or workshop to fit each speaking slot.
-
-## v423 (15 November 2026)
-
-Source 2403 (Sharran Srivatsaa Short, bonus structures).
-
-- T1: test each bonus number three ways (the person knows it, can track it themselves, can change it by their own work).
-- CHANGELOG.md passed the size cap: entries v330 to v301 moved unchanged to CHANGELOG-1.md, and v180 to v151 moved from CHANGELOG-1.md to CHANGELOG-2.md (hard rule 8).
-
-## v422 (15 November 2026)
-- L69 [Fixed]: the strongest give to a target partner is real introductions to potential clients, two or three before asking for anything.
-- Source: Sharran Srivatsaa, Short "How to get more referrals" (source 2248).
-
-## v421 (15 November 2026)
-- L50: added a test of emailing leads that morning with the calling number in the signature before calling.
-- Source: Sharran Srivatsaa, Short "the BEST way to cold call" (source 2232).
-
-## v420 (15 November 2026)
-- L50: added a test of opening cold calls with a brief apology for interrupting against none (his "data shows" claim is unverified, so it is a test, not a rule).
-- Source: Sharran Srivatsaa, Short "COLD CALLS DON'T WORK" (source 2218).
-
-## v419 (15 November 2026)
-- M27: when a buyer shares a money difficulty, thank them, keep it confidential, pause before fixes, then work out options; record only what the sale needs.
-- Source: Sharran Srivatsaa, Short "How to deal with client problems" (source 2146).
-
-## v418 (15 November 2026)
-- C5 [Fixed]: when "tell me more" gets a vague answer, offer a sorting choice (this quarter or next) and then ask what drives it.
-- Source: Sharran Srivatsaa, Short "BEST scripts for real estate" (source 2137).
-
-## v417 (15 November 2026)
-- C5 [Fixed]: word the why-ladder as "what" questions where a bare "why" would sound like a demand to justify.
-- C13: a new seller role-plays about an hour a day for their first week before live calls.
-- Sources: Sharran Srivatsaa Shorts (sources 2042, 2057).

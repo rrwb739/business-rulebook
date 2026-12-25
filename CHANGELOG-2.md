@@ -1,6 +1,21 @@
-Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
+Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
-# Changelog, older entries (v298 to v145)
+# Changelog, older entries (v303 to v150)
+
+## v303 (2026-11-14)
+Source 583, "I OWN 6 multimillion dollar companies...this is how I do it..." (Alex Hormozi). M48: after handover, the owner acts as an adviser: quarterly reviews, no tasks from meetings, off the team's day-to-day chat, one channel for senior leaders.
+
+## v302 (2026-11-14)
+Source 581, "Here's Why I Always Give Away a % of My Business" (Alex Hormozi). T3: phantom equity for key employees in hard-to-measure roles: share of sale proceeds, vesting with a cliff, lapses on leaving, taxed as employment income.
+
+## v301 (2026-11-14)
+Source 576, "We fired everyone who was late...this is why.." (Alex Hormozi). T1: ask new starters what their manager told them; enforce stated standards from the first breach through the lawful process, never instant dismissal.
+
+## v300 (2026-11-14)
+Source 573, "How I'm building a BILLION DOLLAR empire working 2-3 days per week.." (Alex Hormozi). F9: channel the urge for something new into new front ends or back ends, or a constraint on the same goal, not a new business.
+
+## v299 (2026-11-14)
+Source 567, "The Biggest Mistake Everyone is Making" (Alex Hormozi). F22: the owner test (six months of growth on under about five hours a week from the owner) before any second business.
 
 ## v298 (2026-11-14)
 Source 566, "I Built a Business That Runs Without Me" (Alex Hormozi). T1: when handing off the owner's role, hire for the owner's next role too; an interview round that teaches the owner nothing means hire none.
@@ -526,19 +541,3 @@ Source 295 (the business you are really in). Merged into T1 (paired output and q
 ## v150 (13 November 2026)
 
 Source 294 (focus talk). Merged into F22 (wanted-no weekly question, meeting test against the goal's activities, returns concentrate at the top) and C13 (record calls from the start, best-calls playlist).
-
-## v149 (13 November 2026)
-
-Source 293 (audience Q&A). Merged into F30 (buying businesses by parts, key person by component skills), M9 (churn as constraint, activation point, client data condition), M11 (care plan after a one-off result, X11), M31 (what to advertise by upsell maths), M40 (usage charge for structural churners), M19 (offer to buy the business, hiring timing), D11 (loved delivery: price before format), T1 (culture as what is tolerated, instruction detail by skill), T2 (agency best practices, results window), L44 (low open rates), L69 (partners who visit the avatar, partner outreach on thin margins).
-
-## v148 (13 November 2026)
-- C13 sales turnaround and drills, M2 goal pricing, F28 fix the model first, T3 missing people and finance first, M9 consulting stage. Source 292 (source 291 no change).
-
-## v147 (13 November 2026)
-- L60 organic and paid together, L58 framework method. Source 290.
-
-## v146 (13 November 2026)
-- F30 four levers, O3 least-informed test, T1 hiring funnel, D7 group onboarding, D9 shared-problem fixes. Source 289.
-
-## v145 (13 November 2026)
-- M19 three ways to add value and multiple levers. Source 288.

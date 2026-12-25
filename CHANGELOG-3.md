@@ -1,6 +1,22 @@
-Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
+Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
-# Changelog, oldest entries (v144 to v60)
+# Changelog, oldest entries (v149 to v60)
+
+## v149 (13 November 2026)
+
+Source 293 (audience Q&A). Merged into F30 (buying businesses by parts, key person by component skills), M9 (churn as constraint, activation point, client data condition), M11 (care plan after a one-off result, X11), M31 (what to advertise by upsell maths), M40 (usage charge for structural churners), M19 (offer to buy the business, hiring timing), D11 (loved delivery: price before format), T1 (culture as what is tolerated, instruction detail by skill), T2 (agency best practices, results window), L44 (low open rates), L69 (partners who visit the avatar, partner outreach on thin margins).
+
+## v148 (13 November 2026)
+- C13 sales turnaround and drills, M2 goal pricing, F28 fix the model first, T3 missing people and finance first, M9 consulting stage. Source 292 (source 291 no change).
+
+## v147 (13 November 2026)
+- L60 organic and paid together, L58 framework method. Source 290.
+
+## v146 (13 November 2026)
+- F30 four levers, O3 least-informed test, T1 hiring funnel, D7 group onboarding, D9 shared-problem fixes. Source 289.
+
+## v145 (13 November 2026)
+- M19 three ways to add value and multiple levers. Source 288.
 
 ## v144 (13 November 2026)
 - D7 onboarding, D15 expectations and support logging, M9 save team with cancellation limit, M23 CAC against ad costs. Source 287.

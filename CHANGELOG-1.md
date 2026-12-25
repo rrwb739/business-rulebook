@@ -1,6 +1,38 @@
-Business rulebook version: v478 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-24
+Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
-# Changelog, continued (v416 to v299)
+# Changelog, continued (v423 to v304)
+
+## v423 (15 November 2026)
+
+Source 2403 (Sharran Srivatsaa Short, bonus structures).
+
+- T1: test each bonus number three ways (the person knows it, can track it themselves, can change it by their own work).
+- CHANGELOG.md passed the size cap: entries v330 to v301 moved unchanged to CHANGELOG-1.md, and v180 to v151 moved from CHANGELOG-1.md to CHANGELOG-2.md (hard rule 8).
+
+## v422 (15 November 2026)
+- L69 [Fixed]: the strongest give to a target partner is real introductions to potential clients, two or three before asking for anything.
+- Source: Sharran Srivatsaa, Short "How to get more referrals" (source 2248).
+
+## v421 (15 November 2026)
+- L50: added a test of emailing leads that morning with the calling number in the signature before calling.
+- Source: Sharran Srivatsaa, Short "the BEST way to cold call" (source 2232).
+
+## v420 (15 November 2026)
+- L50: added a test of opening cold calls with a brief apology for interrupting against none (his "data shows" claim is unverified, so it is a test, not a rule).
+- Source: Sharran Srivatsaa, Short "COLD CALLS DON'T WORK" (source 2218).
+
+## v419 (15 November 2026)
+- M27: when a buyer shares a money difficulty, thank them, keep it confidential, pause before fixes, then work out options; record only what the sale needs.
+- Source: Sharran Srivatsaa, Short "How to deal with client problems" (source 2146).
+
+## v418 (15 November 2026)
+- C5 [Fixed]: when "tell me more" gets a vague answer, offer a sorting choice (this quarter or next) and then ask what drives it.
+- Source: Sharran Srivatsaa, Short "BEST scripts for real estate" (source 2137).
+
+## v417 (15 November 2026)
+- C5 [Fixed]: word the why-ladder as "what" questions where a bare "why" would sound like a demand to justify.
+- C13: a new seller role-plays about an hour a day for their first week before live calls.
+- Sources: Sharran Srivatsaa Shorts (sources 2042, 2057).
 
 ## v416 (15 November 2026)
 - D7: agree a fixed weekly client update day and raise anything significant first, so the client never chases.
@@ -491,18 +523,3 @@ Source 587, "How I RAISE PRICES without losing sales...(using this psychological
 
 ## v304 (2026-11-14)
 Source 584, "A BILLIONAIRE told me how to make BILLION DOLLARS...here's my plan..." (Alex Hormozi). T1: for the three leader roles, hire only someone clearly exceptional, give real authority and a profit share with a way to buy in.
-
-## v303 (2026-11-14)
-Source 583, "I OWN 6 multimillion dollar companies...this is how I do it..." (Alex Hormozi). M48: after handover, the owner acts as an adviser: quarterly reviews, no tasks from meetings, off the team's day-to-day chat, one channel for senior leaders.
-
-## v302 (2026-11-14)
-Source 581, "Here's Why I Always Give Away a % of My Business" (Alex Hormozi). T3: phantom equity for key employees in hard-to-measure roles: share of sale proceeds, vesting with a cliff, lapses on leaving, taxed as employment income.
-
-## v301 (2026-11-14)
-Source 576, "We fired everyone who was late...this is why.." (Alex Hormozi). T1: ask new starters what their manager told them; enforce stated standards from the first breach through the lawful process, never instant dismissal.
-
-## v300 (2026-11-14)
-Source 573, "How I'm building a BILLION DOLLAR empire working 2-3 days per week.." (Alex Hormozi). F9: channel the urge for something new into new front ends or back ends, or a constraint on the same goal, not a new business.
-
-## v299 (2026-11-14)
-Source 567, "The Biggest Mistake Everyone is Making" (Alex Hormozi). F22: the owner test (six months of growth on under about five hours a week from the owner) before any second business.

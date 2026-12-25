@@ -1,4 +1,4 @@
-Business rulebook version: v479 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
+Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
 
 ## Delivery and operations (D), continued
 
