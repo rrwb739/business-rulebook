@@ -1,7 +1,18 @@
-Business rulebook version: v481 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
 
-# Changelog, older entries (v303 to v150)
+# Changelog, older entries (v307 to v150)
 
+## v307 (2026-11-14)
+Source 596, "What I Learned After Countless Failed Business Partnerships" (Alex Hormozi). T3: on a partner exit, say what was agreed and not done, ask what is fair, and split shared debt in a short signed note.
+
+## v306 (2026-11-14)
+Source 589, "How gurus lie about how much MONEY they make...I'm calling it out.." (Alex Hormozi). T2: when results are cited to sell advice, ask which figure it is and weigh the owner's yearly cash after reinvestment; use plain measures in the business's own claims.
+
+## v305 (2026-11-14)
+Source 587, "How I RAISE PRICES without losing sales...(using this psychological trick)" (Alex Hormozi). M2: a price rise through an instalment total above the target, the old price as the first instalment and the target as the pay-in-full figure.
+
+## v304 (2026-11-14)
+Source 584, "A BILLIONAIRE told me how to make BILLION DOLLARS...here's my plan..." (Alex Hormozi). T1: for the three leader roles, hire only someone clearly exceptional, give real authority and a profit share with a way to buy in.
 ## v303 (2026-11-14)
 Source 583, "I OWN 6 multimillion dollar companies...this is how I do it..." (Alex Hormozi). M48: after handover, the owner acts as an adviser: quarterly reviews, no tasks from meetings, off the team's day-to-day chat, one channel for senior leaders.
 

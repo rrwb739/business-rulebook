@@ -1,6 +1,11 @@
-Business rulebook version: v481 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
 
 # Changelog
+
+## v482 (26 December 2026)
+- M19: merged: when buying a business to sell to the existing customers, prefer one that supplies a step or tool those customers must use to reach the outcome they came for; a business that only meets another need of the same audience gives at best an indirect cross-sell, made by a person or a regular session tied to that outcome, with consent for any marketing (X2). Index line updated.
+- Rule map: no change (M19's trigger is not widened). Domain map: no change (no new IDs).
+- Source: daily feed check, MoreMozi sources 3066 to 3075 (merge from 3073).
 
 ## v481 (26 December 2026)
 - rule map check (daily): rules changed in v480 checked against rule-map.md (M31, L60, F30).
@@ -414,25 +419,3 @@ Source: owner's instruction (no external source): every answer runs F34's five s
 - F34: trigger widened to every answer; index line updated.
 - templates/instructions-box.md Method step 7 and README.md: same change in short form.
 
-## v426 (16 November 2026)
-
-Source: owner's setup test of a new business project (no external source).
-
-- templates/instructions-box.md: new Method block, always loaded, so the method holds even when a project can only search its files; adds the skill-scout step and the Skill check line.
-- instructions.md step 3: when files can only be searched, run at least 5 searches instead of full passes and say so; never claim a pass that wasn't done. Step 6: adds the Skill check line and the read-or-searched note.
-- M1: labour-priced services that can't reach 80% record their own margin bar as a decision; F10 uses it; a low bar is a warning to look for more leverage.
-- tools.md: skill-scout replaces find-skills.
-- setup/: skill-scout.zip and SKILL.md added.
-- README.md: install skill-scout as setup step 3; how to tell if a project is behind and what to do; existing projects copy the new Method block once.
-
-## v425 (15 November 2026)
-
-Source 2534 (Sharran Srivatsaa Short, meeting structure).
-
-- T6: meeting agendas list only the decisions to make; the organiser sends a recap of decisions made and actions with owners and dates.
-
-## v424 (15 November 2026)
-
-Source 2490 (Sharran Srivatsaa Short, signature presentation).
-
-- L79: one core talk of about 25 to 30 minutes, cut to about 10 or expanded to an hour or workshop to fit each speaking slot.

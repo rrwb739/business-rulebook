@@ -1,7 +1,29 @@
-Business rulebook version: v481 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
 
-# Changelog, continued (v423 to v304)
+# Changelog, continued (v426 to v308)
 
+## v426 (16 November 2026)
+
+Source: owner's setup test of a new business project (no external source).
+
+- templates/instructions-box.md: new Method block, always loaded, so the method holds even when a project can only search its files; adds the skill-scout step and the Skill check line.
+- instructions.md step 3: when files can only be searched, run at least 5 searches instead of full passes and say so; never claim a pass that wasn't done. Step 6: adds the Skill check line and the read-or-searched note.
+- M1: labour-priced services that can't reach 80% record their own margin bar as a decision; F10 uses it; a low bar is a warning to look for more leverage.
+- tools.md: skill-scout replaces find-skills.
+- setup/: skill-scout.zip and SKILL.md added.
+- README.md: install skill-scout as setup step 3; how to tell if a project is behind and what to do; existing projects copy the new Method block once.
+
+## v425 (15 November 2026)
+
+Source 2534 (Sharran Srivatsaa Short, meeting structure).
+
+- T6: meeting agendas list only the decisions to make; the organiser sends a recap of decisions made and actions with owners and dates.
+
+## v424 (15 November 2026)
+
+Source 2490 (Sharran Srivatsaa Short, signature presentation).
+
+- L79: one core talk of about 25 to 30 minutes, cut to about 10 or expanded to an hour or workshop to fit each speaking slot.
 ## v423 (15 November 2026)
 
 Source 2403 (Sharran Srivatsaa Short, bonus structures).
@@ -512,14 +534,3 @@ Source 980 (live stream, "I Live Streamed For 30 Days. Here's What I Learned.").
 ## v308 (2026-11-14)
 Source 600, "The Talent Grid - How I Recognize Skill in Self & Team" (Alex Hormozi). F30: in the quarterly key-person check, grade the owner's level in each function (doing, teaching, a system that trains without the owner) and move one up each quarter.
 
-## v307 (2026-11-14)
-Source 596, "What I Learned After Countless Failed Business Partnerships" (Alex Hormozi). T3: on a partner exit, say what was agreed and not done, ask what is fair, and split shared debt in a short signed note.
-
-## v306 (2026-11-14)
-Source 589, "How gurus lie about how much MONEY they make...I'm calling it out.." (Alex Hormozi). T2: when results are cited to sell advice, ask which figure it is and weigh the owner's yearly cash after reinvestment; use plain measures in the business's own claims.
-
-## v305 (2026-11-14)
-Source 587, "How I RAISE PRICES without losing sales...(using this psychological trick)" (Alex Hormozi). M2: a price rise through an instalment total above the target, the old price as the first instalment and the target as the pay-in-full figure.
-
-## v304 (2026-11-14)
-Source 584, "A BILLIONAIRE told me how to make BILLION DOLLARS...here's my plan..." (Alex Hormozi). T1: for the three leader roles, hire only someone clearly exceptional, give real authority and a profit share with a way to buy in.
