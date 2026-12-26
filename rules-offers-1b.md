@@ -1,4 +1,4 @@
-Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
+Business rulebook version: v481 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
 
 ## Offers (O), continued
 

@@ -1,4 +1,4 @@
-Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
+Business rulebook version: v481 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
 
 # Rule map: the rules every task must read in full
 
@@ -31,7 +31,7 @@ L3, L15, L16, L17, L42, L43, L53, L63, F2, F30 (results dropped: list every rece
 F33, L1, L2, L3, F2, F3, F16, F22, F25, O2, L32, D8, M19 (buying a business or opening in a new area), M15 (opening a new location or unit)
 
 ## Designing or changing the offer, a guarantee or the price
-O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, M8 (an entry offer, a fixed-term programme or education that leads into continuity or repeat sales), M49 (matching or introduction business), M13 (writing a package's scope: what is delivered, price, timeline and process, plus a not-included list shown before signing), X9
+O1, O6, O8, O16, O21, O42, O47, M1, M4, M5, M8 (an entry offer, a fixed-term programme or education that leads into continuity or repeat sales), M49 (matching or introduction business), M13 (writing a package's scope: what is delivered, price, timeline and process, plus a not-included list shown before signing), M31 (designing a higher tier or an upsell: the core gives what buyers expect, the higher tier what they hope for; a tier few buy is changed in content, not wording, and priced to move the average sale), X9
 
 ## A web page, landing page or opt-in page
 L44, L47, L73, O12, O17, O19, O47, L32, F29, W1, X9

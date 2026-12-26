@@ -1,6 +1,13 @@
-Business rulebook version: v480 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-25
+Business rulebook version: v481 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
 
 # Changelog
+
+## v481 (26 December 2026)
+- rule map check (daily): rules changed in v480 checked against rule-map.md (M31, L60, F30).
+- rule-map.md: M31 added to "Designing or changing the offer, a guarantee or the price" for designing a higher tier or an upsell (the core gives what buyers expect, the higher tier what they hope for; a tier few buy is changed in content, not wording, delivered by hand first, then made repeatable, and priced far enough above the core to move the average sale).
+- Already read through a listed rule: F30 (on "Judging results"; on "Choosing a market or a business" read by mention through F33, L1 and M19, which covers the franchisor moving to owned units). Left to the passes: L60 (making content has no task type). Domain map: no change (no new IDs).
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v480 (25 December 2026)
 - M31: the core offer gives what buyers expect, the higher tier what they hope for (more access, training or personalisation); when a higher tier sells to very few, change its content not its wording, deliver it by hand to the first buyers, then make it repeatable, and price it far enough above the core to move the average sale (gap tested, no multiple assumed). Source 3064 (MoreMozi).
