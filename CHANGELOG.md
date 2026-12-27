@@ -1,6 +1,14 @@
-Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v483 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-27
 
 # Changelog
+
+## v483 (27 December 2026)
+- M50: new: for a service whose price a public scheme, insurer or other funder caps or sets, margin comes from an optional privately paid extra (buyers sorted at the start of the sale with one honest question, extras separate and clearly priced, [Fixed] never a gap fee or top-up on the funded service where the scheme forbids it, never a condition of the funded service, checked under X3 and X25 with an adviser) and from the floor (cost base rebuilt from zero, one templated solution for one avatar); retention lifts profit and sale value; otherwise push or pivot (L1). Placed in a new file, rules-money-2c.md, since rules-money-2b.md would pass the cap; domain map (Offers and Pricing) and rule-map.md (offer and price list) updated.
+- M40: merged: a one-off certification or licence to use a method or name sold with an annual renewal at a fraction of the first fee that keeps the right to use the credential, stated at sign-up (X3); benefits the holder can't get alone, group insurance only through an authorised insurer or broker (X4); never imply a credential is legally required (X9); the higher tier sold before member events with a true deadline and what was paid credited (M35, O37). Index line updated.
+- M42: merged: to win prepayment, prefer an extra deliverable buyers count over a free billing period; an outcome guarantee for prepaying buyers only where the business can meet it (O8, M40). Index line updated.
+- Rule map check (daily): v482's M19 merge checked against rule-map.md; trigger not widened, no change.
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v428 to v313, CHANGELOG-2 v312 to v157, CHANGELOG-3 v156 to v60).
+- Source: daily feed check, MoreMozi sources 3076 to 3085 (M50 from 3080, M40 from 3082, M42 from 3084).
 
 ## v482 (26 December 2026)
 - M19: merged: when buying a business to sell to the existing customers, prefer one that supplies a step or tool those customers must use to reach the outcome they came for; a business that only meets another need of the same audience gives at best an indirect cross-sell, made by a person or a regular session tied to that outcome, with consent for any marketing (X2). Index line updated.
@@ -403,19 +411,4 @@ Sources 2607 and 2608 (Alex Hormozi long videos on speed and on building sales t
 Source 2606 (Instagram carousel by Alex Hormozi on the price question).
 
 - C7: when a prospect asks the price before the problem and its cost are known, ask their goal first ("it depends on your goal; what made you reach out today?"), stay quiet, and give the price once their own cost figure is known; an honest range if they press again.
-
-## v428 (18 November 2026)
-
-Source: owner's instruction (no external source): every cold first message carries a compliment on the detail, not the detail alone.
-
-- L10: step 1 now requires, every time, one plain compliment resting on the specific detail and saying why it stood out (per L50), then the link from that detail to the problem; with no true specific, both are left out. Index line updated.
-
-## v427 (18 November 2026)
-
-Source: owner's instruction (no external source): every answer runs F34's five steps, then F31's 80/20 method, and gives mainly the 20% that gets 80%.
-
-- instructions.md step 2b: F34's five steps now run on every prompt, before the answer is written, not only when something is built or changed. Step 6: the answer is mainly "The 20% that gets 80%" (one to three actions, how to do each, each with its number); everything else is left out unless needed to act, a correction (F6), a confidence level or a [Fixed] rule; the audit sections move to one closing line.
-- F31: rewritten opening so every answer is built from F34 then the 80/20 method, with the rest left out on the same conditions; index line updated.
-- F34: trigger widened to every answer; index line updated.
-- templates/instructions-box.md Method step 7 and README.md: same change in short form.
 

@@ -1,7 +1,34 @@
-Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v483 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-27
 
-# Changelog, oldest entries (v149 to v60)
+# Changelog, oldest entries (v156 to v60)
 
+## v156 (13 November 2026)
+
+Source 300 (choosing which games to play). Merged into F22 (who sets the scoring, want the prize, worth the price) and M46 (optimise the dominant number).
+
+## v155 (13 November 2026)
+
+Source 299 (personal brand in three stages). Merged into O2 (credibility first; associations through what the avatar likes; brand moments with a public goal and stakes after the first target).
+
+## v154 (13 November 2026)
+
+Source 298 (debate on his posts). Merged into M2 (don't blend profit and helping in the price) and M19 (loss-making counts as reinvesting only with a written return thesis; plans discounted for execution risk).
+
+## v153 (13 November 2026)
+
+Source 297 (outworking everyone). Merged into F30 (daily long block on the constraint lever, then hand it on) and F34 (tenth-of-the-time and expert frames before long fixes).
+
+## v152 (13 November 2026)
+
+Source 296 (information against traditional businesses). Merged into F33 (end goal first: income or sellable asset; switch fully, no test bed).
+
+## v151 (13 November 2026)
+
+Source 295 (the business you are really in). Merged into T1 (paired output and quality measures), O2 (differentiator the buyer can see), F28 (price the wall, then commit).
+
+## v150 (13 November 2026)
+
+Source 294 (focus talk). Merged into F22 (wanted-no weekly question, meeting test against the goal's activities, returns concentrate at the top) and C13 (record calls from the start, best-calls playlist).
 ## v149 (13 November 2026)
 
 Source 293 (audience Q&A). Merged into F30 (buying businesses by parts, key person by component skills), M9 (churn as constraint, activation point, client data condition), M11 (care plan after a one-off result, X11), M31 (what to advertise by upsell maths), M40 (usage charge for structural churners), M19 (offer to buy the business, hiring timing), D11 (loved delivery: price before format), T1 (culture as what is tolerated, instruction detail by skill), T2 (agency best practices, results window), L44 (low open rates), L69 (partners who visit the avatar, partner outreach on thin margins).

@@ -1,6 +1,21 @@
-Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v483 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-27
 
-# Changelog, older entries (v307 to v150)
+# Changelog, older entries (v312 to v157)
+
+## v312 (14 November 2026)
+- T1: several product lines each run as a profit unit on a shared core; launch a line only with a leader as capable as the owner; prefer growth-minded salaried leaders, and ask former owners why they want a salaried role (source 617).
+
+## v311 (14 November 2026)
+- L32: true results figures can be framed as a fraction, a rate, a gain or what it pays for; fix group, outcome and time frame before looking, name any slice, "half did better" only of a median (source 616).
+
+## v310 (14 November 2026)
+- T1: at each review, judge each person against what the owner would do in their role (initiative not taken, questions not asked); rating everyone excellent means not looking closely (source 612).
+
+## v309 (14 November 2026)
+- F30: for each function the owner has let go, the owner should be able to name its current problems; only good news means the owner is too far away, so ask for more transparency without taking the work back (source 609).
+
+## v308 (2026-11-14)
+Source 600, "The Talent Grid - How I Recognize Skill in Self & Team" (Alex Hormozi). F30: in the quarterly key-person check, grade the owner's level in each function (doing, teaching, a system that trains without the owner) and move one up each quarter.
 
 ## v307 (2026-11-14)
 Source 596, "What I Learned After Countless Failed Business Partnerships" (Alex Hormozi). T3: on a partner exit, say what was agreed and not done, ask what is fair, and split shared debt in a short signed note.
@@ -525,30 +540,3 @@ Source 303 (the algorithm for content). Merged into F34 (working questions per s
 
 Source 301 (event planning). Merged into M1 (live quote calculator; price lock within stated scope limits) and M31 (ask how many a year and sell the year; pre-renewal video).
 
-## v156 (13 November 2026)
-
-Source 300 (choosing which games to play). Merged into F22 (who sets the scoring, want the prize, worth the price) and M46 (optimise the dominant number).
-
-## v155 (13 November 2026)
-
-Source 299 (personal brand in three stages). Merged into O2 (credibility first; associations through what the avatar likes; brand moments with a public goal and stakes after the first target).
-
-## v154 (13 November 2026)
-
-Source 298 (debate on his posts). Merged into M2 (don't blend profit and helping in the price) and M19 (loss-making counts as reinvesting only with a written return thesis; plans discounted for execution risk).
-
-## v153 (13 November 2026)
-
-Source 297 (outworking everyone). Merged into F30 (daily long block on the constraint lever, then hand it on) and F34 (tenth-of-the-time and expert frames before long fixes).
-
-## v152 (13 November 2026)
-
-Source 296 (information against traditional businesses). Merged into F33 (end goal first: income or sellable asset; switch fully, no test bed).
-
-## v151 (13 November 2026)
-
-Source 295 (the business you are really in). Merged into T1 (paired output and quality measures), O2 (differentiator the buyer can see), F28 (price the wall, then commit).
-
-## v150 (13 November 2026)
-
-Source 294 (focus talk). Merged into F22 (wanted-no weekly question, meeting test against the goal's activities, returns concentrate at the top) and C13 (record calls from the start, best-calls playlist).

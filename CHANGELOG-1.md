@@ -1,6 +1,21 @@
-Business rulebook version: v482 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-26
+Business rulebook version: v483 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-27
 
-# Changelog, continued (v426 to v308)
+# Changelog, continued (v428 to v313)
+
+## v428 (18 November 2026)
+
+Source: owner's instruction (no external source): every cold first message carries a compliment on the detail, not the detail alone.
+
+- L10: step 1 now requires, every time, one plain compliment resting on the specific detail and saying why it stood out (per L50), then the link from that detail to the problem; with no true specific, both are left out. Index line updated.
+
+## v427 (18 November 2026)
+
+Source: owner's instruction (no external source): every answer runs F34's five steps, then F31's 80/20 method, and gives mainly the 20% that gets 80%.
+
+- instructions.md step 2b: F34's five steps now run on every prompt, before the answer is written, not only when something is built or changed. Step 6: the answer is mainly "The 20% that gets 80%" (one to three actions, how to do each, each with its number); everything else is left out unless needed to act, a correction (F6), a confidence level or a [Fixed] rule; the audit sections move to one closing line.
+- F31: rewritten opening so every answer is built from F34 then the 80/20 method, with the rest left out on the same conditions; index line updated.
+- F34: trigger widened to every answer; index line updated.
+- templates/instructions-box.md Method step 7 and README.md: same change in short form.
 
 ## v426 (16 November 2026)
 
@@ -518,19 +533,4 @@ Source 980 (live stream, "I Live Streamed For 30 Days. Here's What I Learned.").
 
 ## v313 (14 November 2026)
 - F30: when buying a small business, find sellers directly, agree the price first and then the terms, and check profit covers all loans and deferred payments on cautious inputs (source 619).
-
-## v312 (14 November 2026)
-- T1: several product lines each run as a profit unit on a shared core; launch a line only with a leader as capable as the owner; prefer growth-minded salaried leaders, and ask former owners why they want a salaried role (source 617).
-
-## v311 (14 November 2026)
-- L32: true results figures can be framed as a fraction, a rate, a gain or what it pays for; fix group, outcome and time frame before looking, name any slice, "half did better" only of a median (source 616).
-
-## v310 (14 November 2026)
-- T1: at each review, judge each person against what the owner would do in their role (initiative not taken, questions not asked); rating everyone excellent means not looking closely (source 612).
-
-## v309 (14 November 2026)
-- F30: for each function the owner has let go, the owner should be able to name its current problems; only good news means the owner is too far away, so ask for more transparency without taking the work back (source 609).
-
-## v308 (2026-11-14)
-Source 600, "The Talent Grid - How I Recognize Skill in Self & Team" (Alex Hormozi). F30: in the quarterly key-person check, grade the owner's level in each function (doing, teaching, a system that trains without the owner) and move one up each quarter.
 
