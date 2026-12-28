@@ -1,6 +1,35 @@
-Business rulebook version: v484 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
 
-# Changelog, continued (v428 to v313)
+# Changelog, continued (v432 to v321)
+
+## v432 (23 November 2026)
+
+Sources 2627 and 2630 (MoreMozi Q&A clips by Alex Hormozi).
+
+- O6: close each bid with case studies from the most similar clients explaining why the dearer bid saved more; anonymise with true details; set the best-return frame early; offer added work once the contract runs.
+- T1: leader bonuses split between company results (with growth) and own quarterly objectives; top profit-share pool with unfilled seats held back; quarterly objectives while measures are unstable; redesign within about a year.
+
+## v431 (23 November 2026)
+
+Sources 2612, 2615, 2619 and 2621 (MoreMozi Q&A clips by Alex Hormozi).
+
+- M31: upsell asks in order: after purchase, at onboarding, at the first milestone, at a halfway feedback check, last at renewal; ask at the moment of greatest felt need.
+- L59: show the result for one buyer type rather than every step; repeat one idea across a grid of buyer types or uses; name the categories a method covers.
+- M8: by scope, a low-price upkeep plan is sold with the one-off at the first sale with no gap; one-off value billed once, repeat-use value monthly.
+- M19: a first-time buyer who cannot yet sell should prefer a high-retention, word-of-mouth business.
+
+## v430 (23 November 2026)
+
+Sources 2607 and 2608 (Alex Hormozi long videos on speed and on building sales teams).
+
+- T1: for repeat front-line roles, a short candidate video, the skills interview run as the first coaching session, ramp gates for new starters, and private start/stop/keep feedback from each new cohort in week two.
+- D11: ceiling on recruiting spend per hire (first-year gross profit of a proven hire, times the share who become proven, divided by three).
+
+## v429 (18 November 2026)
+
+Source 2606 (Instagram carousel by Alex Hormozi on the price question).
+
+- C7: when a prospect asks the price before the problem and its cost are known, ask their goal first ("it depends on your goal; what made you reach out today?"), stay quiet, and give the price once their own cost figure is known; an honest range if they press again.
 
 ## v428 (18 November 2026)
 
@@ -507,30 +536,3 @@ Source 980 (live stream, "I Live Streamed For 30 Days. Here's What I Learned.").
 
 ## v321 (14 November 2026)
 - Leads-4 referral rule: when monthly referral rate exceeds monthly churn, the base grows without paid acquisition; close that gap as a growth target (source 654).
-
-## v320 (14 November 2026)
-- Strategy yearly review (strategy-1): count opportunity cost, what the same team and assets would earn in the best other market; test a clearly better use on the side first (source 653).
-
-## v319 (14 November 2026)
-- T1: a team or role created to fix a metric gets the metric and a review date; stop the work if it hasn't moved (source 637).
-- F2: chart two years of monthly results to find seasonality; set seasonal targets and warn the team before low months (source 637).
-
-## v318 (14 November 2026)
-- T1: change pay only to solve a named attraction, retention or top-performer problem, within pay law (X18); ask for team hours by task before approving a new hire (source 636).
-
-## v317 (14 November 2026)
-- L18: set the growth target on one leading number the team drives (seller-accepted qualified leads), not sales; slow channels get a written first-judgement date (source 635).
-
-## v316 (14 November 2026)
-- F2: review wins by their outside causes and losses by the owner's own part; once fast action is a habit, put time between a trigger and the response, often none (source 633).
-
-## v315 (14 November 2026)
-- F2: judge past decisions by the information and reasoning at the time, not the outcome; test a changed decision rule against all similar past decisions; change it only on a recurring miscalculation (source 629).
-- CHANGELOG.md passed the size cap: entries v175 and earlier moved unchanged to CHANGELOG-1.md (hard rule 8).
-
-## v314 (14 November 2026)
-- T3: map acquisition, product and operations and give each partner one; two partners on one role means one isn't needed; every activity gets one named owner; write working expectations; the agreement negotiation as a stress test (source 623).
-
-## v313 (14 November 2026)
-- F30: when buying a small business, find sellers directly, agree the price first and then the terms, and check profit covers all loans and deferred payments on cautious inputs (source 619).
-

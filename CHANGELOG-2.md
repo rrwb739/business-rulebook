@@ -1,6 +1,32 @@
-Business rulebook version: v484 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
 
-# Changelog, older entries (v312 to v157)
+# Changelog, older entries (v320 to v165)
+
+## v320 (14 November 2026)
+- Strategy yearly review (strategy-1): count opportunity cost, what the same team and assets would earn in the best other market; test a clearly better use on the side first (source 653).
+
+## v319 (14 November 2026)
+- T1: a team or role created to fix a metric gets the metric and a review date; stop the work if it hasn't moved (source 637).
+- F2: chart two years of monthly results to find seasonality; set seasonal targets and warn the team before low months (source 637).
+
+## v318 (14 November 2026)
+- T1: change pay only to solve a named attraction, retention or top-performer problem, within pay law (X18); ask for team hours by task before approving a new hire (source 636).
+
+## v317 (14 November 2026)
+- L18: set the growth target on one leading number the team drives (seller-accepted qualified leads), not sales; slow channels get a written first-judgement date (source 635).
+
+## v316 (14 November 2026)
+- F2: review wins by their outside causes and losses by the owner's own part; once fast action is a habit, put time between a trigger and the response, often none (source 633).
+
+## v315 (14 November 2026)
+- F2: judge past decisions by the information and reasoning at the time, not the outcome; test a changed decision rule against all similar past decisions; change it only on a recurring miscalculation (source 629).
+- CHANGELOG.md passed the size cap: entries v175 and earlier moved unchanged to CHANGELOG-1.md (hard rule 8).
+
+## v314 (14 November 2026)
+- T3: map acquisition, product and operations and give each partner one; two partners on one role means one isn't needed; every activity gets one named owner; write working expectations; the agreement negotiation as a stress test (source 623).
+
+## v313 (14 November 2026)
+- F30: when buying a small business, find sellers directly, agree the price first and then the terms, and check profit covers all loans and deferred payments on cautious inputs (source 619).
 
 ## v312 (14 November 2026)
 - T1: several product lines each run as a profit unit on a shared core; launch a line only with a leader as capable as the owner; prefer growth-minded salaried leaders, and ask former owners why they want a salaried role (source 617).
@@ -507,36 +533,3 @@ Source 315 (four product-business owners). Merged into T2 (bench of contractors 
 ## v165 (13 November 2026)
 
 Source 314 (winning with AI). Merged into T1 (task list and workflows before any hire; raise the standard when work is automated, lawful exits) and F11 (barbell: new tools in operations, long bets on needs that won't change).
-
-## v164 (13 November 2026)
-
-Source 312 (a recruiting video on one group's money flow). Merged into T1 (recruiting video before interviews).
-
-## v163 (13 November 2026)
-
-Source 311 (AI across the business). Merged into F34 (AI as tool not identity; owner automates own workflow; fair comparison after equal training).
-
-## v162 (13 November 2026)
-
-Source 310 (five traits of a strong business). Merged into F33 (five-trait score: sticky, margin, growing market, low complexity and capital, moat).
-
-## v161 (13 November 2026)
-
-Source 308 (local moving company). Merged into C14 (commodity price objection: widen the comparison with true factors), O42 (price cap on estimates), O6 (internal skill levels as a true selling point), L69 (client upgrade beats a cash fee; the firm's head and client pack).
-
-## v160 (13 November 2026)
-
-Source 306 (parent-coaching group programme). [Fixed] X3: UK, legal rights never presented as a guarantee or feature (DMCC Act 2024 Sch 20 para 11). Merged into M7 (self-checkout priced below the assisted route), C2 (weekly group presentation for enquirers, FAQs by frequency), D15 (suggested replies from past answers, human-checked).
-
-## v159 (13 November 2026)
-
-Source 304 (three decision questions). Merged into F2 (same questions for team proposals; what would it take; do nothing as an option).
-
-## v158 (13 November 2026)
-
-Source 303 (the algorithm for content). Merged into F34 (working questions per step; worked against elapsed time; judge AI spend by results) and F21 (whole story including failures; impostor feeling as an overstated claim; speak only where there is proof).
-
-## v157 (13 November 2026)
-
-Source 301 (event planning). Merged into M1 (live quote calculator; price lock within stated scope limits) and M31 (ask how many a year and sell the year; pre-renewal video).
-

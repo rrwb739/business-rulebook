@@ -1,6 +1,13 @@
-Business rulebook version: v484 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
 
 # Changelog
+
+## v485 (28 December 2026)
+- L62: merged: a product sold only in launches (crowdfunding, a yearly release) is listed between launches on every platform where its buyers already buy that kind of product, in every format and language the buyer can use, within each platform's terms (L36), while launches still run through the owner's own shop so the customer list stays owned (L36, L60); once there are several products, sell bundles so the higher order value can pay for ads (M23). Index line updated.
+- T1: merged: build each role's pay backwards from on-target earnings for a well-above-average person in that role, set base and variable pay from the activity level that earning needs, always worked from gross profit, never revenue; keep the plan to about two variables; someone running a whole unit gets a base plus a share of that unit's whole profit rather than per-product incentives, with the decision box written (D5) and pay lawful (X18). Index line updated.
+- Rule map: no change (both merges sit inside their rules' existing triggers; no hiring or pay task type in rule-map.md). Domain map: no change (no new IDs).
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v432 to v321, CHANGELOG-2 v320 to v165, CHANGELOG-3 v164 to v60).
+- Source: daily feed check, MoreMozi sources 3086 to 3095 (L62 from 3088, T1 from 3089).
 
 ## v484 (28 December 2026)
 - rule map check (daily): rules changed in v483 checked against rule-map.md (M50, M40, M42).
@@ -389,33 +396,3 @@ Sources 2633, 2634 and 2639 (MoreMozi Q&A clips by Alex Hormozi).
 - O42: for a prevention service, sell the good result and the rest of the experience, show the true cost of the failure prevented, and offer a scoped conditional remedy sized against the extra sales.
 - M15: test the first unit for about six months with no owner decisions or escalations and profit holding before copying it.
 - M41: a one-off programme sold alone or free with continuity; its standalone price sets the split between upfront cash and members.
-
-## v432 (23 November 2026)
-
-Sources 2627 and 2630 (MoreMozi Q&A clips by Alex Hormozi).
-
-- O6: close each bid with case studies from the most similar clients explaining why the dearer bid saved more; anonymise with true details; set the best-return frame early; offer added work once the contract runs.
-- T1: leader bonuses split between company results (with growth) and own quarterly objectives; top profit-share pool with unfilled seats held back; quarterly objectives while measures are unstable; redesign within about a year.
-
-## v431 (23 November 2026)
-
-Sources 2612, 2615, 2619 and 2621 (MoreMozi Q&A clips by Alex Hormozi).
-
-- M31: upsell asks in order: after purchase, at onboarding, at the first milestone, at a halfway feedback check, last at renewal; ask at the moment of greatest felt need.
-- L59: show the result for one buyer type rather than every step; repeat one idea across a grid of buyer types or uses; name the categories a method covers.
-- M8: by scope, a low-price upkeep plan is sold with the one-off at the first sale with no gap; one-off value billed once, repeat-use value monthly.
-- M19: a first-time buyer who cannot yet sell should prefer a high-retention, word-of-mouth business.
-
-## v430 (23 November 2026)
-
-Sources 2607 and 2608 (Alex Hormozi long videos on speed and on building sales teams).
-
-- T1: for repeat front-line roles, a short candidate video, the skills interview run as the first coaching session, ramp gates for new starters, and private start/stop/keep feedback from each new cohort in week two.
-- D11: ceiling on recruiting spend per hire (first-year gross profit of a proven hire, times the share who become proven, divided by three).
-
-## v429 (18 November 2026)
-
-Source 2606 (Instagram carousel by Alex Hormozi on the price question).
-
-- C7: when a prospect asks the price before the problem and its cost are known, ask their goal first ("it depends on your goal; what made you reach out today?"), stay quiet, and give the price once their own cost figure is known; an honest range if they press again.
-

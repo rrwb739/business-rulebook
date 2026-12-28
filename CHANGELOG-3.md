@@ -1,6 +1,38 @@
-Business rulebook version: v484 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
 
-# Changelog, oldest entries (v156 to v60)
+# Changelog, oldest entries (v164 to v60)
+
+## v164 (13 November 2026)
+
+Source 312 (a recruiting video on one group's money flow). Merged into T1 (recruiting video before interviews).
+
+## v163 (13 November 2026)
+
+Source 311 (AI across the business). Merged into F34 (AI as tool not identity; owner automates own workflow; fair comparison after equal training).
+
+## v162 (13 November 2026)
+
+Source 310 (five traits of a strong business). Merged into F33 (five-trait score: sticky, margin, growing market, low complexity and capital, moat).
+
+## v161 (13 November 2026)
+
+Source 308 (local moving company). Merged into C14 (commodity price objection: widen the comparison with true factors), O42 (price cap on estimates), O6 (internal skill levels as a true selling point), L69 (client upgrade beats a cash fee; the firm's head and client pack).
+
+## v160 (13 November 2026)
+
+Source 306 (parent-coaching group programme). [Fixed] X3: UK, legal rights never presented as a guarantee or feature (DMCC Act 2024 Sch 20 para 11). Merged into M7 (self-checkout priced below the assisted route), C2 (weekly group presentation for enquirers, FAQs by frequency), D15 (suggested replies from past answers, human-checked).
+
+## v159 (13 November 2026)
+
+Source 304 (three decision questions). Merged into F2 (same questions for team proposals; what would it take; do nothing as an option).
+
+## v158 (13 November 2026)
+
+Source 303 (the algorithm for content). Merged into F34 (working questions per step; worked against elapsed time; judge AI spend by results) and F21 (whole story including failures; impostor feeling as an overstated claim; speak only where there is proof).
+
+## v157 (13 November 2026)
+
+Source 301 (event planning). Merged into M1 (live quote calculator; price lock within stated scope limits) and M31 (ask how many a year and sell the year; pre-renewal video).
 
 ## v156 (13 November 2026)
 

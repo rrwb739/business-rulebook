@@ -1,4 +1,4 @@
-Business rulebook version: v484 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
 
 # Rule index, part 5 of 5: Case patterns (K)
 
