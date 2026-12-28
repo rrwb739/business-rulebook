@@ -82,3 +82,7 @@ A title discussed in a secondary video is not counted again as a separately revi
 6. Validate the handoff in an already-permitted, independently reviewed synthetic task when available: eligible match, duplicate, HOLD and no-match cases should return correct source IDs and pinned rule/register revisions, zero unauthorized promotions and a readable receipt. Record single-run verification separately from repeat reliability. No production action or new job is authorized by this procedure.
 
 **Implementation status at introduction:** register documentation only; no role/job readback claimed, no independent release decision or active rule amendment. 
+
+## Lesson-level companion documentation (2026-12-28)
+
+The historical source rows above are the initial source-level register; see [Curator mechanism library](curator-mechanism-library.md) for reusable stable lesson IDs and [source-to-lesson coverage map](curator-source-lesson-map.md) for passage-level mapping, evidence bounds, additional recovered study references and unresolved items. Future Curator intake is not complete until both the source receipt and every distinct observed actionable lesson have been reconciled against complete modules (or explicitly held/rejected), including all evidence gaps, and read back at the actual repository revision. Relevant existing role handoffs record the applicable lesson IDs and their evidence alongside the authorized authoritative rules and actual revisions. This documentation procedure does not modify active rules, release gates, role instructions or schedules.
