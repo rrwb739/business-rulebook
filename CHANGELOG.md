@@ -1,6 +1,13 @@
-Business rulebook version: v483 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-27
+Business rulebook version: v484 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
 
 # Changelog
+
+## v484 (28 December 2026)
+- rule map check (daily): rules changed in v483 checked against rule-map.md (M50, M40, M42).
+- rule-map.md: M40 added to "Designing or changing the offer, a guarantee or the price" for designing or pricing continuity, a membership, a renewal or a prepay option (continuity terms stated before signing, no lifetime deals, one-time against ongoing deliverables, a certification renewal stated at sign-up and never implied as legally required, a higher tier sold before member events with what was paid credited). M40 names M41, M42 and M43, so they are read by mention.
+- Already on a list: M50 (offer and price task, since v483). Read by mention through M40: M42 (prepay won with an extra deliverable). Domain map: no change (no new IDs).
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Source: daily rule map check.
 
 ## v483 (27 December 2026)
 - M50: new: for a service whose price a public scheme, insurer or other funder caps or sets, margin comes from an optional privately paid extra (buyers sorted at the start of the sale with one honest question, extras separate and clearly priced, [Fixed] never a gap fee or top-up on the funded service where the scheme forbids it, never a condition of the funded service, checked under X3 and X25 with an adviser) and from the floor (cost base rebuilt from zero, one templated solution for one avatar); retention lifts profit and sale value; otherwise push or pivot (L1). Placed in a new file, rules-money-2c.md, since rules-money-2b.md would pass the cap; domain map (Offers and Pricing) and rule-map.md (offer and price list) updated.
