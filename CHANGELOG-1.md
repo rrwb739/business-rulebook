@@ -1,7 +1,36 @@
-Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
 
-# Changelog, continued (v432 to v321)
+# Changelog, continued (v436 to v328)
 
+## v436 (23 November 2026)
+
+Sources 2665 and 2672 (MoreMozi clips by Alex Hormozi).
+
+- T1: any role, pay or deal for family or friends must be what a stranger with the same experience would get, on the same standards.
+- M19: during a sale, keep deciding for customers rather than the imagined buyer; expect less freedom to start new work; plan for lost cash flow and the team that goes.
+
+## v435 (23 November 2026)
+
+Source 2657 (MoreMozi clip by Alex Hormozi).
+
+- L69: partner rewards that win for the business, the partner and the partner's audience, such as a live session for the top partners' followers, instead of cash that spends the partner's goodwill.
+
+## v434 (23 November 2026)
+
+Sources 2642, 2644, 2645, 2646 and 2647 (MoreMozi clips by Alex Hormozi).
+
+- M9: track product numbers (time to first value, satisfaction, referral scores) beside promotion numbers; each version aims at a faster early win.
+- M17: steeply rising acquisition cost with flat platform prices points to word of mouth turning; hold promotion steady, fix the product, then scale.
+- T6: vague standards turned into observable behaviours; objectives as a ranked list worked in order; each report's list stripped to the one most valuable thing.
+- L60: brand pays back on a long delay; set the brand-to-ask split deliberately and judge brand over a year.
+
+## v433 (23 November 2026)
+
+Sources 2633, 2634 and 2639 (MoreMozi Q&A clips by Alex Hormozi).
+
+- O42: for a prevention service, sell the good result and the rest of the experience, show the true cost of the failure prevented, and offer a scoped conditional remedy sized against the extra sales.
+- M15: test the first unit for about six months with no owner decisions or escalations and profit holding before copying it.
+- M41: a one-off programme sold alone or free with continuity; its standalone price sets the split between upfront cash and members.
 ## v432 (23 November 2026)
 
 Sources 2627 and 2630 (MoreMozi Q&A clips by Alex Hormozi).
@@ -515,24 +544,3 @@ Source 980 (live stream, "I Live Streamed For 30 Days. Here's What I Learned.").
 ## v328 (2026-11-14)
 - T1 (rules-team.md): when the owner wants one hire to take over everything else, group tasks by skill and hire narrower roles rather than one person with every skill. Source 799.
 
-## v327 (2026-11-14)
-- T1 (rules-team.md): enforce a standard only once it was known, achievable and chosen against; respond every time, immediately and in proportion, stepping up through the written disciplinary process; a repeated pattern ends in a lawful exit even for a high performer (X18). Source 784.
-- C1 (rules-sales.md): build the sales process for buyers who don't yet know the owner; warm leads still buy through it, a warm-only process fails on cold leads. Source 787.
-
-## v326 (2026-11-14)
-- M15 (rules-money-1c.md): closing a side line to focus on a larger business: stop new clients, written notice with the same service to the end date, recommend trusted providers, any referral payment agreed in writing and disclosed (X14, X17). Source 764.
-
-## v325 (2026-11-14)
-- F28 (rules-strategy-2b.md): when cash is short, look for cash opportunities and survival threats before strengths and weaknesses; fastest cash comes from existing customers, with the play chosen by how soon the money is needed (limited paid-in-full places, a short programme with add-ons, a recurring tier on a free trial with the later price stated). Source 675.
-
-## v324 (14 November 2026)
-- Money-1c continuity: price weekly and bill every four weeks (13 payments a year), stated clearly; set the delivery schedule from collected cash and the 80% margin (source 665).
-
-## v323 (14 November 2026)
-- T1: every role gets a paired volume and quality number reported together (source 660).
-
-## v322 (14 November 2026)
-- F2: before changing a working process, write upside, downside and whether the business can live with the downside; count the cost of change, one change at a time against the proven version (source 658).
-
-## v321 (14 November 2026)
-- Leads-4 referral rule: when monthly referral rate exceeds monthly churn, the base grows without paid acquisition; close that gap as a growth target (source 654).

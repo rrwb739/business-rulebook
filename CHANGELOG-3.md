@@ -1,7 +1,42 @@
-Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
 
-# Changelog, oldest entries (v164 to v60)
+# Changelog, oldest entries (v173 to v60)
 
+## v173 (13 November 2026)
+
+Source 324 (mental toughness). Merged into F20 (four measures of a setback; act at the normal standard despite the mood; use the setback for a fix; protect sleep and meals in hard weeks).
+
+## v172 (13 November 2026)
+
+Source 323 (premium first). Merged into M7 (three prompts for the premium tier; speed for wealthy buyers; state price then pause; capped one-to-one early). Split: rules-money-1.md into rules-money-1.md (M1 to M8) and rules-money-1c.md (M9 to M18), rules moved unchanged, index updated.
+
+## v171 (13 November 2026)
+
+Source 321 (learning method). Merged into F24 (iterations per day; sub-skills as observable actions; observe what the best do; top-tenth loops).
+
+## v170 (13 November 2026)
+
+Source 320 (launch documentary). Merged into L75 (launch pre-mortem: choke points tested with backups, rehearsal, trained phone staff).
+
+## v169 (13 November 2026)
+
+Source 318 (the first $100,000 saved). Merged into F23 (promote, deliver, build daily split).
+
+## v168 (13 November 2026)
+
+Source 317 (six levels of being paid). Merged into M2 (payment-terms ladder; outcome fees on revenue not profit; priced risk).
+
+## v167 (13 November 2026)
+
+Source 316 (five service-business owners). Merged into M40 (small-business recurring services: avoid the labour-heavy middle price), F34 (data before AI), T1 (sales hiring as a parallel funnel; gross profit per seller against cost).
+
+## v166 (13 November 2026)
+
+Source 315 (four product-business owners). Merged into T2 (bench of contractors for sporadic work), O2 (e-commerce: one brand around the winning product), F22 (audience owners add products instead of growing the audience; sunk cost).
+
+## v165 (13 November 2026)
+
+Source 314 (winning with AI). Merged into T1 (task list and workflows before any hire; raise the standard when work is automated, lawful exits) and F11 (barbell: new tools in operations, long bets on needs that won't change).
 ## v164 (13 November 2026)
 
 Source 312 (a recruiting video on one group's money flow). Merged into T1 (recruiting video before interviews).

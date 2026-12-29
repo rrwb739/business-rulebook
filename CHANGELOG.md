@@ -1,6 +1,14 @@
-Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
 
 # Changelog
+
+## v486 (29 December 2026)
+- O42: merged: where performance pay is a share of a deal the business finds or helps close (buying, selling or financing a business or asset), the contract writes the fee's base as the deal's total value, including deferred, seller-financed and earn-out parts, not only cash at completion, with when the fee on each part falls due; licence check through X4. Index line updated.
+- X4: merged [Fixed]: a fee that depends on a deal in shares or other securities closing, or on its size, can make the business a broker needing a licence; in the US it points strongly to broker-dealer registration unless an exemption applies (such as the M&A broker exemption, Exchange Act s15(b)(13)); other countries have their own rules; check before offering such a success fee, confirm with a qualified adviser. Index line updated.
+- T3: merged: where one owner or partner is the technical expert but handles people badly and staff keep leaving, take them out of the reporting line: the team or a hired manager reports to the other partner, the expert is consulted and kept informed, with who decides, does, is consulted and is told written per area; judge the manager's cost against the waiting demand and idle capacity it fills. Index line updated.
+- Rule map: no change (all three merges sit inside their rules' existing triggers). Domain map: no change (no new IDs).
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v436 to v328, CHANGELOG-2 v327 to v174, CHANGELOG-3 v173 to v60).
+- Source: daily feed check, MoreMozi sources 3096 to 3105 (T3 from 3096, O42 and X4 from 3100).
 
 ## v485 (28 December 2026)
 - L62: merged: a product sold only in launches (crowdfunding, a yearly release) is listed between launches on every platform where its buyers already buy that kind of product, in every format and language the buyer can use, within each platform's terms (L36), while launches still run through the owner's own shop so the customer list stays owned (L36, L60); once there are several products, sell bundles so the higher order value can pay for ads (M23). Index line updated.
@@ -367,32 +375,3 @@ Sources 2675 and 2679 (MoreMozi clips by Alex Hormozi).
 - L70: callers set a daily count of noes to collect.
 - O18: improvement as a routine: a split test every week, creative made before it is needed, daily role-play for sellers and client-facing staff.
 
-## v436 (23 November 2026)
-
-Sources 2665 and 2672 (MoreMozi clips by Alex Hormozi).
-
-- T1: any role, pay or deal for family or friends must be what a stranger with the same experience would get, on the same standards.
-- M19: during a sale, keep deciding for customers rather than the imagined buyer; expect less freedom to start new work; plan for lost cash flow and the team that goes.
-
-## v435 (23 November 2026)
-
-Source 2657 (MoreMozi clip by Alex Hormozi).
-
-- L69: partner rewards that win for the business, the partner and the partner's audience, such as a live session for the top partners' followers, instead of cash that spends the partner's goodwill.
-
-## v434 (23 November 2026)
-
-Sources 2642, 2644, 2645, 2646 and 2647 (MoreMozi clips by Alex Hormozi).
-
-- M9: track product numbers (time to first value, satisfaction, referral scores) beside promotion numbers; each version aims at a faster early win.
-- M17: steeply rising acquisition cost with flat platform prices points to word of mouth turning; hold promotion steady, fix the product, then scale.
-- T6: vague standards turned into observable behaviours; objectives as a ranked list worked in order; each report's list stripped to the one most valuable thing.
-- L60: brand pays back on a long delay; set the brand-to-ask split deliberately and judge brand over a year.
-
-## v433 (23 November 2026)
-
-Sources 2633, 2634 and 2639 (MoreMozi Q&A clips by Alex Hormozi).
-
-- O42: for a prevention service, sell the good result and the rest of the experience, show the true cost of the failure prevented, and offer a scoped conditional remedy sized against the extra sales.
-- M15: test the first unit for about six months with no owner decisions or escalations and profit holding before copying it.
-- M41: a one-off programme sold alone or free with continuity; its standalone price sets the split between upfront cash and members.

@@ -1,7 +1,28 @@
-Business rulebook version: v485 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-28
+Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
 
-# Changelog, older entries (v320 to v165)
+# Changelog, older entries (v327 to v174)
 
+## v327 (2026-11-14)
+- T1 (rules-team.md): enforce a standard only once it was known, achievable and chosen against; respond every time, immediately and in proportion, stepping up through the written disciplinary process; a repeated pattern ends in a lawful exit even for a high performer (X18). Source 784.
+- C1 (rules-sales.md): build the sales process for buyers who don't yet know the owner; warm leads still buy through it, a warm-only process fails on cold leads. Source 787.
+
+## v326 (2026-11-14)
+- M15 (rules-money-1c.md): closing a side line to focus on a larger business: stop new clients, written notice with the same service to the end date, recommend trusted providers, any referral payment agreed in writing and disclosed (X14, X17). Source 764.
+
+## v325 (2026-11-14)
+- F28 (rules-strategy-2b.md): when cash is short, look for cash opportunities and survival threats before strengths and weaknesses; fastest cash comes from existing customers, with the play chosen by how soon the money is needed (limited paid-in-full places, a short programme with add-ons, a recurring tier on a free trial with the later price stated). Source 675.
+
+## v324 (14 November 2026)
+- Money-1c continuity: price weekly and bill every four weeks (13 payments a year), stated clearly; set the delivery schedule from collected cash and the 80% margin (source 665).
+
+## v323 (14 November 2026)
+- T1: every role gets a paired volume and quality number reported together (source 660).
+
+## v322 (14 November 2026)
+- F2: before changing a working process, write upside, downside and whether the business can live with the downside; count the cost of change, one change at a time against the proven version (source 658).
+
+## v321 (14 November 2026)
+- Leads-4 referral rule: when monthly referral rate exceeds monthly churn, the base grows without paid acquisition; close that gap as a growth target (source 654).
 ## v320 (14 November 2026)
 - Strategy yearly review (strategy-1): count opportunity cost, what the same team and assets would earn in the best other market; test a clearly better use on the side first (source 653).
 
@@ -498,38 +519,3 @@ Source 329 (first gym, 26 lessons). Merged into F20 (barter spare capacity when 
 
 Source 325 (sales tone). Merged into C13 (five plain delivery controls marked in the script; longest pause after the ask; feedback in plain terms).
 
-## v173 (13 November 2026)
-
-Source 324 (mental toughness). Merged into F20 (four measures of a setback; act at the normal standard despite the mood; use the setback for a fix; protect sleep and meals in hard weeks).
-
-## v172 (13 November 2026)
-
-Source 323 (premium first). Merged into M7 (three prompts for the premium tier; speed for wealthy buyers; state price then pause; capped one-to-one early). Split: rules-money-1.md into rules-money-1.md (M1 to M8) and rules-money-1c.md (M9 to M18), rules moved unchanged, index updated.
-
-## v171 (13 November 2026)
-
-Source 321 (learning method). Merged into F24 (iterations per day; sub-skills as observable actions; observe what the best do; top-tenth loops).
-
-## v170 (13 November 2026)
-
-Source 320 (launch documentary). Merged into L75 (launch pre-mortem: choke points tested with backups, rehearsal, trained phone staff).
-
-## v169 (13 November 2026)
-
-Source 318 (the first $100,000 saved). Merged into F23 (promote, deliver, build daily split).
-
-## v168 (13 November 2026)
-
-Source 317 (six levels of being paid). Merged into M2 (payment-terms ladder; outcome fees on revenue not profit; priced risk).
-
-## v167 (13 November 2026)
-
-Source 316 (five service-business owners). Merged into M40 (small-business recurring services: avoid the labour-heavy middle price), F34 (data before AI), T1 (sales hiring as a parallel funnel; gross profit per seller against cost).
-
-## v166 (13 November 2026)
-
-Source 315 (four product-business owners). Merged into T2 (bench of contractors for sporadic work), O2 (e-commerce: one brand around the winning product), F22 (audience owners add products instead of growing the audience; sunk cost).
-
-## v165 (13 November 2026)
-
-Source 314 (winning with AI). Merged into T1 (task list and workflows before any hire; raise the standard when work is automated, lawful exits) and F11 (barbell: new tools in operations, long bets on needs that won't change).
