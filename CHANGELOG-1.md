@@ -1,6 +1,33 @@
-Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
+Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
 
-# Changelog, continued (v436 to v328)
+# Changelog, continued (v440 to v334)
+
+## v440 (23 November 2026)
+
+Source 2702 (MoreMozi clip by Alex Hormozi).
+
+- M15: compare each unit's profit with its cost to open; with a thin return, fix the unit before marketing more: trim the range, consolidate suppliers, find about 1% of revenue as profit each month for a year.
+
+## v439 (23 November 2026)
+
+Source 2694 (MoreMozi clip by Alex Hormozi).
+
+- O18: once the main channel works, a small fixed share of the marketing budget each month goes to untested ideas judged on what they teach, not on return.
+- CHANGELOG.md passed the size cap: entries v346 to v331 moved unchanged to CHANGELOG-1.md, v211 to v181 from CHANGELOG-1.md to CHANGELOG-2.md, and v77 to v60 from CHANGELOG-2.md to the new CHANGELOG-3.md (hard rule 8); README updated.
+
+## v438 (23 November 2026)
+
+Source 2687 (MoreMozi clip by Alex Hormozi).
+
+- F26: an owner who still has a job keeps it until the business's profit has matched the salary for several months in a row (about six), and business hours should earn more per hour than the job.
+
+## v437 (23 November 2026)
+
+Sources 2675 and 2679 (MoreMozi clips by Alex Hormozi).
+
+- F2: before a hard-to-reverse bet, write the specific worst case and the fallback plan.
+- L70: callers set a daily count of noes to collect.
+- O18: improvement as a routine: a split test every week, creative made before it is needed, daily role-play for sellers and client-facing staff.
 
 ## v436 (23 November 2026)
 
@@ -523,24 +550,4 @@ Source 980 (live stream, "I Live Streamed For 30 Days. Here's What I Learned.").
 
 ## v334 (2026-11-15)
 - T3 (rules-team-b.md): never a new process with a new person (prove it first, then hand it over); for senior roles prefer people who want to build inside a company over would-be owners. Sources 862, 866.
-
-## v333 (2026-11-15)
-- M15 (rules-money-1c.md): selling a side line: prefer a quick sale to the top price when the owner's hours are worth more in the main business; short deadline. Source 861.
-
-## v332 (2026-11-15)
-- T1 (rules-team.md): hire break-even: full yearly cost divided by margin gives the extra revenue the owner's freed hours must bring in. Source 849.
-- CHANGELOG.md passed the size cap: entries v200 to v176 moved unchanged to CHANGELOG-1.md, and v150 and earlier moved from CHANGELOG-1.md to the new CHANGELOG-2.md (hard rule 8); README and curator updated.
-- D11 (rules-delivery.md): staff walk-in demand from the same weekday last year adjusted for growth, with a surge plan. Source 847.
-
-## v331 (2026-11-15)
-- M19 (rules-money-1b.md): deal terms must still make sense if the owner stops liking the other side; no concessions out of friendship. Source 833.
-
-## v330 (2026-11-14)
-- M33 (rules-money-2.md): price may also be shown in a smaller unit (per day or week) if the billed amount and frequency are shown just as clearly beside it (X9). Source 823.
-
-## v329 (2026-11-14)
-- T1 (rules-team.md): source a first marketing lead from owners of small agencies who have won clients without a brand. Source 803.
-
-## v328 (2026-11-14)
-- T1 (rules-team.md): when the owner wants one hire to take over everything else, group tasks by skill and hire narrower roles rather than one person with every skill. Source 799.
 

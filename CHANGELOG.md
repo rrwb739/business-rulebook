@@ -1,6 +1,13 @@
-Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
+Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
 
 # Changelog
+
+## v487 (31 December 2026)
+- M51: new [shape: e-commerce]: for a product bought often and used up quickly, keep a few core staples and rotate a small limited set beside them, matched to the consumption cycle, small enough to try all at once, for low-risk frequent buys, built from shared inputs, sold as what they are rather than as a mystery, limited-time claims true (O37, X10); run as a test on purchases per buyer and repeat rate. Placed in rules-money-2c.md. Index line added; Domain map (Offers and Pricing) and rule-map.md offer and price list updated.
+- M24: merged [shape: info]: a course teaching a trade that runs on equipment and supplies can be the front end that pays for acquisition, with the equipment included and the supplies as continuity; targets set from how many trainees it takes to gain one who keeps reordering; works only where the trade becomes the buyer's main work, judged on the share still reordering at six months; supply terms in writing (X20), earnings claims substantiated (X9). Index line updated.
+- M49: merged: where the network itself is what members buy, seed it before launch with ideal members others want to be near, entry by application with real refusals, a high bar so members add rather than dilute; never invent members or mislead about seeded ones (X9), disclose paid endorsement (X14). Index line updated.
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v440 to v334, CHANGELOG-2 v333 to v180, CHANGELOG-3 v179 to v60).
+- Source: daily feed check, MoreMozi sources 3116 to 3120 (M49 from 3117, M24 from 3118, M51 from 3120).
 
 ## v486 (29 December 2026)
 - O42: merged: where performance pay is a share of a deal the business finds or helps close (buying, selling or financing a business or asset), the contract writes the fee's base as the deal's total value, including deferred, seller-financed and earn-out parts, not only cash at completion, with when the fee on each part falls due; licence check through X4. Index line updated.
@@ -347,31 +354,4 @@ Sources 2707 to 2711 (MoreMozi clips by Alex Hormozi).
 
 - F2: order growth work as more, better, then new; rank known tasks by impact and ease; every project maps to more customers, more lifetime gross profit or less risk; ask why the business can't grow ten times.
 - T6: a task held by one person for a quarter and still undone is a performance issue (T4).
-
-## v440 (23 November 2026)
-
-Source 2702 (MoreMozi clip by Alex Hormozi).
-
-- M15: compare each unit's profit with its cost to open; with a thin return, fix the unit before marketing more: trim the range, consolidate suppliers, find about 1% of revenue as profit each month for a year.
-
-## v439 (23 November 2026)
-
-Source 2694 (MoreMozi clip by Alex Hormozi).
-
-- O18: once the main channel works, a small fixed share of the marketing budget each month goes to untested ideas judged on what they teach, not on return.
-- CHANGELOG.md passed the size cap: entries v346 to v331 moved unchanged to CHANGELOG-1.md, v211 to v181 from CHANGELOG-1.md to CHANGELOG-2.md, and v77 to v60 from CHANGELOG-2.md to the new CHANGELOG-3.md (hard rule 8); README updated.
-
-## v438 (23 November 2026)
-
-Source 2687 (MoreMozi clip by Alex Hormozi).
-
-- F26: an owner who still has a job keeps it until the business's profit has matched the salary for several months in a row (about six), and business hours should earn more per hour than the job.
-
-## v437 (23 November 2026)
-
-Sources 2675 and 2679 (MoreMozi clips by Alex Hormozi).
-
-- F2: before a hard-to-reverse bet, write the specific worst case and the fallback plan.
-- L70: callers set a daily count of noes to collect.
-- O18: improvement as a routine: a split test every week, creative made before it is needed, daily role-play for sellers and client-facing staff.
 

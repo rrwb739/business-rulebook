@@ -1,4 +1,4 @@
-Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
+Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
 
 # Business rulebook: method and index
 
@@ -64,7 +64,7 @@ Six business domains route each prompt to the rules files it needs. A rule's hom
 
 ### Offers and Pricing
 - Trigger topics: the offer and what is in it, guarantees, bonuses, naming, positioning, the value equation, price, price rises, discounts, tiers, anchors, payment plans, deposits, attraction offers, upsells, downsells, continuity, memberships, subscriptions, renewals, churn, refunds, cash, margins, unit economics, lifetime value against acquisition cost (the ratio), funding, spending or investing business money, selling or buying a business, partnerships priced in money.
-- Rules: M1, M2, M3, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M14, M15, M16, M17, M18, M19, M20, M21, M22, M23, M24, M25, M26, M27, M28, M29, M30, M31, M32, M33, M34, M35, M36, M37, M38, M39, M40, M41, M42, M43, M45, M46, M47, M48, M49, M50, O1, O2, O3, O4, O5, O6, O7, O8, O9, O10, O11, O12, O13, O14, O15, O16, O17, O18, O19, O20, O21, O22, O23, O24, O25, O26, O27, O28, O29, O30, O31, O32, O33, O34, O35, O36, O37, O38, O39, O40, O41, O42, O43, O45, O47.
+- Rules: M1, M2, M3, M4, M5, M6, M7, M8, M9, M10, M11, M12, M13, M14, M15, M16, M17, M18, M19, M20, M21, M22, M23, M24, M25, M26, M27, M28, M29, M30, M31, M32, M33, M34, M35, M36, M37, M38, M39, M40, M41, M42, M43, M45, M46, M47, M48, M49, M50, M51, O1, O2, O3, O4, O5, O6, O7, O8, O9, O10, O11, O12, O13, O14, O15, O16, O17, O18, O19, O20, O21, O22, O23, O24, O25, O26, O27, O28, O29, O30, O31, O32, O33, O34, O35, O36, O37, O38, O39, O40, O41, O42, O43, O45, O47.
 - Load these rules files in full: rules-money-1.md, rules-money-1b.md, rules-money-1c.md, rules-money-2.md, rules-money-2b.md, rules-money-2c.md, rules-offers-1.md, rules-offers-1b.md, rules-offers-2.md.
 
 ### Marketing and Content

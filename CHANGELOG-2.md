@@ -1,6 +1,26 @@
-Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
+Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
 
-# Changelog, older entries (v327 to v174)
+# Changelog, older entries (v333 to v180)
+
+## v333 (2026-11-15)
+- M15 (rules-money-1c.md): selling a side line: prefer a quick sale to the top price when the owner's hours are worth more in the main business; short deadline. Source 861.
+
+## v332 (2026-11-15)
+- T1 (rules-team.md): hire break-even: full yearly cost divided by margin gives the extra revenue the owner's freed hours must bring in. Source 849.
+- CHANGELOG.md passed the size cap: entries v200 to v176 moved unchanged to CHANGELOG-1.md, and v150 and earlier moved from CHANGELOG-1.md to the new CHANGELOG-2.md (hard rule 8); README and curator updated.
+- D11 (rules-delivery.md): staff walk-in demand from the same weekday last year adjusted for growth, with a surge plan. Source 847.
+
+## v331 (2026-11-15)
+- M19 (rules-money-1b.md): deal terms must still make sense if the owner stops liking the other side; no concessions out of friendship. Source 833.
+
+## v330 (2026-11-14)
+- M33 (rules-money-2.md): price may also be shown in a smaller unit (per day or week) if the billed amount and frequency are shown just as clearly beside it (X9). Source 823.
+
+## v329 (2026-11-14)
+- T1 (rules-team.md): source a first marketing lead from owners of small agencies who have won clients without a brand. Source 803.
+
+## v328 (2026-11-14)
+- T1 (rules-team.md): when the owner wants one hire to take over everything else, group tasks by skill and hire narrower roles rather than one person with every skill. Source 799.
 
 ## v327 (2026-11-14)
 - T1 (rules-team.md): enforce a standard only once it was known, achievable and chosen against; respond every time, immediately and in proportion, stepping up through the written disciplinary process; a repeated pattern ends in a lawful exit even for a high performer (X18). Source 784.
@@ -494,28 +514,4 @@ Older entries (v180 and earlier) are in CHANGELOG-2.md.
 ## v180 (13 November 2026)
 
 Source 334 (faster customers). Merged into L63 (test order, including the tools in the buyer's path) and L60 (effort before recording).
-
-## v179 (13 November 2026)
-
-Source 333 (multi-site clinic teardown). Merged into C3 (paid booking with the true reason; pricing details before the visit), C5 (assess, offer, then first help), C13 (best rep's process as screens or checklist), L62 (agency target and ceiling; spend to the return floor; local long-tail search) and F30 (order by effort against impact; execution before model). Split: instructions-index-2.md into instructions-index-2.md (C, M) and instructions-index-2c.md (D, T, W, X); the index is now five files.
-
-## v178 (13 November 2026)
-
-Source 332 (workshop Q&A). Merged into D11 (short of hires: recruiting as the business, bonus sized to gross profit per hire), D12 (low attendance: one-to-one start, booking within sessions, reminders) and D14 (own mistake: put it right and then some).
-
-## v177 (13 November 2026)
-
-Source 331 (negotiation). Merged into C12 (list every movable term and trade one at a time; several bids; combine offered options; price a mistake by its fix cost; honest reassurance after accepting a first number).
-
-## v176 (13 November 2026)
-
-Source 330 (new money). Merged into M19 (wanted upgrades that fail the payback test funded by a defined extra project, not core income, savings or open-ended debt).
-
-## v175 (13 November 2026)
-
-Source 329 (first gym, 26 lessons). Merged into F20 (barter spare capacity when cash is short; ask openly for help), F22 (test demand by area before a lease; pre-sell before opening; next site after six months without the owner), O8 (guarantee as a paid option) and X19 (barter is a taxed sale in the UK; trigger now includes bartering).
-
-## v174 (13 November 2026)
-
-Source 325 (sales tone). Merged into C13 (five plain delivery controls marked in the script; longest pause after the ask; feedback in plain terms).
 

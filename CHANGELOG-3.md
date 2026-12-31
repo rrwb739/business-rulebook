@@ -1,6 +1,30 @@
-Business rulebook version: v486 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-29
+Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
 
-# Changelog, oldest entries (v173 to v60)
+# Changelog, oldest entries (v179 to v60)
+
+## v179 (13 November 2026)
+
+Source 333 (multi-site clinic teardown). Merged into C3 (paid booking with the true reason; pricing details before the visit), C5 (assess, offer, then first help), C13 (best rep's process as screens or checklist), L62 (agency target and ceiling; spend to the return floor; local long-tail search) and F30 (order by effort against impact; execution before model). Split: instructions-index-2.md into instructions-index-2.md (C, M) and instructions-index-2c.md (D, T, W, X); the index is now five files.
+
+## v178 (13 November 2026)
+
+Source 332 (workshop Q&A). Merged into D11 (short of hires: recruiting as the business, bonus sized to gross profit per hire), D12 (low attendance: one-to-one start, booking within sessions, reminders) and D14 (own mistake: put it right and then some).
+
+## v177 (13 November 2026)
+
+Source 331 (negotiation). Merged into C12 (list every movable term and trade one at a time; several bids; combine offered options; price a mistake by its fix cost; honest reassurance after accepting a first number).
+
+## v176 (13 November 2026)
+
+Source 330 (new money). Merged into M19 (wanted upgrades that fail the payback test funded by a defined extra project, not core income, savings or open-ended debt).
+
+## v175 (13 November 2026)
+
+Source 329 (first gym, 26 lessons). Merged into F20 (barter spare capacity when cash is short; ask openly for help), F22 (test demand by area before a lease; pre-sell before opening; next site after six months without the owner), O8 (guarantee as a paid option) and X19 (barter is a taxed sale in the UK; trigger now includes bartering).
+
+## v174 (13 November 2026)
+
+Source 325 (sales tone). Merged into C13 (five plain delivery controls marked in the script; longest pause after the ask; feedback in plain terms).
 
 ## v173 (13 November 2026)
 
