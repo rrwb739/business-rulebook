@@ -1,6 +1,13 @@
-Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
+Business rulebook version: v488 | index: instructions.md | rule text: the rules files named in the index | updated: 2027-01-01
 
-# Changelog, older entries (v333 to v180)
+# Changelog, older entries (v335 to v180)
+
+## v335 (2026-11-15)
+- T1 (rules-team.md): theft found is treated as a likely pattern: investigate, gross misconduct process, recover, report where appropriate, tighten controls (X18). Source 889.
+- D11 (rules-delivery.md): when demand exceeds delivery during an operations fix, use a waiting list with a true start date. Source 890.
+
+## v334 (2026-11-15)
+- T3 (rules-team-b.md): never a new process with a new person (prove it first, then hand it over); for senior roles prefer people who want to build inside a company over would-be owners. Sources 862, 866.
 
 ## v333 (2026-11-15)
 - M15 (rules-money-1c.md): selling a side line: prefer a quick sale to the top price when the owner's hours are worth more in the main business; short deadline. Source 861.
@@ -514,4 +521,3 @@ Older entries (v180 and earlier) are in CHANGELOG-2.md.
 ## v180 (13 November 2026)
 
 Source 334 (faster customers). Merged into L63 (test order, including the tools in the buyer's path) and L60 (effort before recording).
-

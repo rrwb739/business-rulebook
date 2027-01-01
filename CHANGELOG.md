@@ -1,6 +1,15 @@
-Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
+Business rulebook version: v488 | index: instructions.md | rule text: the rules files named in the index | updated: 2027-01-01
 
 # Changelog
+
+## v488 (1 January 2027)
+- rule map check (daily): rules changed in v485 to v487 checked against rule-map.md (L62, T1, O42, X4, T3, M51, M24, M49).
+- rule-map.md: M24 added to "Designing or changing the offer, a guarantee or the price" for designing or changing the money model (the sequence of attraction offers, upsells, downsells and continuity); no listed rule mentioned it, so the sequence rule, and its v487 part on a trade course as the front end with supplies as continuity, reached offer answers only through the passes.
+- rule-map.md: M49's condition on the same list widened from a matching or introduction business to include a marketplace and a business whose network of members is what is sold (an exclusive club or community), matching its v487 part on seeding the network (never invent members, X9; disclose paid endorsement, X14).
+- Already on a list: O42, M51 (offer and price task). Read by mention: X4 (through O42), L62 (through L43, F30, L4 and F22). Left to the passes (no hiring or team task type): T1, T3. Domain map: no change (no new IDs).
+- Every rule-map.md ID confirmed to exist exactly once in the index.
+- Changelog cascade: oldest entries moved unchanged (CHANGELOG-1 now v443 to v336, CHANGELOG-2 v335 to v180).
+- Source: daily rule map check.
 
 ## v487 (31 December 2026)
 - M51: new [shape: e-commerce]: for a product bought often and used up quickly, keep a few core staples and rotate a small limited set beside them, matched to the consumption cycle, small enough to try all at once, for low-risk frequent buys, built from shared inputs, sold as what they are rather than as a mystery, limited-time claims true (O37, X10); run as a test on purchases per buyer and repeat rate. Placed in rules-money-2c.md. Index line added; Domain map (Offers and Pricing) and rule-map.md offer and price list updated.
@@ -334,24 +343,3 @@ Sources 2730, 2733 and 2736 (MoreMozi videos by Alex Hormozi, including two full
 - O17: in free material the call to action offers help applying it to the reader's own case, not more of the same.
 - O4: benefits written as moments the buyer lives, with the figure beneath as support.
 - F33: build in at least one advantage that strengthens with size (network, exclusive supply or data, licence, scale costs, supply chain, brand, segmented tiers with real differences, exclusive contracts, capital barrier, IP, local roll-up within competition law, free core offer, owned distribution), done fully.
-
-## v443 (23 November 2026)
-
-Sources 2727 and 2728 (MoreMozi clips by Alex Hormozi).
-
-- L58: repeat core ideas, since audiences need reminding and new followers missed earlier pieces; vary format, setting, story or avatar.
-- L61: an ad spend ceiling usually means the ads can't reach the next colder awareness level; colder viewers and higher prices need a longer path; accept a lower return per pound while absolute profit rises.
-
-## v442 (23 November 2026)
-
-Sources 2716 and 2719 (MoreMozi clips, Dave Ramsey with Alex Hormozi).
-
-- M19: judge borrowing on risk-adjusted return, not the interest spread, and never stake the whole business on one bet; keep profit in the business only for a named use expected to return more, and when in doubt, take it out.
-
-## v441 (23 November 2026)
-
-Sources 2707 to 2711 (MoreMozi clips by Alex Hormozi).
-
-- F2: order growth work as more, better, then new; rank known tasks by impact and ease; every project maps to more customers, more lifetime gross profit or less risk; ask why the business can't grow ten times.
-- T6: a task held by one person for a quarter and still undone is a performance issue (T4).
-

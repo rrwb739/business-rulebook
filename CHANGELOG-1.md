@@ -1,6 +1,26 @@
-Business rulebook version: v487 | index: instructions.md | rule text: the rules files named in the index | updated: 2026-12-31
+Business rulebook version: v488 | index: instructions.md | rule text: the rules files named in the index | updated: 2027-01-01
 
-# Changelog, continued (v440 to v334)
+# Changelog, continued (v443 to v336)
+
+## v443 (23 November 2026)
+
+Sources 2727 and 2728 (MoreMozi clips by Alex Hormozi).
+
+- L58: repeat core ideas, since audiences need reminding and new followers missed earlier pieces; vary format, setting, story or avatar.
+- L61: an ad spend ceiling usually means the ads can't reach the next colder awareness level; colder viewers and higher prices need a longer path; accept a lower return per pound while absolute profit rises.
+
+## v442 (23 November 2026)
+
+Sources 2716 and 2719 (MoreMozi clips, Dave Ramsey with Alex Hormozi).
+
+- M19: judge borrowing on risk-adjusted return, not the interest spread, and never stake the whole business on one bet; keep profit in the business only for a named use expected to return more, and when in doubt, take it out.
+
+## v441 (23 November 2026)
+
+Sources 2707 to 2711 (MoreMozi clips by Alex Hormozi).
+
+- F2: order growth work as more, better, then new; rank known tasks by impact and ease; every project maps to more customers, more lifetime gross profit or less risk; ask why the business can't grow ten times.
+- T6: a task held by one person for a quarter and still undone is a performance issue (T4).
 
 ## v440 (23 November 2026)
 
@@ -543,11 +563,3 @@ Source 980 (live stream, "I Live Streamed For 30 Days. Here's What I Learned.").
 ## v336 (2026-11-15)
 - L41 (rules-leads-2.md): order the day in three blocks: getting customers first, then delivery and urgent work, then one-time assets. Sources 893, 896.
 - C13 (rules-sales-b.md): grow a sales team through training rather than selection. Source 897.
-
-## v335 (2026-11-15)
-- T1 (rules-team.md): theft found is treated as a likely pattern: investigate, gross misconduct process, recover, report where appropriate, tighten controls (X18). Source 889.
-- D11 (rules-delivery.md): when demand exceeds delivery during an operations fix, use a waiting list with a true start date. Source 890.
-
-## v334 (2026-11-15)
-- T3 (rules-team-b.md): never a new process with a new person (prove it first, then hand it over); for senior roles prefer people who want to build inside a company over would-be owners. Sources 862, 866.
-
